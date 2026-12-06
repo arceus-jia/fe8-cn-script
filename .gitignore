@@ -1,0 +1,9 @@
+rom/
+*.gba
+output/
+__pycache__/
+.DS_Store
+
+# 本地的 agent 技能文件
+.claude/
+.agents/

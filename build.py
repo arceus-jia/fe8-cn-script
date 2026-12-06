@@ -1,0 +1,102 @@
+"""一键生成：从汉化版 ROM 提取全部文本和数据，写出纯文本版（output/）和网站（docs/），最后跑自检。
+
+用法：python3 build.py [ROM 路径]（默认取 rom/ 目录下的 .gba）
+"""
+import csv
+import glob
+import json
+import os
+import shutil
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # 用 python3 -I 运行时也能导入同目录模块
+from fe8text import (CHAPTERS, CHAR_TABLE, CLASS_TABLE, EXTRA_MAPS, ITEM_TABLE, TEXT_COUNT, Rom, build_pages, chapter_enemies,
+                     face_names, fmt, item_data, load_tbl, script, table, text, unit_data, write_txt)
+from fe8site import export_art, write_site
+
+
+def main():
+    here = os.path.dirname(os.path.abspath(__file__))
+    rom = Rom(sys.argv[1] if len(sys.argv) > 1 else glob.glob(os.path.join(here, 'rom', '*.gba'))[0])
+    tbl = load_tbl(os.path.join(here, 'fe8_cn.tbl'))
+    out, site = os.path.join(here, 'output'), os.path.join(here, 'docs')
+    shutil.rmtree(out, ignore_errors=True)
+    os.makedirs(os.path.join(out, '章节'))
+    faces = face_names(rom, tbl)
+
+    with open(os.path.join(out, '全文本.txt'), 'w', encoding='utf-8') as f:
+        for i in range(TEXT_COUNT):
+            body = script(rom, tbl, i, faces)
+            if body:
+                f.write('#%04X\n%s\n\n' % (i, fmt(body)))
+
+    glossary = [['类别', '编号', '名称', '说明']]
+    for kind, base, size, off in (('人物', CHAR_TABLE, 0x34, 4), ('职业', CLASS_TABLE, 0x54, 4), ('道具', ITEM_TABLE, 0x24, 6)):
+        for k, name_id, a in table(rom, tbl, base, size, off):
+            glossary.append([kind, '%02X' % k, text(rom, tbl, name_id), text(rom, tbl, rom.u16(a + 2)).replace('\n', ' ')])
+    with open(os.path.join(out, '名词表.csv'), 'w', encoding='utf-8-sig', newline='') as f:
+        csv.writer(f).writerows(glossary)
+
+    pages = build_pages(rom, tbl, faces)
+    for p in pages:
+        if 'subpages' in p:  # 支援对话：每个角色一个文件
+            os.makedirs(os.path.join(out, p['name']), exist_ok=True)
+            for sp in p['subpages']:
+                write_txt(sp, os.path.join(out, p['name'], sp['name'] + '.txt'))
+            continue
+        sub = '章节' if p['name'][:2].isdigit() else ''
+        write_txt(p, os.path.join(out, sub, p['name'] + '.txt'))
+
+    names = {k: text(rom, tbl, nid) for k, nid, _ in table(rom, tbl, CHAR_TABLE, 0x34, 4)}
+    units, items = unit_data(rom, tbl), item_data(rom, tbl)
+    music = json.load(open(os.path.join(here, 'music.json'), encoding='utf-8'))  # 曲目表，音频在 music/
+    recruit = json.load(open(os.path.join(here, 'recruit.json'), encoding='utf-8'))  # 入手方式，译自 Serenes Forest
+    route = ('艾瑞珂篇', '伊弗列姆篇')
+    enemies = [[(route[j] if len(c['ks']) > 1 else None, chapter_enemies(rom, tbl, k, names)) for j, k in enumerate(c['ks'])] for c in CHAPTERS]
+    extra = [(name, chapter_enemies(rom, tbl, k, names)) for k, name in EXTRA_MAPS]
+    shutil.rmtree(site, ignore_errors=True)  # docs/ 全部由脚本生成，先清空，免得留下改名前的旧页面
+    os.makedirs(site)
+    shutil.copytree(os.path.join(here, 'music'), os.path.join(site, 'music'))
+    art = export_art(rom, tbl, faces, pages, units[0], items, site)
+    write_site(pages, glossary, units, items, music, recruit, enemies, extra, site, art)  # GitHub Pages：main 分支 /docs
+
+    # 自检：几处人工核对过的原文和数据
+    assert '珀卡拉山脈' in text(rom, tbl, 0x893) and '卯足了劲' in text(rom, tbl, 0xC2C) and '砝码' in text(rom, tbl, 0xC81)  # 生僻字
+    page = {p['name'][3:].split('_')[0] if p['name'][:2].isdigit() else p['name']: p for p in pages}
+    said = lambda p, t: [(sp, s) for tt, _, lines in (x for _, items in p['sections'] for x in items) if tt == t for sp, s in lines]
+    tags = lambda p: {t: tag for _, items in p['sections'] for t, tag, _ in items}
+    assert ('娜塔莎', '……呃……') in said(page['第5章'], 0x98A)  # SPEAKER_FIXES
+    assert ('塞思', '城内有人过来了……') in said(page['第7章'], 0x9C5)
+    assert ('伊弗列姆', '没那么多钱。') in said(page['第14章（伊弗列姆篇）'], 0xAD4)
+    e14, i14 = tags(page['第14章（艾瑞珂篇）']), tags(page['第14章（伊弗列姆篇）'])  # 雷纳克的雇用（队列）文本归到两篇第14章
+    assert e14[0xA58] == i14[0xA58] == '【拉切尔与雷纳克交谈】' and e14[0xA59] == '【艾瑞珂与雷纳克交谈】' and i14[0xAD2] == '【伊弗列姆与雷纳克交谈】'
+    assert 0x899 in tags(page['第15章']) and all(t in tags(page['第8章']) for t in range(0xBD5, 0xBD9))  # TEXT_CHAPTER
+    assert '【第1回合起】' not in tags(page['第1章']).values() and tags(page['第1章'])[0x8F4] == '【我方进入指定区域后】'
+    death = page['阵亡与撤退台词']
+    assert all(sp == '阿米莉娅' for t in range(0xC08, 0xC0D) for sp, _ in said(death, t))  # 见习职业转职台词：0x1F6D2C 的表
+    assert len(page['尾声']['sections'][0][1]) >= 2  # 片尾剧情两篇各一段
+    sup = page['支援对话']
+    assert sum(len(partners) for _, _, partners in sup['hub']) == 83 * 2  # Serenes Forest：83 组支援
+    chars, _, classes = units
+    char = {c['name']: c for c in chars}
+    assert list(char['艾瑞珂']['growth'].values())[:7] == [70, 40, 60, 60, 60, 30, 30] and char['艾瑞珂']['base']['速度'] == 9
+    assert char['库格']['lv'] == '11／9' and char['利昂']['post'] and not char['塔娜']['post']
+    # 日版底的数值（Serenes Forest 是美版）：TASVideos 论坛指出日版雷纳克力、技、速比美版低 2、5、2（美版 10/16/17）
+    assert [char['雷纳克']['base'][s] for s in ('力量', '技术', '速度')] == [8, 11, 15]
+    assert [(c['lv'], c['base']['HP'], c['note']) for c in chars if c['name'] == '奥尔森'] == [(3, 34, '第5章外传'), (13, 47, '通关后')]
+    item = {i['name']: i for i in items}
+    assert item['铁剑']['price'] == 460 and item['铁剑']['uses'] == 46 and item['细身剑']['might'] == 3 and item['突刺剑']['rank'] == '艾瑞珂专用'
+    assert item['吉克穆特']['might'] == 19 and item['吉克林迪']['might'] == 16  # 日版；美版吉克穆特是 17
+    pro = next(e for r, e in enemies[0])  # 序章：开场过场里的彼加尔德、利昂等不算开场敌军；教学模式第1回合才出场的奥尼尔不重复计
+    assert [u['name'] for u in pro['main'] if u['boss']] == ['奥尼尔'] and len(pro['main']) == 3 and not pro['reinf']
+    bosses = lambda n: [u['name'] for r, e in enemies[n] for u in e['main'] if u['boss']]
+    assert bosses(2) == ['波恩'] and bosses(3) == ['帕滋帕']  # 第2章开场过场里的帕滋帕（DISA 撤下）是第3章的头目
+    assert [u['class'] for r, e in enemies[13] for u in e['main'] if u['boss']] == ['半人马']  # 无头像的魔物头目（CA_BOSS）
+    tower1 = extra[0][1]
+    assert tower1['main'] and sum(u['gen'] for u in tower1['main']) == 16 and tower1['bonus'] == (-2, 5)
+    assert not extra[-1][1]['skirmish']  # 梅雷卡那海岸的遭遇战表是开场敌军的副本
+    print('完成：', out, site)
+
+
+if __name__ == '__main__':
+    main()
