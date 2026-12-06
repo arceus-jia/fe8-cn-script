@@ -34,8 +34,6 @@ SORT_JS = ('<script>document.querySelectorAll("table.sort").forEach(function(t){
            'return (a!=null?a-c:x.cells[i].textContent.localeCompare(y.cells[i].textContent,"zh"))*d})'
            '.forEach(function(r){body.appendChild(r)});t.tHead.querySelectorAll("th").forEach(function(h){h.removeAttribute("aria-sort")});'
            'th.setAttribute("aria-sort",d<0?"descending":"ascending")}})})</script>')
-FOOTER = ('<footer class="foot"><p>《火焰纹章 圣魔之光石》版权归任天堂、Intelligent Systems 所有，中文文本出自火花汉化组 × 狼组汉化版。'
-          '本站只整理游戏内的文本和数据供查阅，不提供游戏 ROM。</p></footer>')
 
 
 def page_path(p):
@@ -63,7 +61,7 @@ def write_site(pages, glossary, units, items, music, recruit, enemies, extra_map
                 f'<title>{esc(title)}</title><link rel="stylesheet" href="{LINK}style.css"></head>'
                 f'<body><header class="bar"><div class="in"><a class="brand" href="{LINK}index.html">圣魔之光石<small>汉化版文本</small></a>'
                 f'<nav>{nav}</nav></div></header><main class="{"wide" if wide else "read"}">'
-                + (f'<nav class="tabs">{tabs}</nav>' if tabs else '') + body + pager + '</main>' + FOOTER + '</body></html>\n')
+                + (f'<nav class="tabs">{tabs}</nav>' if tabs else '') + body + pager + '</main></body></html>\n')
         page = page.replace(LINK, '../' * path.count('/'))
         os.makedirs(os.path.dirname(os.path.join(site, path)), exist_ok=True)
         with open(os.path.join(site, path), 'w', encoding='utf-8') as f:
@@ -98,12 +96,12 @@ def write_site(pages, glossary, units, items, music, recruit, enemies, extra_map
               (f'<a class="next" href="{rel(nxt[0])}"><small>{next_text}</small>{esc(nxt[1])}</a>' if nxt else '')
         return f'<nav class="pager top">{top}</nav>', f'<nav class="pager">{big}</nav>'
 
-    def article(t, tag, lines, src):
-        """一段文本 -> HTML。src: (页面路径, 出处)，记进搜索索引。"""
+    def article(t, tag, lines, src, head=True):
+        """一段文本 -> HTML。src: (页面路径, 出处)，记进搜索索引。head=False 时不显示 #编号（结局卡片），锚点照留给搜索跳转。"""
         found.append((*src, t, '\n'.join(f'{sp}：{x}' if sp else x for sp, x in lines)))
         tag_html = f'<span class="tag">{esc(tag)}</span>' if tag else ''
-        return (f'<article id="t{t:04X}"><header><a href="#t{t:04X}">#{t:04X}</a>{tag_html}</header>'
-                + ''.join(line(sp, s) for sp, s in lines) + '</article>')
+        header = f'<header><a href="#t{t:04X}">#{t:04X}</a>{tag_html}</header>' if head else ''
+        return f'<article id="t{t:04X}">{header}' + ''.join(line(sp, s) for sp, s in lines) + '</article>'
 
     def ending_card(j, c, path):  # 头像（翻转成面朝正文）+ 称号与名字 + 各段结局
         pics = ''.join(f'<img src="{LINK}{art["portrait"][n]}" alt="{esc(n)}" loading="lazy">' for n in c['who'] if n in art['portrait'])
@@ -113,7 +111,7 @@ def write_site(pages, glossary, units, items, music, recruit, enemies, extra_map
         h3 = (''.join(f'<span id="t{t:04X}"></span>' for t in c['ids'])
               + (f'<small>{esc(epithet)}</small>' if epithet else '') + esc(name))
         return (f'<section class="ed" id="s{j}"><div class="pic">{pics or "<i></i>"}</div>'
-                f'<div><h3>{h3}</h3>{"".join(article(*x, src) for x in c["texts"])}</div></section>')
+                f'<div><h3>{h3}</h3>{"".join(article(*x, src, head=False) for x in c["texts"])}</div></section>')
 
     def ending_page(p, path, pager):
         body, index, j = [], [], 0
@@ -381,7 +379,7 @@ def write_home(doc, chapters, epilogue):
     groups = groups[:-len('</ul>')] + card(epilogue, None) + '</ul>'
     body = (f'<figure class="cover"><img src="{LINK}img/{COVER}.png" alt="">'
             '<figcaption><h1>火焰纹章 圣魔之光石</h1><p>火花 × 狼组汉化版全文本与资料</p></figcaption></figure>'
-            '<p class="note intro">文本和数据直接从火花 × 狼组汉化版的 ROM 中提取，仅供查阅参考，版权归原作及汉化组所有。本站不提供游戏 ROM。</p>'
+            '<p class="note intro">文本和数据直接从火花 × 狼组汉化版的 ROM 中提取，仅供查阅参考，版权归原作及汉化组所有。</p>'
             + search_form('index.html')
             + '<ul class="quick">' + ''.join(f'<li><a href="{LINK}{href}">{t}</a></li>' for t, href in quick) + '</ul>'
             + groups

@@ -4,4 +4,4 @@ function play(i){if(cur>=0)bs[cur].removeAttribute("aria-current");cur=i;bs[i].s
   au.src=bs[i].dataset.src;au.play();now.textContent=bs[i].querySelector("span").textContent+"　"+bs[i].querySelector("b").textContent}
 bs.forEach(function(b,i){b.onclick=function(){if(i!=cur)play(i);else if(au.paused)au.play();else au.pause()}});
 au.onended=function(){if(cur+1<bs.length)play(cur+1)};
-})()</script></main><footer class="foot"><p>《火焰纹章 圣魔之光石》版权归任天堂、Intelligent Systems 所有，中文文本出自火花汉化组 × 狼组汉化版。本站只整理游戏内的文本和数据供查阅，不提供游戏 ROM。</p></footer></body></html>
+})()</script></main></body></html>
