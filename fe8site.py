@@ -603,8 +603,10 @@ def write_music(doc, music):
     doc('other/music.html', '游戏音乐',
         f'<h1>游戏音乐</h1><p class="note">音乐室的全部 69 首，加上音乐室里没有的「Fin」。音频是 <a href="{MUSIC_SRC}" target="_blank">Serenes Forest</a> '
         '录制的游戏原声（为减小体积重新压缩过）。点曲名开始播放，播完自动接下一首。曲名是官方英文名，使用场合译自 Serenes Forest 的资料。</p>'
-        '<div class="player"><audio id="au" controls preload="none"></audio><p id="now">点下面的曲名开始播放</p></div>'
-        f'<ol class="tracks">{rows}</ol><script>{MUSIC_JS}</script>')
+        f'<ol class="tracks">{rows}</ol>'
+        # 播放器吸在屏幕底部：Chrome 的 ⋮ 菜单（下载、播放速度）往上展开，吸在顶部时「下载」会跑到屏幕外
+        '<div class="player"><p id="now">点曲名开始播放</p><audio id="au" controls preload="none"></audio></div>'
+        f'<script>{MUSIC_JS}</script>')
 
 
 def export_art(rom, tbl, faces, pages, chars, items, site, people=()):
