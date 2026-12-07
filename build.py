@@ -107,6 +107,11 @@ def main():
     assert 'eirik_twin_refulgence_slide01' in ephraim and 'hector_into_the_fray_slide01' in ephraim and 'lyon_esteemed_royals_slide01' in eirika
     orson = open(os.path.join(site, 'chara', 'orson.html'), encoding='utf-8').read()  # 两次加入的初期能力各一行
     assert '<td>第5章外传</td>' in orson and '<td>通关后</td>' in orson
+    assert len(set(art['map'].values())) == 49 and art['map'][0][1:] == (240, 160) and art['map'][0x0F] == art['map'][0x1C]  # 关卡地图：序章 15×10 格；第15章起两篇共用一张
+    c15 = open(os.path.join(site, 'story', 'c22.html'), encoding='utf-8').read()  # 剧情页在正文后放收起的「本章地图」，两篇共用的只放一次
+    assert c15.index('<details class="chmap">') > c15.rindex('class="av"') and c15.count('img/map/') == 1
+    epage = open(os.path.join(site, 'data', 'enemies.html'), encoding='utf-8').read()
+    assert 'img/map/24.png' in epage and 'img/map/39.png' in epage  # 塔 1 层、梅雷卡那海岸
     mpage = open(os.path.join(site, 'other', 'music.html'), encoding='utf-8').read()  # 播放器浮在顶部时 ⋮ 菜单往上展开，「下载」会出屏幕：原生菜单去掉下载，播放器栏另放链接
     assert 'controlslist="nodownload"' in mpage and 'id="dl"' in mpage and mpage.index('class="player"') < mpage.index('class="tracks"')
     print('完成：', out, site)

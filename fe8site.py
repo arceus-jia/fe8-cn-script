@@ -15,7 +15,7 @@ import zlib
 from collections import Counter
 
 import fe8gfx
-from fe8text import CHAR_TABLE, MONSTER_LEVELS, RANKS, STATS, table, text
+from fe8text import CHAPTER_DATA, CHAPTERS, CHAR_TABLE, EVENT_TABLE, EXTRA_MAPS, MONSTER_LEVELS, RANKS, STATS, table, text
 
 esc = html.escape
 COVER = 'bg/30'  # 首页封面：城堡
@@ -46,6 +46,10 @@ def write_site(pages, glossary, units, items, music, recruit, enemies, extra_map
     enemies: 与剧情章节页对齐，每页 [(路线名, fe8text.chapter_enemies 的结果)]；extra_maps: [(地图名, chapter_enemies 的结果)]（塔、遗迹等）；
     art: export_art 的结果；chara: chara.json 的 'chars'（有主页的角色）。"""
     found = []  # 全文搜索的索引：[(页面路径, 出处, 文本ID, 纯文本)]
+    map_fig = lambda k: (  # 关卡地图，按 2 倍像素显示（窄屏缩到页面宽）
+        f'<figure class="map"><img src="{LINK}{art["map"][k][0]}" width="{art["map"][k][1] * 2}" height="{art["map"][k][2] * 2}" '
+        f'alt="地图" loading="lazy"></figure>' if k in art.get('map', {}) else '')
+    maps = lambda ks: ''.join(dict.fromkeys(map_fig(k) for k in ks))  # 第15章起两篇共用一张地图，只放一次
     with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fe8site.css'), encoding='utf-8') as f:
         css = f.read()
     with open(os.path.join(site, 'style.css'), 'w', encoding='utf-8') as f:
@@ -132,7 +136,7 @@ def write_site(pages, glossary, units, items, music, recruit, enemies, extra_map
             j += len(cards)
         doc(path, p['title'], pager[0] + heading(p['title']) + jump(index).replace(' open>', '>') + ''.join(body), pager=pager[1])
 
-    def text_page(p, path, pager=('', '')):
+    def text_page(p, path, pager=('', ''), chmap=''):
         if p.get('endings'):
             return ending_page(p, path, pager)
         body = [pager[0], heading(p['title'])]
@@ -157,14 +161,17 @@ def write_site(pages, glossary, units, items, music, recruit, enemies, extra_map
             notes.append('标有【分支n·情况1】【分支n·情况2】的段落是条件分支，同一个分支的两种情况，游戏中只会出现其中一种。')
         if notes:
             body.insert(2, '<div class="note">' + ''.join(f'<p>{n}</p>' for n in notes) + '</div>')
+        if chmap:  # 放在正文后面、默认收起，不抢剧情的注意力
+            body.append(f'<details class="chmap"><summary>本章地图</summary>{chmap}</details>')
         doc(path, p['title'], ''.join(body), pager=pager[1])
 
     # 剧情：各章 + 结局，按顺序串起上一章 / 下一章
     chapters = [p for p in pages if p['name'][:2].isdigit()]
     epilogue = next(p for p in pages if p['name'] == '结局与后日谈')
     story = [(page_path(p), p['title']) for p in chapters + [epilogue]]
+    assert len(chapters) == len(CHAPTERS)
     for i, p in enumerate(chapters + [epilogue]):
-        text_page(p, story[i][0], pagers(story, i, '上一章', '下一章'))
+        text_page(p, story[i][0], pagers(story, i, '上一章', '下一章'), maps(CHAPTERS[i]['ks']) if i < len(CHAPTERS) else '')
 
     # 支援：目录页 + 每个角色一页
     sup = next(p for p in pages if p.get('hub'))
@@ -186,7 +193,7 @@ def write_site(pages, glossary, units, items, music, recruit, enemies, extra_map
 
     write_data(doc, units, items, glossary, recruit, who_link, chapters)
     write_chara(doc, chara, pages, units, recruit, glossary, art, who, article, ending_card, pagers, chapters)
-    write_enemies(doc, chapters, enemies, extra_maps)
+    write_enemies(doc, chapters, enemies, extra_maps, maps)
     write_home(doc, chapters, epilogue)
     write_search(doc, found, site)
     write_music(doc, music)
@@ -451,8 +458,8 @@ def write_chara(doc, chara, pages, units, recruit, glossary, art, who, article, 
         wide=True)
 
 
-def write_enemies(doc, chapters, enemies, extra_maps):
-    """敌军配置：每张地图的开场敌军（困难模式追加的另列）、头目、按回合和按条件出现的增援、遭遇战的三组敌军。"""
+def write_enemies(doc, chapters, enemies, extra_maps, maps):
+    """敌军配置：每张地图的关卡地图（maps(章节序号列表) 给出 HTML）、开场敌军（困难模式追加的另列）、头目、按回合和按条件出现的增援、遭遇战的三组敌军。"""
     cls = lambda u: f'随机：{u["class"]}' if u['gen'] else u['class']
     tally = lambda us: '、'.join(f'{c} {n}' for c, n in Counter(cls(u) for u in us if not u['boss']).items())
     named = lambda us: list(dict.fromkeys(f'{u["name"]}（{u["class"]} Lv{u["lv"]}{"，" + "、".join(u["items"]) if u["items"] else ""}）'
@@ -490,16 +497,17 @@ def write_enemies(doc, chapters, enemies, extra_maps):
             rs = [(None, rs[0][1])]
         return ''.join((f'<h3>{esc(r)}</h3>' if r else '') + body(data) for r, data in rs)
 
-    parts = [(f'<a href="{LINK}{page_path(p)}">{esc(p["title"])}</a>', p['title'].partition('　')[0], routes(rs))
-             for p, rs in zip(chapters, enemies) if rs]
+    parts = [(f'<a href="{LINK}{page_path(p)}">{esc(p["title"])}</a>', p['title'].partition('　')[0], maps(c['ks']) + routes(rs))
+             for p, rs, c in zip(chapters, enemies, CHAPTERS) if rs]
     tower = len(parts)  # 首页「塔与遗迹」链到这里
-    parts += [(esc(name), name.split(' ')[0], body(data)) for name, data in extra_maps]
+    assert [name for name, _ in extra_maps] == [name for _, name in EXTRA_MAPS]
+    parts += [(esc(name), name.split(' ')[0], maps([k]) + body(data)) for (name, data), (k, _) in zip(extra_maps, EXTRA_MAPS)]
     labels = list(dict.fromkeys(label for _, label, _ in parts))  # 塔、遗迹各层在索引里只列一次
     first = {label: next(j for j, (_, l, _) in enumerate(parts) if l == label) for label in labels}
     nav = '<details id="idx" class="jump"><summary>索引</summary><p>' + \
           ''.join(f'<a href="#s{first[label]}">{esc(label)}</a>' for label in labels) + '</p></details>'
     doc('data/enemies.html', '敌军配置',
-        '<h1>敌军配置</h1><div class="note"><p>每张地图开场时的敌军按职业统计，数字是人数；头目另列出等级和持有物品。'
+        '<h1>敌军配置</h1><div class="note"><p>每张地图开头是关卡地图（开场时的地形，从游戏里解出）。开场时的敌军按职业统计，数字是人数；头目另列出等级和持有物品。'
         '「困难追加」是只在困难模式出现的敌人。「增援」按回合事件、交谈、地点等触发条件列出，标了回合范围的在范围内每回合各出现一次。</p>'
         f'<p>「随机」是塔、遗迹和遭遇战里的魔物：职业按百分比随机决定，物品也随机；等级在配置等级的 {MONSTER_LEVELS[0]}～+{MONSTER_LEVELS[1]} 之间（大多等于配置等级）。'
         '等级是部队配置里的数值，困难模式和简单模式的等级修正见每章末尾（可说服的角色不受影响）。</p></div>' + nav
@@ -613,7 +621,8 @@ def write_music(doc, music):
 
 def export_art(rom, tbl, faces, pages, chars, items, site, people=()):
     """生成网页用到的图片（docs/img/）：说话人头像 f/（脸部 56×56）、支援和结局角色大头像 p/（96×80）、
-    对话背景 bg/（240×160）、道具图标 i/（16×16）。people：有角色主页的人，也导出大头像。返回 {'face': {名字: 路径}, 'portrait': {名字: 路径}}。"""
+    对话背景 bg/（240×160）、道具图标 i/（16×16）、关卡地图 map/。people：有角色主页的人，也导出大头像。
+    返回 {'face': {名字: 路径}, 'portrait': {名字: 路径}, 'map': {章节序号: (路径, 宽, 高)}}。"""
     name_pid = {}  # 名字 -> 头像编号：人物表登记的优先，其次头像名单
     for _, nid, a in table(rom, tbl, CHAR_TABLE, 0x34, 4):
         if rom.u16(a + 6):
@@ -651,4 +660,13 @@ def export_art(rom, tbl, faces, pages, chars, items, site, people=()):
         fe8gfx.background(rom.d, int(k[3:])).png(os.path.join(site, 'img', k + '.png'), alpha=False)
     for k in {i['icon'] for i in items}:
         fe8gfx.icon(rom.d, k).png(os.path.join(site, 'img', 'i', f'{k:02x}.png'))
+    os.makedirs(os.path.join(site, 'img', 'map'), exist_ok=True)
+    art['map'], done = {}, {}  # 章节序号 -> (路径, 宽, 高)：关卡地图 map/（每格 16×16）；两篇共用的地图（5 个编号相同）只画一次
+    for k in [k for c in CHAPTERS for k in c['ks']] + [k for k, _ in EXTRA_MAPS]:
+        a = CHAPTER_DATA + k * 0x94 + 4  # 章节数据 +4～+8：图块集1、图块集2、调色板、图块组合表、地图在资源表（即事件指针表）里的编号
+        if rom.d[a:a + 5] not in done:
+            m = fe8gfx.chapter_map(rom.d, EVENT_TABLE, a)
+            m.png(os.path.join(site, 'img', 'map', f'{k:02x}.png'), alpha=False)
+            done[rom.d[a:a + 5]] = (f'img/map/{k:02x}.png', m.w, m.h)
+        art['map'][k] = done[rom.d[a:a + 5]]
     return art
