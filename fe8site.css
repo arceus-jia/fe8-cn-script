@@ -29,7 +29,8 @@ img{max-width:100%}
 .bar nav a{color:#c3cbea;font-size:15px;padding:14px .75em 11px;border-bottom:3px solid transparent;white-space:nowrap}
 .bar nav a:hover{color:#fff;text-decoration:none}
 .bar nav a[aria-current]{color:#fff;border-bottom-color:var(--gold)}
-@media (max-width:480px){.brand small{display:none}.bar nav a{padding-left:.55em;padding-right:.55em}}
+@media (max-width:480px){.brand small{display:none}.bar .in{gap:.5em;padding:0 12px}
+  .bar nav{min-width:0;overflow-x:auto}.bar nav a{font-size:14px;padding-left:.4em;padding-right:.4em}}  /* 6 个导航项在 390px 宽的手机上放得下 */
 
 main{margin:0 auto;padding:0 16px}
 main.read{max-width:42rem}
@@ -88,6 +89,83 @@ figure.scene img{display:block;width:100%;height:auto;border-radius:4px;image-re
 .ed h3{font-family:var(--serif);font-size:1.2em;line-height:1.4;margin:0}
 .ed h3 small{display:block;font-family:var(--sans);font-weight:400;font-size:13px;color:var(--brass);letter-spacing:.04em}
 .ed article{margin:.45em 0 0;padding:0;border:0}
+
+/* 角色主页：上方左边是官方立绘（白底与纸色相乘，站在金线上），右边名字、说明、介绍、职业 / 加入 / 支援；
+   下方左栏各节和 FEH 画廊，右栏目录跟随滚动 */
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:0 56px;align-items:center;margin:1.6em 0 0}
+.hero .art{margin:0;height:clamp(440px,80vh,700px);display:flex;align-items:flex-end;justify-content:center;
+  border-bottom:2px solid var(--gold);background:radial-gradient(48% 42% at 50% 55%,#fff,rgba(255,255,255,0))}
+.hero .art img{display:block;max-height:100%;width:auto;mix-blend-mode:multiply}
+.hero .art.feh img{mix-blend-mode:normal;max-height:92%}
+@media (prefers-color-scheme:dark){.hero .art.sf{background:#e4e7ef;border-radius:8px 8px 0 0}}
+.hero .name{display:flex;align-items:flex-end;gap:16px}
+.hero .pt{flex:none;width:96px;height:80px;image-rendering:pixelated;background:linear-gradient(180deg,var(--night2),var(--night));
+  border-bottom:2px solid var(--gold);border-radius:4px 4px 0 0}
+.hero h1{margin:0;font-size:3em;line-height:1.1;letter-spacing:.06em}
+.hero h1 small{font-size:14px;letter-spacing:.06em;margin-bottom:.5em}
+.hero .desc{font-family:var(--serif);font-size:18px;line-height:1.7;margin:1.1em 0 0;padding-left:.8em;border-left:3px solid var(--gold)}
+.hero .intro{margin:1.1em 0 0}
+.hero .intro>p{line-height:1.95}
+.hero dl{margin:1.2em 0 0;font-size:15px;line-height:1.65;border-top:1px solid var(--line)}
+.hero dl>div{display:grid;grid-template-columns:2.6em minmax(0,1fr);gap:1em;padding:.55em 0;border-bottom:1px solid var(--line)}
+.hero dt{color:var(--muted)}
+.hero dd{margin:0}
+.hero dd p{margin:0}
+.hero dd p+p{margin-top:.45em}
+.hero dd p small{color:var(--brass);margin-right:.5em}
+.hero dd .chips{margin:0}
+.cb{display:grid;grid-template-columns:minmax(0,1fr) 10rem;gap:0 48px}
+.cb>.sec{grid-column:1;grid-row:1}
+.toc{grid-column:2;grid-row:1;align-self:start;position:sticky;top:0;display:flex;flex-direction:column;gap:.35em;
+  margin-top:2.4em;padding:.9em 0 .9em 1em;border-left:2px solid var(--gold);font-size:15px}
+.toc a{color:var(--muted)}
+.toc a:hover{color:var(--ember)}
+.sec h2{margin-top:1.8em}
+@media (max-width:860px){
+  .hero{grid-template-columns:minmax(0,1fr)}
+  .hero .art{height:clamp(320px,64vh,540px)}
+  .hero .id{margin-top:1.2em}
+  .hero h1{font-size:2.4em}
+  .cb{display:block}
+  .toc{position:static;flex-direction:row;flex-wrap:wrap;gap:.25em 1.3em;margin-top:1.6em;padding:.2em 0 .7em;border-left:0;border-bottom:1px solid var(--line)}
+}
+.cs .stat th,.cs .stat td{padding:.38em .55em}  /* 角色主页的能力表收窄一些 */
+.orig{margin:.6em 0 0;font-size:14px;color:var(--muted)}
+.orig summary,.more summary{cursor:pointer}
+.orig p{margin:.4em 0 0;line-height:1.9}
+.more summary{color:var(--muted);font-size:15px}
+.credit{margin-top:2.4em}
+.chips{display:flex;flex-wrap:wrap;gap:.45em;margin:.6em 0 0}
+.chips a{border:1px solid var(--line);border-radius:999px;padding:.1em .8em;font-size:15px;background:var(--card);color:var(--ink);white-space:nowrap}
+.chips a.f{padding-left:.3em}
+.chips a:hover{border-color:var(--gold);text-decoration:none}
+.chips small{color:var(--muted);font-size:12px;margin-left:.4em}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin:.9em 0 0;padding:0;list-style:none}
+@media (max-width:480px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+.gallery a{display:block;height:100%;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden;color:var(--ink)}
+.gallery a:hover{border-color:var(--gold);text-decoration:none}
+.gallery img{display:block;width:100%;aspect-ratio:6/7;object-fit:contain;object-position:50% 100%;padding:12px 10px 0;
+  background:linear-gradient(180deg,var(--night2),var(--night));border-bottom:2px solid var(--gold)}
+.gallery span{display:block;padding:.5em .8em .65em;font-size:15px;line-height:1.45}
+.gallery small{display:block;color:var(--brass);font-size:12px}
+#lb{width:min(92vw,560px);max-height:94vh;padding:18px 18px 14px;border:2px solid var(--gold);border-radius:8px;
+  background:linear-gradient(180deg,var(--night2),var(--night));color:#fff;text-align:center}
+#lb::backdrop{background:rgba(5,8,20,.78)}
+#lb img{display:block;max-width:100%;max-height:72vh;width:auto;height:auto;margin:0 auto}
+#lb p{margin:.7em 0 .2em;font-family:var(--serif);font-size:18px}
+#lb p small{display:block;font-family:var(--sans);color:var(--gold);font-size:12px}
+#lb a{color:var(--gold);font-size:14px}
+#lb button{all:unset;position:absolute;top:6px;right:12px;cursor:pointer;font-size:26px;line-height:1;color:#cfd6ee}
+#lb button:focus-visible{outline:2px solid var(--gold)}
+.people{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px;margin:.8em 0 0;padding:0;list-style:none}
+.people a{display:block;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden;color:var(--ink)}
+.people a:hover{border-color:var(--gold);text-decoration:none}
+.people img,.people i{display:block;width:100%;aspect-ratio:6/5;object-fit:contain;image-rendering:pixelated;
+  background:linear-gradient(180deg,var(--night2),var(--night));border-bottom:2px solid var(--gold)}
+.people span{display:block;padding:.3em .3em .35em;font-size:15px}
+.people img.feh{image-rendering:auto;object-fit:cover;object-position:50% 12%}
+a.who:hover{text-decoration:none}
+a.who:hover b{text-decoration:underline}
 
 /* 上一章 / 下一章 */
 .pager{display:flex;gap:12px;margin:2.4em 0 0}

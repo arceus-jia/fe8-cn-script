@@ -1,0 +1,891 @@
+{
+ "source": {
+  "art": "https://serenesforest.net/gallery/sacred-stones/",
+  "profile": "https://www.nintendo.co.jp/n08/be8j/chara/index.html",
+  "feh": "https://guide.fire-emblem-heroes.com/zh/category/character/"
+ },
+ "chars": [
+  {
+   "name": "艾瑞珂",
+   "en": "Eirika",
+   "slug": "eirika",
+   "jp_name": "エイリーク",
+   "jp": "ルネス王国・王女。心優しく、素直な性格。戦いは好まないが、苦難に立ち向かう勇気をもち、芯が強い。実践経験はないものの、彼女が描く華麗なレイピアの軌跡に魅了されている者は多い。自国をグラド帝国に侵略されフレリア王国へと逃れる。",
+   "profile": "鲁内斯王国的公主。心地善良，性格坦率。虽然不喜欢战斗，却有直面苦难的勇气，内心坚强。尽管没有实战经验，她挥舞突刺剑划出的华丽轨迹却令许多人为之倾倒。祖国遭古拉德帝国入侵后，逃往弗雷利亚王国。",
+   "feh": [
+    {
+     "nick": "碧風的善良公主",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001001000099-2/",
+     "img": "eirik_restoration_lady_slide01"
+    },
+    {
+     "nick": "回憶的善良公主",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001001000209-2/",
+     "img": "eirik2_anamnesis_lady_slide01"
+    },
+    {
+     "nick": "動人的決心",
+     "cat": "傳承英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/eirika_graceful_resolve/",
+     "img": "eirika_graceful_resolve_slide01"
+    },
+    {
+     "nick": "溫柔之雪",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001001000318-2/",
+     "img": "eirik_gentle_as_snow_slide01"
+    },
+    {
+     "nick": "路奈斯的年少雙光",
+     "cat": "連翼英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001001000649-2/",
+     "img": "eirik_twin_refulgence_slide01"
+    },
+    {
+     "nick": "起誓的善良公主",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001001000698-2/",
+     "img": "eirik_pledged_restorer_slide01"
+    },
+    {
+     "nick": "岸邊的善良公主",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001001000824-2/",
+     "img": "eirik_beach_restorer_slide01"
+    },
+    {
+     "nick": "心懷善良決心的公主",
+     "cat": "響心英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001001001118-2/",
+     "img": "eirik_resolute_princess_slide01"
+    },
+    {
+     "nick": "攜手結伴的春兔",
+     "cat": "雙界英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001001001352-2/",
+     "img": "eirik_spring_company_slide01"
+    }
+   ]
+  },
+  {
+   "name": "塞思",
+   "en": "Seth",
+   "slug": "seth",
+   "jp_name": "ゼト",
+   "jp": "ルネス王国の聖騎士でエイリークの護衛役。真銀の騎士の異名を持つ。忠誠心に篤く、真面目な性格。ルネス城陥落の際、国王の命によりエイリークを守りルネス城を脱出する。",
+   "profile": "鲁内斯王国的圣骑士，担任艾瑞珂的护卫，人称“真银之骑士”。忠心耿耿，性格认真。鲁内斯城陷落时，奉国王之命保护艾瑞珂逃出了鲁内斯城。",
+   "feh": [
+    {
+     "nick": "純銀的聖騎士",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001003000160/",
+     "img": "seth_silver_knight_slide01"
+    },
+    {
+     "nick": "海邊的忠臣",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001003000826-2/",
+     "img": "seth_seaside_retainer_slide01"
+    }
+   ]
+  },
+  {
+   "name": "弗朗茨",
+   "en": "Franz",
+   "slug": "franz",
+   "feh": [
+    {
+     "nick": "真誠的騎士",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001006001335-2/",
+     "img": "franz_the_faithful_slide01"
+    }
+   ]
+  },
+  {
+   "name": "吉利安姆",
+   "en": "Gilliam",
+   "slug": "gilliam",
+   "feh": [
+    {
+     "nick": "寂靜的重壁",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07002005000929-2/",
+     "img": "gilliam_wall_of_silence_slide01"
+    }
+   ]
+  },
+  {
+   "name": "瓦内萨",
+   "en": "Vanessa",
+   "slug": "vanessa",
+   "feh": [
+    {
+     "nick": "堅強的綠翼",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07002004000930-2/",
+     "img": "vanessa_dutiful_rider_slide01"
+    }
+   ]
+  },
+  {
+   "name": "摩达",
+   "en": "Moulder",
+   "slug": "moulder",
+   "feh": []
+  },
+  {
+   "name": "罗斯",
+   "en": "Ross",
+   "slug": "ross",
+   "feh": [
+    {
+     "nick": "繼承的力士",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001025000445/",
+     "img": "ross_his_fathers_son_slide01"
+    }
+   ]
+  },
+  {
+   "name": "加西亚",
+   "en": "Garcia",
+   "slug": "garcia",
+   "feh": [
+    {
+     "nick": "重新振作的力士",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001024901337-2/",
+     "img": "garcia_warrior_reborn_slide01"
+    }
+   ]
+  },
+  {
+   "name": "梅米",
+   "en": "Neimi",
+   "slug": "neimi",
+   "feh": [
+    {
+     "nick": "愛哭的獵人",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001012000758-2/",
+     "img": "namy_tearful_archer_slide01"
+    }
+   ]
+  },
+  {
+   "name": "科曼",
+   "en": "Colm",
+   "slug": "colm",
+   "feh": [
+    {
+     "nick": "本領高強的盜賊",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001011000757-2/",
+     "img": "coma_capable_thief_slide01"
+    }
+   ]
+  },
+  {
+   "name": "阿斯雷",
+   "en": "Artur",
+   "slug": "artur",
+   "feh": [
+    {
+     "nick": "白銀修道士",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001022000746-2/",
+     "img": "asley_silver_saint_slide01"
+    }
+   ]
+  },
+  {
+   "name": "露忒",
+   "en": "Lute",
+   "slug": "lute",
+   "feh": [
+    {
+     "nick": "智見非凡的魔道",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001021000188-2/",
+     "img": "lute_prodigy_slide01"
+    },
+    {
+     "nick": "盛夏的求道者",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001021000533-2/",
+     "img": "lute_summer_prodigy_slide01"
+    }
+   ]
+  },
+  {
+   "name": "娜塔莎",
+   "en": "Natasha",
+   "slug": "natasha",
+   "feh": [
+    {
+     "nick": "治癒聖女",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003015000597-2/",
+     "img": "natasha_sacred_healer_slide01"
+    }
+   ]
+  },
+  {
+   "name": "约书亚",
+   "en": "Joshua",
+   "slug": "joshua",
+   "jp_name": "ヨシュア",
+   "jp": "かけごと好きの傭兵剣士。つかみどころのない性格をしている。グラド帝国軍に雇われた傭兵として敵対するが、故あってエイリーク達の味方をすることになる。",
+   "profile": "喜欢赌博的佣兵剑士，性格让人捉摸不透。起初作为古拉德帝国军雇用的佣兵与我方为敌，后来因故成了艾瑞珂等人的伙伴。",
+   "feh": [
+    {
+     "nick": "飄忽不定",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07004001000190-2/",
+     "img": "jhosua_tempest_king_slide01"
+    },
+    {
+     "nick": "南國的賭徒",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07004001000534-2/",
+     "img": "jhosua_tropical_gambler_slide01"
+    },
+    {
+     "nick": "決意的飄忽不定",
+     "cat": "開花英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07004001000755-2/",
+     "img": "jhosua_resolute_tempest_slide01"
+    }
+   ]
+  },
+  {
+   "name": "伊弗列姆",
+   "en": "Ephraim",
+   "slug": "ephraim",
+   "jp_name": "エフラム",
+   "jp": "ルネス王国・王子。エイリークの双子の兄。正義感が強く、行動的な性格。王子としての風格と気品を持つが、王宮で大人しくしているタイプではない。彼の槍技は、ルネス騎士団からも一目置かれるほどであり、その成長が期待される。グラド帝国に侵略された際、行方不明となる。",
+   "profile": "鲁内斯王国的王子，艾瑞珂的双胞胎哥哥。正义感强，敢作敢为。虽有王子的风度与气质，却不是会在王宫里安分待着的类型。他的枪术连鲁内斯骑士团都另眼相看，众人对他的成长寄予厚望。古拉德帝国入侵时下落不明。",
+   "feh": [
+    {
+     "nick": "碧空的勇猛王子",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001002000100-2/",
+     "img": "ephraim_restoration_lord_slide01"
+    },
+    {
+     "nick": "傳承勇猛王子",
+     "cat": "傳承英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/ephraim_legendary_lord/",
+     "img": "ephraim_legendary_lord_slide01"
+    },
+    {
+     "nick": "雙聖的勇猛王子",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001002000281-2/",
+     "img": "ephram_sacred_twin_lord_slide01"
+    },
+    {
+     "nick": "英勇的光輝",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001002000319-2/",
+     "img": "ephram_sparkling_gallantly_slide01"
+    },
+    {
+     "nick": "連翼的王子與皇子",
+     "cat": "連翼英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001002000441/",
+     "img": "ephraim_dynastic_duo_slide01"
+    },
+    {
+     "nick": "英勇的炎陽",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001002000965-2/",
+     "img": "ephram_sunshine_valiant_slide01"
+    },
+    {
+     "nick": "胸懷仁義的王子",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001002001059-2/",
+     "img": "ephram_ardent_prince_slide01"
+    }
+   ]
+  },
+  {
+   "name": "弗鲁迪",
+   "en": "Forde",
+   "slug": "forde",
+   "feh": [
+    {
+     "nick": "奔放的騎士",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001005001121-2/",
+     "img": "forde_unfettered_knight_slide01"
+    }
+   ]
+  },
+  {
+   "name": "凯尔",
+   "en": "Kyle",
+   "slug": "kyle",
+   "feh": [
+    {
+     "nick": "熱情的騎士",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001004001120-2/",
+     "img": "kyle_zealous_knight_slide01"
+    }
+   ]
+  },
+  {
+   "name": "奥尔森",
+   "en": "Orson",
+   "slug": "orson",
+   "feh": [
+    {
+     "nick": "瘋狂的愛慕",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07001009000659-2/",
+     "img": "olson_passions_folly_slide01"
+    }
+   ]
+  },
+  {
+   "name": "塔娜",
+   "en": "Tana",
+   "slug": "tana",
+   "feh": [
+    {
+     "nick": "翱翔天際的公主",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07002002000163/",
+     "img": "tana_winged_princess_slide01"
+    },
+    {
+     "nick": "奔放的公主",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07002002000262-2/",
+     "img": "turner_noble_and_nimble_slide01"
+    },
+    {
+     "nick": "弗萊利亞的明星",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07002002000650-2/",
+     "img": "turner_frelian_starlight_slide01"
+    },
+    {
+     "nick": "溫暖的情誼",
+     "cat": "雙界英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07002002000845-2/",
+     "img": "turner_soothing_warmth_slide01"
+    },
+    {
+     "nick": "飛向未來的公主",
+     "cat": "魔器英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07002002000928-2/",
+     "img": "turner_soaring_princess_slide01"
+    },
+    {
+     "nick": "翱翔天際的新春",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07002002001189-2/",
+     "img": "turner_soaring_new_year_slide01"
+    }
+   ]
+  },
+  {
+   "name": "阿米莉娅",
+   "en": "Amelia",
+   "slug": "amelia",
+   "feh": [
+    {
+     "nick": "戰場之花",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003021000162-2/",
+     "img": "amelia_rose_of_the_war_slide01"
+    },
+    {
+     "nick": "開花的才能",
+     "cat": "開花英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003021001119-2/",
+     "img": "amelia_blossoming_talent_slide01"
+    }
+   ]
+  },
+  {
+   "name": "希尼亚斯",
+   "en": "Innes",
+   "slug": "innes",
+   "feh": [
+    {
+     "nick": "謀略的王子",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07002001000161/",
+     "img": "innes_regal_strategician_slide01"
+    },
+    {
+     "nick": "其實會游泳",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07002001000263-2/",
+     "img": "heanius_flawless_form_slide01"
+    },
+    {
+     "nick": "弗萊利亞的月光",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07002001000653-2/",
+     "img": "heanius_frelian_moonlight_slide01"
+    },
+    {
+     "nick": "射穿元旦",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07002001001190-2/",
+     "img": "heanius_new_years_aim_slide01"
+    }
+   ]
+  },
+  {
+   "name": "杰斯特",
+   "en": "Gerik",
+   "slug": "gerik",
+   "feh": [
+    {
+     "nick": "沙漠之虎",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07004010000442/",
+     "img": "gerik_desert_tiger_slide01"
+    }
+   ]
+  },
+  {
+   "name": "特缇斯",
+   "en": "Tethys",
+   "slug": "tethys",
+   "jp_name": "テティス",
+   "jp": "大人の色香が漂うセクシーな踊り子。妖艶な舞で周囲を魅了するも、意中の男性には一途な面を見せる。年の離れた弟ユアンと傭兵団に所属。",
+   "profile": "散发着成熟韵味的性感舞女。以妖艳的舞姿令周围的人着迷，对心仪的男性却十分专一。和年龄相差很大的弟弟尤恩一起隶属于佣兵团。",
+   "feh": [
+    {
+     "nick": "艷美之舞",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07004012000444/",
+     "img": "tethys_beloved_dancer_slide01"
+    },
+    {
+     "nick": "熱沙舞姬",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07004012001192-2/",
+     "img": "tethys_dancing_sands_slide01"
+    }
+   ]
+  },
+  {
+   "name": "玛莉卡",
+   "en": "Marisa",
+   "slug": "marisa",
+   "feh": [
+    {
+     "nick": "緋閃",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07004011000212-2/",
+     "img": "marica_crimson_flash_slide01"
+    },
+    {
+     "nick": "緋閃之兔",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07004011000356/",
+     "img": "marisa_crimson_rabbit_slide01"
+    },
+    {
+     "nick": "繼承意志的雙劍",
+     "cat": "雙界英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07004011001191-2/",
+     "img": "marica_willful_blades_slide01"
+    }
+   ]
+  },
+  {
+   "name": "拉切尔",
+   "en": "L'Arachel",
+   "slug": "larachel",
+   "jp_name": "ラーチェル",
+   "jp": "魔物退治の旅を続ける美少女。正義感が強く、信心深い。各地に湧き出した魔物を成敗するために、ドズラとレナックという仲間を連れて旅をしている。実は高貴な身分の者らしい。",
+   "profile": "为讨伐魔物而四处旅行的美少女。正义感强，信仰虔诚。为了惩治在各地涌现的魔物，带着多兹拉和雷纳克两名同伴踏上旅途。据说其实身份高贵。",
+   "feh": [
+    {
+     "nick": "光之聖公主",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07005001000211-2/",
+     "img": "larchel_princess_of_light_slide01"
+    },
+    {
+     "nick": "收穫祭的聖公主",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07005001000430/",
+     "img": "larachel_harvest_princess_slide01"
+    },
+    {
+     "nick": "羅斯通正義的志向",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07005001000652-2/",
+     "img": "larchel_seeker_of_justice_slide01"
+    },
+    {
+     "nick": "夏日景緻的聖公主",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07005001000964-2/",
+     "img": "larchel_summer_princess_slide01"
+    },
+    {
+     "nick": "手持聖杖的美麗公主",
+     "cat": "魔器英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07005001001333-2/",
+     "img": "larchel_justice-armed_slide01"
+    }
+   ]
+  },
+  {
+   "name": "多兹拉",
+   "en": "Dozla",
+   "slug": "dozla",
+   "feh": [
+    {
+     "nick": "收穫祭的侍者",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07005002000431/",
+     "img": "dozla_harvest_attendant_slide01"
+    }
+   ]
+  },
+  {
+   "name": "塞勒夫",
+   "en": "Saleh",
+   "slug": "saleh",
+   "jp_name": "サレフ",
+   "jp": "高い魔法力で、理魔法を自在に操る賢者。秘境の里に生まれ、一種独特の空気を漂わせている。口数は少ないが、心優しい性格。",
+   "profile": "凭借强大的魔力自如操纵理魔法的贤者。出生于秘境中的村落，散发着一种独特的气质。话不多，但心地善良。",
+   "feh": [
+    {
+     "nick": "賢者的春祭",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07007002000642-2/",
+     "img": "salef_vernal_sage_slide01"
+    }
+   ]
+  },
+  {
+   "name": "尤恩",
+   "en": "Ewan",
+   "slug": "ewan",
+   "feh": [
+    {
+     "nick": "天真無邪的魔道",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07004013000443/",
+     "img": "ewan_eager_student_slide01"
+    }
+   ]
+  },
+  {
+   "name": "库格",
+   "en": "Cormag",
+   "slug": "cormag",
+   "feh": [
+    {
+     "nick": "孤高之槍",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003011000446/",
+     "img": "cormag_aloof_lanceman_slide01"
+    }
+   ]
+  },
+  {
+   "name": "雷纳克",
+   "en": "Rennac",
+   "slug": "rennac",
+   "feh": [
+    {
+     "nick": "悲嘆的盜賊",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07005011000756-2/",
+     "img": "renac_rich_merchant_slide01"
+    }
+   ]
+  },
+  {
+   "name": "杜塞尔",
+   "en": "Duessel",
+   "slug": "duessel",
+   "feh": [
+    {
+     "nick": "黑曜石",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003002000595-2/",
+     "img": "dussel_obsidian_slide01"
+    }
+   ]
+  },
+  {
+   "name": "诺鲁",
+   "en": "Knoll",
+   "slug": "knoll",
+   "feh": [
+    {
+     "nick": "來自黑暗的預知",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003013000598-2/",
+     "img": "nord_darkness_watcher_slide01"
+    }
+   ]
+  },
+  {
+   "name": "梅尔",
+   "en": "Myrrh",
+   "slug": "myrrh",
+   "jp_name": "ミルラ",
+   "jp": "人でもなく魔でもない竜人族の少女。おとなしく、人見知りな性格だが、エフラムには心を開いている。大陸に起こった異変を人に知らせるため、主人公たちの前に現れる。",
+   "profile": "既非人类也非魔物的龙人族少女。性格文静、怕生，但对伊弗列姆敞开了心扉。为了把大陆上发生的异变告诉人们，出现在主角们面前。",
+   "feh": [
+    {
+     "nick": "純真的龍人",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07007001000210/",
+     "img": "myrrh_great_dragon_slide01"
+    },
+    {
+     "nick": "純真的妖怪",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07007001000300-2/",
+     "img": "myrrh_spooky_monster_slide01"
+    },
+    {
+     "nick": "春風締結的情誼",
+     "cat": "雙界英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07007001000638-2/",
+     "img": "myrrh_spring_harmony_slide01"
+    },
+    {
+     "nick": "守護的龍人",
+     "cat": "傳承英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07007001000809-2/",
+     "img": "myrrh_guardian_dragon_slide01"
+    },
+    {
+     "nick": "心愛的龍人大人",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07007001001061-2/",
+     "img": "myrrh_adored_dragon_slide01"
+    }
+   ]
+  },
+  {
+   "name": "西蕾尼",
+   "en": "Syrene",
+   "slug": "syrene",
+   "feh": [
+    {
+     "nick": "秀麗的綠翼",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07002003000931-2/",
+     "img": "sirene_graceful_rider_slide01"
+    }
+   ]
+  },
+  {
+   "name": "凯瑟达",
+   "en": "Caellach",
+   "slug": "caellach",
+   "feh": [
+    {
+     "nick": "虎眼石",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003007000599-2/",
+     "img": "kethelda_tiger_eye_slide01"
+    }
+   ]
+  },
+  {
+   "name": "依修梅娅",
+   "en": "Ismaire",
+   "slug": "ismaire",
+   "feh": []
+  },
+  {
+   "name": "塞莱娜",
+   "en": "Selena",
+   "slug": "selena",
+   "feh": [
+    {
+     "nick": "海邊的螢石",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003003000532-2/",
+     "img": "celina_sandbar_fluorspar_slide01"
+    },
+    {
+     "nick": "螢石",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003003000596-2/",
+     "img": "celina_fluorspar_slide01"
+    },
+    {
+     "nick": "暗藏愛意的螢光之將",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003003001060-2/",
+     "img": "celina_admiring_general_slide01"
+    }
+   ]
+  },
+  {
+   "name": "阿维",
+   "en": "Riev",
+   "slug": "riev",
+   "feh": [
+    {
+     "nick": "血碧石",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003005000759-2/",
+     "img": "abh_heretical_priest_slide01"
+    }
+   ]
+  },
+  {
+   "name": "格伦",
+   "en": "Glen",
+   "slug": "glen",
+   "feh": [
+    {
+     "nick": "日長石",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003004001123-2/",
+     "img": "glen_sunstone_slide01"
+    }
+   ]
+  },
+  {
+   "name": "沃尔塔",
+   "en": "Valter",
+   "slug": "valter",
+   "feh": [
+    {
+     "nick": "月光石",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003006000164-2/",
+     "img": "walter_dark_moonstone_slide01"
+    }
+   ]
+  },
+  {
+   "name": "法德",
+   "en": "Fado",
+   "slug": "fado",
+   "feh": []
+  },
+  {
+   "name": "利昂",
+   "en": "Lyon",
+   "slug": "lyon",
+   "feh": [
+    {
+     "nick": "影之皇子",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003001000213/",
+     "img": "lyon_shadow_prince_slide01"
+    },
+    {
+     "nick": "復甦的魔王",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003001000517-2/",
+     "img": "lyon_demon_king_slide01"
+    },
+    {
+     "nick": "格拉多的凝視",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003001000651-2/",
+     "img": "lyon_grados_gaze_slide01"
+    },
+    {
+     "nick": "陽光閃耀的皇子",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003001000825-2/",
+     "img": "lyon_sunlit_prince_slide01"
+    },
+    {
+     "nick": "溫和的皇子與公主",
+     "cat": "連翼英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003001001058-2/",
+     "img": "lyon_esteemed_royals_slide01"
+    },
+    {
+     "nick": "向薄暮起誓的淨罪",
+     "cat": "傳承英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003001001372-2/",
+     "img": "lyon_twilight_amends_slide01"
+    }
+   ]
+  },
+  {
+   "name": "海登",
+   "en": "Hayden",
+   "slug": "hayden",
+   "feh": []
+  },
+  {
+   "name": "彼加尔德",
+   "en": "Vigarde",
+   "slug": "vigarde",
+   "feh": [
+    {
+     "nick": "泰然之帝",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003000500932-2/",
+     "img": "vigard_silent_emperor_slide01"
+    },
+    {
+     "nick": "慈愛的皇帝",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07003000501062-2/",
+     "img": "vigard_warmhearted_sire_slide01"
+    }
+   ]
+  },
+  {
+   "name": "曼塞尔",
+   "en": "Mansel",
+   "slug": "mansel",
+   "feh": []
+  },
+  {
+   "name": "穆尔瓦",
+   "en": "Morva",
+   "slug": "morva",
+   "feh": [
+    {
+     "nick": "樹海的守護者",
+     "cat": "英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07007000501336-2/",
+     "img": "murva_darkling_warden_slide01"
+    }
+   ]
+  },
+  {
+   "name": "弗德斯",
+   "en": "Fomortiis",
+   "slug": "fomortiis",
+   "feh": [
+    {
+     "nick": "君臨黑暗的魔王",
+     "cat": "神階英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07009009000910-2/",
+     "img": "fodes_demon_king_slide01"
+    },
+    {
+     "nick": "漆黑的聖夜",
+     "cat": "超英雄",
+     "url": "https://guide.fire-emblem-heroes.com/zh/07009009001183-2/",
+     "img": "fodes_dark_of_night_slide01"
+    }
+   ]
+  }
+ ]
+}

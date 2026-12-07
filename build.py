@@ -57,8 +57,12 @@ def main():
     shutil.rmtree(site, ignore_errors=True)  # docs/ 全部由脚本生成，先清空，免得留下改名前的旧页面
     os.makedirs(site)
     shutil.copytree(os.path.join(here, 'music'), os.path.join(site, 'music'))
-    art = export_art(rom, tbl, faces, pages, units[0], items, site)
-    write_site(pages, glossary, units, items, music, recruit, enemies, extra, site, art)  # GitHub Pages：main 分支 /docs
+    chara = json.load(open(os.path.join(here, 'chara.json'), encoding='utf-8'))['chars']  # 角色主页：立绘、官网介绍、FEH 形象
+    for c in chara:
+        c['sf'] = os.path.exists(os.path.join(here, 'chara', 'art', c['slug'] + '.jpg'))
+    shutil.copytree(os.path.join(here, 'chara'), os.path.join(site, 'img', 'chara'))
+    art = export_art(rom, tbl, faces, pages, units[0], items, site, people=[c['name'] for c in chara])
+    write_site(pages, glossary, units, items, music, recruit, enemies, extra, site, art, chara=chara)  # GitHub Pages：main 分支 /docs
 
     # 自检：几处人工核对过的原文和数据
     assert '珀卡拉山脈' in text(rom, tbl, 0x893) and '卯足了劲' in text(rom, tbl, 0xC2C) and '砝码' in text(rom, tbl, 0xC81)  # 生僻字
@@ -95,6 +99,12 @@ def main():
     tower1 = extra[0][1]
     assert tower1['main'] and sum(u['gen'] for u in tower1['main']) == 16 and tower1['bonus'] == (-2, 5)
     assert not extra[-1][1]['skirmish']  # 梅雷卡那海岸的遭遇战表是开场敌军的副本
+    assert {c['name'] for c in chara} - set(art['portrait']) == {'弗德斯'}  # chara.json 的名字都对得上游戏里的人物（魔王弗德斯没有头像）
+    eirika = open(os.path.join(site, 'chara', 'eirika.html'), encoding='utf-8').read()  # 官网介绍、立绘、FEH 形象、支援、结局
+    assert '鲁内斯王国的公主' in eirika and 'img/chara/art/eirika.jpg' in eirika and eirika.count('img/chara/feh/') == 9 and 'support/sup' in eirika
+    assert sum(c['sf'] for c in chara) == 29 and sum(len(c['feh']) for c in chara) == 89
+    orson = open(os.path.join(site, 'chara', 'orson.html'), encoding='utf-8').read()  # 两次加入的初期能力各一行
+    assert '<td>第5章外传</td>' in orson and '<td>通关后</td>' in orson
     print('完成：', out, site)
 
 

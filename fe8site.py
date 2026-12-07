@@ -3,6 +3,7 @@
 网站结构：
   index.html                首页：章节目录
   story/c00.html…           各章剧情，story/epilogue.html 结局与后日谈
+  chara/index.html          角色一览，chara/<英文名>.html 角色主页（官方立绘与简介、能力、支援、结局、FEH 形象）
   support/index.html        支援目录，support/supXX.html 每个角色的支援对话
   data/                     资料：角色（含入手方式）、职业、武器与道具、敌军配置、名词表
   other/                    阵亡与撤退台词、系统与说明文本、游戏音乐
@@ -21,7 +22,7 @@ COVER = 'bg/30'  # 首页封面：城堡
 GROUP_ORDER = ('序章～第8章', '艾瑞珂篇', '伊弗列姆篇', '第15章～终章')
 PATHS = {'支援对话': 'support/index.html', '阵亡与撤退台词': 'other/death.html',
          '结局与后日谈': 'story/epilogue.html', '其他文本（系统、说明、菜单等）': 'other/misc.html'}
-NAV = (('剧情', 'story', 'index.html'), ('支援', 'support', 'support/index.html'),
+NAV = (('剧情', 'story', 'index.html'), ('角色', 'chara', 'chara/index.html'), ('支援', 'support', 'support/index.html'),
        ('资料', 'data', 'data/characters.html'), ('其他', 'other', 'other/death.html'), ('搜索', 'search', 'search.html'))
 TABS = {'data': (('角色', 'data/characters.html'), ('职业', 'data/classes.html'), ('武器与道具', 'data/items.html'),
                  ('敌军配置', 'data/enemies.html'), ('名词表', 'data/names.html')),
@@ -40,10 +41,10 @@ def page_path(p):
     return f'story/c{p["name"][:2]}.html' if p['name'][:2].isdigit() else PATHS[p['name']]
 
 
-def write_site(pages, glossary, units, items, music, recruit, enemies, extra_maps, site, art):
+def write_site(pages, glossary, units, items, music, recruit, enemies, extra_maps, site, art, chara=()):
     """生成整个网站。units / items: fe8text.unit_data / item_data 的结果；music / recruit: music.json / recruit.json；
     enemies: 与剧情章节页对齐，每页 [(路线名, fe8text.chapter_enemies 的结果)]；extra_maps: [(地图名, chapter_enemies 的结果)]（塔、遗迹等）；
-    art: export_art 的结果。"""
+    art: export_art 的结果；chara: chara.json 的 'chars'（有主页的角色）。"""
     found = []  # 全文搜索的索引：[(页面路径, 出处, 文本ID, 纯文本)]
     with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'fe8site.css'), encoding='utf-8') as f:
         css = f.read()
@@ -73,6 +74,11 @@ def write_site(pages, glossary, units, items, music, recruit, enemies, extra_map
     def who(name):  # 头像 + 名字；每个角色固定一个颜色
         return f'{face(name)}<b style="--h:{zlib.crc32(name.encode()) % 360}">{esc(name)}</b>'
 
+    home = {c['name']: f'{LINK}chara/{c["slug"]}.html' for c in chara}
+
+    def who_link(name):  # 有角色主页的名字链到主页
+        return f'<a class="who" href="{home[name]}">{who(name)}</a>' if name in home else who(name)
+
     def line(sp, s):
         return f'<p>{who(sp)}：{esc(s)}</p>' if sp else f'<p>{esc(s)}</p>'
 
@@ -97,19 +103,23 @@ def write_site(pages, glossary, units, items, music, recruit, enemies, extra_map
         return f'<nav class="pager top">{top}</nav>', f'<nav class="pager">{big}</nav>'
 
     def article(t, tag, lines, src, head=True):
-        """一段文本 -> HTML。src: (页面路径, 出处)，记进搜索索引。head=False 时不显示 #编号（结局卡片），锚点照留给搜索跳转。"""
-        found.append((*src, t, '\n'.join(f'{sp}：{x}' if sp else x for sp, x in lines)))
+        """一段文本 -> HTML。src: (页面路径, 出处)，记进搜索索引；None 表示转载（角色主页），不重复索引。
+        head=False 时不显示 #编号（结局卡片），锚点照留给搜索跳转。"""
+        if src:
+            found.append((*src, t, '\n'.join(f'{sp}：{x}' if sp else x for sp, x in lines)))
         tag_html = f'<span class="tag">{esc(tag)}</span>' if tag else ''
         header = f'<header><a href="#t{t:04X}">#{t:04X}</a>{tag_html}</header>' if head else ''
         return f'<article id="t{t:04X}">{header}' + ''.join(line(sp, s) for sp, s in lines) + '</article>'
 
-    def ending_card(j, c, path):  # 头像（翻转成面朝正文）+ 称号与名字 + 各段结局
+    def ending_card(j, c, path):  # 头像（翻转成面朝正文）+ 称号与名字 + 各段结局；path=None：角色主页转载，不进搜索索引
         pics = ''.join(f'<img src="{LINK}{art["portrait"][n]}" alt="{esc(n)}" loading="lazy">' for n in c['who'] if n in art['portrait'])
         epithet, name = c['title']
-        src = (path, '结局与后日谈　' + name)
-        found.extend((*src, t, '　'.join(c['title'])) for t in c['ids'])
+        src = path and (path, '结局与后日谈　' + name)
+        if src:
+            found.extend((*src, t, '　'.join(c['title'])) for t in c['ids'])
+        names = ' × '.join(f'<a href="{home[n]}">{esc(n)}</a>' if n in home else esc(n) for n in name.split(' × '))
         h3 = (''.join(f'<span id="t{t:04X}"></span>' for t in c['ids'])
-              + (f'<small>{esc(epithet)}</small>' if epithet else '') + esc(name))
+              + (f'<small>{esc(epithet)}</small>' if epithet else '') + names)
         return (f'<section class="ed" id="s{j}"><div class="pic">{pics or "<i></i>"}</div>'
                 f'<div><h3>{h3}</h3>{"".join(article(*x, src, head=False) for x in c["texts"])}</div></section>')
 
@@ -174,7 +184,8 @@ def write_site(pages, glossary, units, items, music, recruit, enemies, extra_map
         if page_path(p).startswith('other/'):
             text_page(p, page_path(p))
 
-    write_data(doc, units, items, glossary, recruit, who, chapters)
+    write_data(doc, units, items, glossary, recruit, who_link, chapters)
+    write_chara(doc, chara, pages, units, recruit, glossary, art, who, article, ending_card, pagers, chapters)
     write_enemies(doc, chapters, enemies, extra_maps)
     write_home(doc, chapters, epilogue)
     write_search(doc, found, site)
@@ -299,6 +310,147 @@ def write_data(doc, units, items, glossary, recruit, who, chapters):
     sections_page(doc, 'data/names.html', '名词表', '', parts, sort=False)
 
 
+ILL_SRC = 'https://www.nintendo.co.jp/n08/be8j/chara/index.html'
+ART_SRC = 'https://serenesforest.net/gallery/sacred-stones/'
+FEH_SRC = 'https://guide.fire-emblem-heroes.com/zh/category/character/'
+LIGHTBOX_JS = ('(function(){var d=document.getElementById("lb"),im=d.querySelector("img"),cap=d.querySelector("p"),a=d.querySelector("a");'
+               'document.querySelectorAll(".gallery a").forEach(function(g){g.onclick=function(){if(!d.showModal)return true;'
+               'im.src=g.querySelector("img").src;cap.innerHTML=g.querySelector("span").innerHTML;a.href=g.href;d.showModal();return false}});'
+               'd.onclick=function(e){if(e.target==d||e.target.tagName=="BUTTON")d.close()}})()')  # FEH 画廊：点图在页内看大图
+
+
+def write_chara(doc, chara, pages, units, recruit, glossary, art, who, article, ending_card, pagers, chapters):
+    """角色主页：chara/index.html 一览 + 每人一页。官方立绘与简介、FEH 形象来自 chara.json（图片在 docs/img/chara/），
+    其余（能力、入手方式、支援、出场章节、结局、阵亡台词）取自网站其他页面用的同一份数据。"""
+    if not chara:
+        return
+    chars, _, classes = units
+    names = {c['name'] for c in chara}
+    chap = {p['title'].partition('　')[0]: LINK + page_path(p) for p in chapters}
+    desc = {}
+    for kind, _, n, d in glossary[1:]:
+        if kind == '人物':
+            desc.setdefault(n, d)
+    joins = {}
+    for sec in recruit['sections']:
+        for r in sec['rows']:
+            joins.setdefault(r['name'], []).append((sec['title'], r))
+    hub = {n: (sl, partners) for n, sl, partners in next(p for p in pages if p.get('hub'))['hub']}
+    death = {}  # 名字 -> [(小标题, 文本)]：小标题是「三角攻击」「见习职业分支转职」之类，本人的阵亡台词没有小标题
+    for head, items in next(p for p in pages if p['name'] == '阵亡与撤退台词')['sections']:
+        n, _, extra = head.partition('（')
+        death.setdefault(n, []).append((extra.rstrip('）'), items))
+    endings = next(p for p in pages if p.get('endings'))['endings']
+    seen = {}  # 名字 -> [(章节标签, 页面路径, 第一次开口的文本ID, 台词句数)]
+    for p in chapters:
+        count, first = Counter(), {}
+        for _, items in p['sections']:
+            for t, _, lines in items:
+                for sp, _ in lines:
+                    if sp in names:
+                        count[sp] += 1
+                        first.setdefault(sp, t)
+        for n in count:
+            seen.setdefault(n, []).append((p['title'].partition('　')[0], page_path(p), first[n], count[n]))
+    growth_stats = [s for s in STATS if s not in ('体格', '移动')]
+    chips = lambda links: f'<div class="chips">{links}</div>'
+    lv = lambda v: v if isinstance(v, int) else (esc(v), int(v.split('／')[0]))
+
+    seq = [(f'chara/{c["slug"]}.html', c['name']) for c in chara]
+    for i, c in enumerate(chara):
+        n, path = c['name'], seq[i][0]
+        parts = []
+        mine = sorted((u for u in chars if u['name'] == n), key=lambda u: u['post'])  # 奥尔森：第5章外传的一条在前
+        if mine:
+            when = lambda u: esc(u['note']) if len(mine) > 1 else '加入时'
+            body = '<h3>初期能力</h3>' + stat_table(['', '职业', 'Lv', *STATS], [
+                (when(u), [esc(classes[u['class']]['label']), lv(u['lv'])] + [u['base'][s] for s in STATS]) for u in mine])
+            if any(isinstance(u['lv'], str) for u in mine):
+                body += '<p class="note">两篇加入等级不同，等级写成「艾瑞珂篇／伊弗列姆篇」，能力是艾瑞珂篇的数值。</p>'
+            g = [mine[0]['growth'][s] for s in growth_stats]
+            if any(g):
+                body += '<h3>成长率（%）</h3>' + stat_table(['', *growth_stats, '合计'], [('成长率', g + [sum(g)])], heat=len(growth_stats))
+            parts.append(('能力', f'<div class="cs">{body}</div>'))
+        cards = [(g, e) for g, _, es in endings for e in es if n in e['who']]
+        if cards:
+            body, last = '', None
+            for k, (g, e) in enumerate(cards):
+                body += (f'<h3>{esc(g)}</h3>' if g != last else '') + ending_card(k, e, None)
+                last = g
+            parts.append(('结局', body))
+        if n in death:
+            parts.append(('阵亡与撤退台词', ''.join(
+                (f'<h3>{esc(extra)}</h3>' if extra else '') + ''.join(article(t, tag, lines, None) for t, tag, lines in items)
+                for extra, items in sorted(death[n], key=lambda x: x[0] != ''))))
+        if n in seen:
+            parts.append(('出场章节', f'<details class="more"><summary>出场 {len(seen[n])} 章，共 {sum(k for *_, k in seen[n])} 句台词</summary>'
+                                   '<p class="note">数字是该章里的台词句数，点章节跳到第一次开口的地方。</p>' + chips(''.join(
+                                       f'<a href="{LINK}{p}#t{t:04X}">{esc(lab)}<small>{k}</small></a>' for lab, p, t, k in seen[n]))
+                                   + '</details>'))
+
+        # 上方：官方立绘 + 游戏头像与名字、人物说明、官方介绍、职业 / 加入 / 支援
+        if c.get('sf'):
+            big = f'<figure class="art sf"><img src="{LINK}img/chara/art/{c["slug"]}.jpg" alt="{esc(n)}的官方立绘"></figure>'
+        elif c['feh']:  # 没有官方立绘的，用 FEH 的普通版本
+            f = next((f for f in c['feh'] if f['cat'] == '英雄'), c['feh'][0])
+            big = f'<figure class="art feh"><img src="{LINK}img/chara/feh/{f["img"]}.webp" alt="{esc(n)}（FEH）"></figure>'
+        else:
+            big = ''
+        pt = art['portrait'].get(n)
+        facts = []
+        if mine:
+            facts.append(('职业', '／'.join(dict.fromkeys(esc(classes[u['class']]['name']) for u in mine))))
+        if n in joins:
+            facts.append(('加入', ''.join(
+                f'<p>{f"<small>{esc(label)}</small>" if len(joins[n]) > 1 else ""}'
+                + '、'.join(f'<a href="{chap[x]}">{esc(x)}</a>' if x in chap else esc(x) for x in r['ch'])
+                + f'<br>{esc(r["how"])}</p>' for label, r in joins[n])))
+        if n in hub:  # 点对象跳到支援对话，小字是可进行的支援等级
+            sl, partners = hub[n]
+            facts.append(('支援', chips(''.join(
+                f'<a class="f" href="{LINK}support/{sl}.html#s{j}">{who(o)}<small>{esc(levels)}</small></a>' for o, j, levels in partners))))
+        hero = ('<section class="hero">' + big + '<div class="id"><div class="name">' + (f'<img class="pt" src="{LINK}{pt}" alt="">' if pt else '')
+                + f'<h1><small>{esc(c["en"])}{"　" + esc(c["jp_name"]) if "jp_name" in c else ""}</small>{esc(n)}</h1></div>'
+                + (f'<p class="desc">{esc(desc[n]).replace(" ", "<br>")}</p>' if desc.get(n) else '')
+                + (f'<div class="intro"><p>{esc(c["profile"])}</p><details class="orig"><summary>日文原文</summary>'
+                   f'<p lang="ja">{esc(c["jp"])}</p></details></div>' if 'profile' in c else '')
+                + ('<dl>' + ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in facts) + '</dl>' if facts else '') + '</div></section>')
+
+        gallery = ''
+        if c['feh']:
+            gallery = ('<h2 id="feh">《火焰纹章 英雄》中的形象</h2>'
+                       '<p class="note">手游《火焰纹章 英雄》里的各个版本，称号保留官方中文（繁体）原文。点图看大图，大图下方可以打开官方攻略站的介绍。</p>'
+                       '<ul class="gallery">' + ''.join(
+                           f'<li><a href="{esc(f["url"])}" target="_blank" rel="noopener"><img src="{LINK}img/chara/feh/{f["img"]}.webp" '
+                           f'alt="" loading="lazy"><span><small>{esc(f["cat"])}</small>{esc(f["nick"])}</span></a></li>' for f in c['feh'])
+                       + '</ul><dialog id="lb"><button type="button" aria-label="关闭">×</button><img alt=""><p></p>'
+                       '<a target="_blank" rel="noopener">在官方攻略站查看介绍</a></dialog>' + f'<script>{LIGHTBOX_JS}</script>')
+        toc = [(f'#k{j}', h) for j, (h, _) in enumerate(parts)] + ([('#feh', 'FEH 形象')] if c['feh'] else [])
+        credit = ([f'立绘出自 <a href="{ART_SRC}" target="_blank" rel="noopener">Serenes Forest 的《圣魔之光石》图库</a>'
+                   '（官方插画；取自画集扫描页的，去掉了底纹、文字和相邻的人物）。'] if c.get('sf') else []) + \
+                 ([f'官方介绍出自<a href="{ILL_SRC}" target="_blank" rel="noopener">任天堂官网的《圣魔之光石》角色介绍</a>，由日文译出。'] if 'profile' in c else []) + \
+                 ([f'FEH 形象出自<a href="{FEH_SRC}" target="_blank" rel="noopener">《火焰纹章 英雄》官方攻略站</a>。'] if c['feh'] else [])
+        top, bottom = pagers(seq, i, '上一位', '下一位')
+        doc(path, n, top + hero + '<div class="cb"><nav class="toc">'
+            + ''.join(f'<a href="{h}">{t}</a>' for h, t in toc) + '</nav><div class="sec">'
+            + ''.join(f'<h2 id="k{j}">{h}</h2>{body}' for j, (h, body) in enumerate(parts)) + gallery
+            + (f'<p class="note credit">{"".join(credit)}图片版权归 Nintendo / INTELLIGENT SYSTEMS 所有。</p>' if credit else '') + '</div></div>',
+            wide=True, pager=bottom)
+
+    def card(c):
+        pt = art['portrait'].get(c['name'])
+        pic = (f'<img src="{LINK}{pt}" alt="" loading="lazy">' if pt else  # 没有游戏头像的（魔王弗德斯）用 FEH 形象
+               f'<img class="feh" src="{LINK}img/chara/feh/{c["feh"][0]["img"]}.webp" alt="" loading="lazy">' if c['feh'] else '<i></i>')
+        return f'<li><a href="{LINK}chara/{c["slug"]}.html">{pic}<span>{esc(c["name"])}</span></a></li>'
+    grid = lambda cs: '<ul class="people">' + ''.join(card(c) for c in cs) + '</ul>'
+    doc('chara/index.html', '角色',
+        '<h1>角色</h1><p class="note">点头像打开角色主页：官方立绘与介绍、能力、入手方式、支援、出场章节、结局、阵亡台词，'
+        '以及手游《火焰纹章 英雄》里的形象。我方角色按加入顺序排列，通关后才能加入的排在最后。</p>'
+        '<h2>我方角色</h2>' + grid(c for c in chara if c['name'] in joins)
+        + '<h2>其他人物</h2><p class="note">不能加入我方，但有官方立绘或 FEH 形象的人物。</p>' + grid(c for c in chara if c['name'] not in joins),
+        wide=True)
+
+
 def write_enemies(doc, chapters, enemies, extra_maps):
     """敌军配置：每张地图的开场敌军（困难模式追加的另列）、头目、按回合和按条件出现的增援、遭遇战的三组敌军。"""
     cls = lambda u: f'随机：{u["class"]}' if u['gen'] else u['class']
@@ -371,7 +523,7 @@ def write_home(doc, chapters, epilogue):
         return k
 
     grid = lambda ps: '<ul class="chapters">' + ''.join(card(p, first_img(p)) for p in ps) + '</ul>'
-    quick = (('支援对话', 'support/index.html'), ('角色入手方式', 'data/characters.html'), ('角色成长率', 'data/characters.html#s5'),
+    quick = (('角色主页', 'chara/index.html'), ('支援对话', 'support/index.html'), ('角色入手方式', 'data/characters.html'), ('角色成长率', 'data/characters.html#s5'),
              ('职业上限与成长率', 'data/classes.html'), ('武器与道具', 'data/items.html'), ('敌军配置', 'data/enemies.html'),
              ('塔与遗迹', 'data/enemies.html#tower'), ('名词表', 'data/names.html'), ('游戏音乐', 'other/music.html'),
              ('阵亡与撤退台词', 'other/death.html'), ('结局与后日谈', 'story/epilogue.html'))
@@ -455,9 +607,9 @@ def write_music(doc, music):
         f'<ol class="tracks">{rows}</ol><script>{MUSIC_JS}</script>')
 
 
-def export_art(rom, tbl, faces, pages, chars, items, site):
+def export_art(rom, tbl, faces, pages, chars, items, site, people=()):
     """生成网页用到的图片（docs/img/）：说话人头像 f/（脸部 56×56）、支援和结局角色大头像 p/（96×80）、
-    对话背景 bg/（240×160）、道具图标 i/（16×16）。返回 {'face': {名字: 路径}, 'portrait': {名字: 路径}}。"""
+    对话背景 bg/（240×160）、道具图标 i/（16×16）。people：有角色主页的人，也导出大头像。返回 {'face': {名字: 路径}, 'portrait': {名字: 路径}}。"""
     name_pid = {}  # 名字 -> 头像编号：人物表登记的优先，其次头像名单
     for _, nid, a in table(rom, tbl, CHAR_TABLE, 0x34, 4):
         if rom.u16(a + 6):
@@ -465,7 +617,7 @@ def export_art(rom, tbl, faces, pages, chars, items, site):
     for pid, name in sorted(faces.items()):
         if name:
             name_pid.setdefault(name, pid)
-    speakers, scenes, portraits = {c['name'] for c in chars}, {COVER}, set()
+    speakers, scenes, portraits = {c['name'] for c in chars}, {COVER}, set(people)
 
     def walk(ps):
         for p in ps:
