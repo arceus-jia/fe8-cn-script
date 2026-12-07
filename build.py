@@ -101,8 +101,10 @@ def main():
     assert not extra[-1][1]['skirmish']  # 梅雷卡那海岸的遭遇战表是开场敌军的副本
     assert {c['name'] for c in chara} - set(art['portrait']) == {'弗德斯'}  # chara.json 的名字都对得上游戏里的人物（魔王弗德斯没有头像）
     eirika = open(os.path.join(site, 'chara', 'eirika.html'), encoding='utf-8').read()  # 官网介绍、立绘、FEH 形象、支援、结局
-    assert '鲁内斯王国的公主' in eirika and 'img/chara/art/eirika.jpg' in eirika and eirika.count('img/chara/feh/') == 9 and 'support/sup' in eirika
-    assert sum(c['sf'] for c in chara) == 29 and sum(len(c['feh']) for c in chara) == 89
+    assert '鲁内斯王国的公主' in eirika and 'img/chara/art/eirika.jpg' in eirika and eirika.count('img/chara/feh/') == 10 and 'support/sup' in eirika
+    assert sum(c['sf'] for c in chara) == 29 and sum(len(c['feh']) for c in chara) == 94
+    ephraim = open(os.path.join(site, 'chara', 'ephraim.html'), encoding='utf-8').read()  # 双人英雄在搭档的主页上也要有
+    assert 'eirik_twin_refulgence_slide01' in ephraim and 'hector_into_the_fray_slide01' in ephraim and 'lyon_esteemed_royals_slide01' in eirika
     orson = open(os.path.join(site, 'chara', 'orson.html'), encoding='utf-8').read()  # 两次加入的初期能力各一行
     assert '<td>第5章外传</td>' in orson and '<td>通关后</td>' in orson
     mpage = open(os.path.join(site, 'other', 'music.html'), encoding='utf-8').read()  # 播放器浮在顶部时 ⋮ 菜单往上展开，「下载」会出屏幕：原生菜单去掉下载，播放器栏另放链接
