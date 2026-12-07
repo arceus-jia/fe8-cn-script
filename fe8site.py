@@ -588,9 +588,10 @@ def write_search(doc, found, site):
 
 MUSIC_SRC = 'https://serenesforest.net/music/the-sacred-stones-game-rip/'
 MUSIC_JS = """(function(){
-var au=document.getElementById("au"),now=document.getElementById("now"),bs=[].slice.call(document.querySelectorAll(".tracks button")),cur=-1;
+var au=document.getElementById("au"),now=document.getElementById("now"),dl=document.getElementById("dl"),bs=[].slice.call(document.querySelectorAll(".tracks button")),cur=-1;
 function play(i){if(cur>=0)bs[cur].removeAttribute("aria-current");cur=i;bs[i].setAttribute("aria-current","true");
-  au.src=bs[i].dataset.src;au.play();now.textContent=bs[i].querySelector("span").textContent+"　"+bs[i].querySelector("b").textContent}
+  au.src=dl.href=bs[i].dataset.src;au.play();now.textContent=bs[i].querySelector("span").textContent+"　"+bs[i].querySelector("b").textContent;
+  dl.download=now.textContent.replace("　"," ")+".m4a";dl.hidden=false}
 bs.forEach(function(b,i){b.onclick=function(){if(i!=cur)play(i);else if(au.paused)au.play();else au.pause()}});
 au.onended=function(){if(cur+1<bs.length)play(cur+1)};
 })()"""
@@ -603,10 +604,11 @@ def write_music(doc, music):
     doc('other/music.html', '游戏音乐',
         f'<h1>游戏音乐</h1><p class="note">音乐室的全部 69 首，加上音乐室里没有的「Fin」。音频是 <a href="{MUSIC_SRC}" target="_blank">Serenes Forest</a> '
         '录制的游戏原声（为减小体积重新压缩过）。点曲名开始播放，播完自动接下一首。曲名是官方英文名，使用场合译自 Serenes Forest 的资料。</p>'
-        f'<ol class="tracks">{rows}</ol>'
-        # 播放器吸在屏幕底部：Chrome 的 ⋮ 菜单（下载、播放速度）往上展开，吸在顶部时「下载」会跑到屏幕外
-        '<div class="player"><p id="now">点曲名开始播放</p><audio id="au" controls preload="none"></audio></div>'
-        f'<script>{MUSIC_JS}</script>')
+        # 播放器浮在顶部。Chrome 的 ⋮ 菜单从按钮往上展开，有「下载」一项时会被挤出屏幕，
+        # 所以原生菜单去掉下载（只剩播放速度，放得下），另在播放器栏里放下载链接
+        '<div class="player"><p><span id="now">点下面的曲名开始播放</span><a id="dl" hidden>下载</a></p>'
+        '<audio id="au" controls controlslist="nodownload" preload="none"></audio></div>'
+        f'<ol class="tracks">{rows}</ol><script>{MUSIC_JS}</script>')
 
 
 def export_art(rom, tbl, faces, pages, chars, items, site, people=()):

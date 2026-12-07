@@ -105,6 +105,8 @@ def main():
     assert sum(c['sf'] for c in chara) == 29 and sum(len(c['feh']) for c in chara) == 89
     orson = open(os.path.join(site, 'chara', 'orson.html'), encoding='utf-8').read()  # 两次加入的初期能力各一行
     assert '<td>第5章外传</td>' in orson and '<td>通关后</td>' in orson
+    mpage = open(os.path.join(site, 'other', 'music.html'), encoding='utf-8').read()  # 播放器浮在顶部时 ⋮ 菜单往上展开，「下载」会出屏幕：原生菜单去掉下载，播放器栏另放链接
+    assert 'controlslist="nodownload"' in mpage and 'id="dl"' in mpage and mpage.index('class="player"') < mpage.index('class="tracks"')
     print('完成：', out, site)
 
 
