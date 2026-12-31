@@ -319,6 +319,9 @@ def write_data(doc, units, items, glossary, recruit, who, chapters):
 
 ILL_SRC = 'https://www.nintendo.co.jp/n08/be8j/chara/index.html'
 ART_SRC = 'https://serenesforest.net/gallery/sacred-stones/'
+WIKI_SRC = 'https://fireemblemwiki.org/wiki/Category:The_Sacred_Stones_artwork'
+WIKI_ART = {'cormag', 'dozla', 'duessel', 'fomortiis', 'gerik', 'glen', 'innes', 'knoll', 'lyon',  # Serenes Forest 只有带文字的小图，
+            'marisa', 'myrrh', 'rennac', 'riev', 'selena', 'syrene', 'valter', 'vanessa', 'vigarde'}  # 立绘取自 Fire Emblem Wiki 去了底的版本
 FEH_SRC = 'https://guide.fire-emblem-heroes.com/zh/category/character/'
 LIGHTBOX_JS = ('(function(){var d=document.getElementById("lb"),im=d.querySelector("img"),cap=d.querySelector("p"),a=d.querySelector("a");'
                'document.querySelectorAll(".gallery a").forEach(function(g){g.onclick=function(){if(!d.showModal)return true;'
@@ -433,7 +436,9 @@ def write_chara(doc, chara, pages, units, recruit, glossary, art, who, article, 
                        + '</ul><dialog id="lb"><button type="button" aria-label="关闭">×</button><img alt=""><p></p>'
                        '<a target="_blank" rel="noopener">在官方攻略站查看介绍</a></dialog>' + f'<script>{LIGHTBOX_JS}</script>')
         toc = [(f'#k{j}', h) for j, (h, _) in enumerate(parts)] + ([('#feh', 'FEH 形象')] if c['feh'] else [])
-        credit = ([f'立绘出自 <a href="{ART_SRC}" target="_blank" rel="noopener">Serenes Forest 的《圣魔之光石》图库</a>'
+        credit = ([f'立绘出自 <a href="{WIKI_SRC}" target="_blank" rel="noopener">Fire Emblem Wiki 收集的《圣魔之光石》官方插画</a>。']
+                  if c['slug'] in WIKI_ART else
+                  [f'立绘出自 <a href="{ART_SRC}" target="_blank" rel="noopener">Serenes Forest 的《圣魔之光石》图库</a>'
                    '（官方插画；取自画集扫描页的，去掉了底纹、文字和相邻的人物）。'] if c.get('sf') else []) + \
                  ([f'官方介绍出自<a href="{ILL_SRC}" target="_blank" rel="noopener">任天堂官网的《圣魔之光石》角色介绍</a>，由日文译出。'] if 'profile' in c else []) + \
                  ([f'FEH 形象出自<a href="{FEH_SRC}" target="_blank" rel="noopener">《火焰纹章 英雄》官方攻略站</a>。'] if c['feh'] else [])

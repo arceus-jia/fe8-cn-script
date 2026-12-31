@@ -102,7 +102,9 @@ def main():
     assert {c['name'] for c in chara} - set(art['portrait']) == {'弗德斯'}  # chara.json 的名字都对得上游戏里的人物（魔王弗德斯没有头像）
     eirika = open(os.path.join(site, 'chara', 'eirika.html'), encoding='utf-8').read()  # 官网介绍、立绘、FEH 形象、支援、结局
     assert '鲁内斯王国的公主' in eirika and 'img/chara/art/eirika.jpg' in eirika and eirika.count('img/chara/feh/') == 10 and 'support/sup' in eirika
-    assert sum(c['sf'] for c in chara) == 29 and sum(len(c['feh']) for c in chara) == 94
+    assert sum(c['sf'] for c in chara) == 47 and sum(len(c['feh']) for c in chara) == 94  # 每人都有本作的官方立绘，FEH 只放在下面的画廊
+    duessel = open(os.path.join(site, 'chara', 'duessel.html'), encoding='utf-8').read()  # 杜塞尔的主图曾用了 FEH 版
+    assert '<figure class="art sf"><img src="../img/chara/art/duessel.jpg"' in duessel and 'Fire Emblem Wiki' in duessel
     ephraim = open(os.path.join(site, 'chara', 'ephraim.html'), encoding='utf-8').read()  # 双人英雄在搭档的主页上也要有
     assert 'eirik_twin_refulgence_slide01' in ephraim and 'hector_into_the_fray_slide01' in ephraim and 'lyon_esteemed_royals_slide01' in eirika
     orson = open(os.path.join(site, 'chara', 'orson.html'), encoding='utf-8').read()  # 两次加入的初期能力各一行
