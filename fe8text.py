@@ -754,7 +754,8 @@ def unit_data(rom, tbl):
                       'post': k in POSTGAME, 'note': '通关后' if k in POSTGAME else '第5章外传' if k == CHAPTER5X_ORSON else '',
                       'base': base, 'growth': pick(d[a + 0x1C:a + 0x23], growth_order)})
     chars.sort(key=lambda c: c['post'])  # 通关后的放最后
-    # 列出我方用到的职业、它们的转职目标（两级），再加敌方专属职业；同名职业（男女版、两位主角的领主）用第一个使用者区分
+    # 列出我方用到的职业、它们的转职目标（两级），再加敌方专属职业。同名职业是相邻的两条，后一条是女性版，标「（女）」；
+    # 两位主角的领主、大领主标主角名。原来标「第一个使用者」，杜塞尔的重骑士就成了「重骑士（吉利安姆）」
     shown = {}
     for ch in chars:
         todo = [classes[ch['class']]['id']]
@@ -766,10 +767,14 @@ def unit_data(rom, tbl):
     for k in ENEMY_CLASSES:
         shown.setdefault(k, None)
     names = [classes[k]['name'] for k in shown]
-    for k, user in shown.items():
+    for k in shown:
         c = classes[k]
-        c['label'] = f'{c["name"]}（{user}）' if names.count(c['name']) > 1 and user else c['name']
+        c['label'] = (c['name'] if names.count(c['name']) == 1 else f'{c["name"]}（{LORD_CLASSES[k]}）' if k in LORD_CLASSES else
+                      f'{c["name"]}（女）' if classes.get(k - 1, {}).get('name') == c['name'] else c['name'])
     return chars, [classes[k] for k in sorted(shown)], classes
+
+
+LORD_CLASSES = {1: '伊弗列姆', 2: '艾瑞珂', 3: '伊弗列姆', 4: '艾瑞珂'}  # 领主、大领主
 
 
 ITEM_TYPES = {0: '剑', 1: '枪', 2: '斧', 3: '弓', 5: '理魔法', 6: '光魔法', 7: '暗魔法', 4: '杖', 11: '龙石・魔物武器', 9: '道具'}

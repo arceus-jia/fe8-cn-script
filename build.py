@@ -105,6 +105,8 @@ def main():
     assert sum(c['sf'] for c in chara) == 47 and sum(len(c['feh']) for c in chara) == 94  # 每人都有本作的官方立绘，FEH 只放在下面的画廊
     duessel = open(os.path.join(site, 'chara', 'duessel.html'), encoding='utf-8').read()  # 杜塞尔的主图曾用了 FEH 版
     assert '<figure class="art sf"><img src="../img/chara/art/duessel.jpg"' in duessel and 'Fire Emblem Wiki' in duessel
+    # 同名职业只标「（女）」或领主的主角名，不再标「第一个使用者」（杜塞尔的重骑士曾写成「重骑士（吉利安姆）」）
+    assert {c['label'].partition('（')[2] for c in units[1]} == {'', '女）', '艾瑞珂）', '伊弗列姆）'} and '（吉利安姆）' not in duessel
     ephraim = open(os.path.join(site, 'chara', 'ephraim.html'), encoding='utf-8').read()  # 双人英雄在搭档的主页上也要有
     assert 'eirik_twin_refulgence_slide01' in ephraim and 'hector_into_the_fray_slide01' in ephraim and 'lyon_esteemed_royals_slide01' in eirika
     orson = open(os.path.join(site, 'chara', 'orson.html'), encoding='utf-8').read()  # 两次加入的初期能力各一行

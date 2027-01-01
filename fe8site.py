@@ -275,7 +275,7 @@ def write_data(doc, units, items, glossary, recruit, who, chapters):
              ('职业成长率', '<p class="note">只用于敌方单位升级。我方角色升级只看个人成长率（见角色资料）。</p>'
               + stat_table(['职业', *growth_stats], growth_rows, heat=len(growth_stats)))]
     sections_page(doc, 'data/classes.html', '职业资料',
-                  '<p class="note">同名职业有男女或角色专属的不同版本，括号里是使用这个版本的角色。点表头可以排序。</p>', parts)
+                  '<p class="note">同名职业有男女两版，女性版标「（女）」；领主和大领主分艾瑞珂、伊弗列姆两版。点表头可以排序。</p>', parts)
 
     # 武器与道具：按种类分节；等级按 E < D < C < B < A < S < 专用 排序
     rank = lambda r: (esc(r), [*RANKS.values()].index(r) if r in RANKS.values() else 6) if r else None
@@ -374,7 +374,7 @@ def write_chara(doc, chara, pages, units, recruit, glossary, art, who, article, 
         if mine:
             when = lambda u: esc(u['note']) if len(mine) > 1 else '加入时'
             body = '<h3>初期能力</h3>' + stat_table(['', '职业', 'Lv', *STATS], [
-                (when(u), [esc(classes[u['class']]['label']), lv(u['lv'])] + [u['base'][s] for s in STATS]) for u in mine])
+                (when(u), [esc(classes[u['class']]['name']), lv(u['lv'])] + [u['base'][s] for s in STATS]) for u in mine])  # 自己的主页不用区分男女版
             if any(isinstance(u['lv'], str) for u in mine):
                 body += '<p class="note">两篇加入等级不同，等级写成「艾瑞珂篇／伊弗列姆篇」，能力是艾瑞珂篇的数值。</p>'
             g = [mine[0]['growth'][s] for s in growth_stats]
