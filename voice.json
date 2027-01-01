@@ -1,0 +1,3761 @@
+{
+ "eirika": {
+  "jp": "水桥かおり",
+  "en": "Kira Buckland",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "感谢您温柔的话语。",
+    "jp": "優しいお言葉、感謝致します。",
+    "en": "I am grateful for your kindness.",
+    "img": "eirik_restoration_lady_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "呀！？真、真是的……我要生气了哦！",
+    "jp": "きゃっ！？ も、もう…怒りますよ！",
+    "en": "Ah! Oh, no more of that. You'll vex me!",
+    "img": "eirik_restoration_lady_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "如果可以不战斗，那是最好的……",
+    "jp": "戦わずにすむのなら、それが一番よいのですが…",
+    "en": "It's best to resolve conflict without fighting. When possible.",
+    "img": "eirik_restoration_lady_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "可以请您帮我练剑吗？",
+    "jp": "剣の稽古を手伝っていただけませんか？",
+    "en": "Would you be willing to assist with my sword training?",
+    "img": "eirik_restoration_lady_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "真不可思议呢。和您在一起……胸口就会暖起来",
+    "jp": "不思議ですね。あなたといると…胸が暖かくなります",
+    "en": "How curious. I feel such warmth and hope when near you.",
+    "img": "eirik_restoration_lady_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "和哥哥，还有利昂……过去曾畅谈过的未来……",
+    "jp": "兄上と、リオンと…昔語り合ったような未来を…",
+    "en": "My brother and I, and our friend Lyon—we once had grand ideas about the future.",
+    "img": "eirik_restoration_lady_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "请您……不要离我而去。",
+    "jp": "あなたは…どこかへ行ってしまったりしないでください。",
+    "en": "Promise me, please, that you won't leave me alone.",
+    "img": "eirik_restoration_lady_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我先来！",
+    "jp": "こちらから！",
+    "en": "Now it's my turn!",
+    "img": "eirik_restoration_lady_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "必须战斗！",
+    "jp": "戦わなくては！",
+    "en": "I will give it my all!",
+    "img": "eirik_restoration_lady_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "不可饶恕！",
+    "jp": "許しません！",
+    "en": "I cannot allow this!",
+    "img": "eirik_restoration_lady_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "哥哥……",
+    "jp": "兄上…",
+    "en": "Ephraim...",
+    "img": "eirik_restoration_lady_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "我的朋友利昂，非常擅长魔道哦。",
+    "jp": "友人のリオンは、魔道がとても上手だったんですよ。",
+    "en": "My friend Lyon had an aptitude for magic…",
+    "img": "eirik2_anamnesis_lady_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "利昂……哥哥……如果还能再一次，回到过去的话……",
+    "jp": "リオン…兄上…もしもう一度、昔に戻れるのなら…",
+    "en": "Ephraim... Lyon... If only things could go back to how they were...",
+    "img": "eirik2_anamnesis_lady_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "战斗结束以后……我也想为人民的笑容尽力。",
+    "jp": "戦いが終わった後も…民たちの笑顔のために尽くしたいです。",
+    "en": "Even after the fighting has ended... I want to do all I can to bring joy to the hearts of my people.",
+    "img": "eirika_graceful_resolve_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "跨越悲伤……那也是一种坚强吗……",
+    "jp": "悲しみを乗り越える…それも、強さなのでしょうか…",
+    "en": "The ability to overcome sorrow... That is a kind of strength, isn't it?",
+    "img": "eirika_graceful_resolve_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "如果能三个人一起玩雪，一定很开心吧……",
+    "jp": "三人で雪遊びをしたら、楽しいでしょうね…（親友リオンを思って）",
+    "en": "Oh, what fun it would have been to play in the snow together. Just the three of us...",
+    "img": "eirik_gentle_as_snow_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "我曾是什么都不知道的软弱公主，是您改变了我。",
+    "jp": "何も知らない弱い王女だった私を、あなたが変えてくれたのです。",
+    "en": "I used to be so unsure, and understood the world so little. That has changed, and I thank you for your part in it.",
+    "img": "eirik_pledged_restorer_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "我必须变强。作为公主，也为了哥哥和利昂……",
+    "jp": "強くならなければ。王女として、そして兄上とリオンのためにも…",
+    "en": "I must grow stronger. Not only for my country, but for Ephraim and Lyon too.",
+    "img": "eirik_resolute_princess_slide01"
+   }
+  ]
+ },
+ "seth": {
+  "jp": "小山力也",
+  "en": "Chris Smith",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "请您下令。",
+    "jp": "どうか御命令ください。",
+    "en": "Please. Your orders.",
+    "img": "seth_silver_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "！？……您不该与我走得太近。",
+    "jp": "！？ …あなたは、私に近づきすぎるべきではありません。",
+    "en": "Hm? You ought not grow close to me.",
+    "img": "seth_silver_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "统率一军之人，有时必须断绝情感，将士兵当作弃子。",
+    "jp": "一軍を統べる者は、時に情を絶ち、兵を捨て駒としなければなりません。",
+    "en": "In war, a leader may have to forego attachments and send soldiers to die.",
+    "img": "seth_silver_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "这是旧伤……您不必在意。",
+    "jp": "古傷です…気になさる必要はないかと。",
+    "en": "It's an old wound. Pay it no mind.",
+    "img": "seth_silver_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "常有人说我是个无趣的男人。非常抱歉。",
+    "jp": "面白みのない男だとよく言われます。申し訳ありません。",
+    "en": "People tell me I'm not much fun to be around. You have my apologies.",
+    "img": "seth_silver_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "伊弗列姆殿下，艾瑞珂公主……祖国鲁内斯，就拜托了……",
+    "jp": "エフラム様、エイリーク様…祖国ルネスを、どうか…",
+    "en": "Prince Ephraim. Princess Eirika. Please, save Renais.",
+    "img": "seth_silver_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我会赌上此身，保护您。",
+    "jp": "この身を賭して、あなたをお守り致します。",
+    "en": "I will lay down my life to protect you.",
+    "img": "seth_silver_knight_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "……做好觉悟",
+    "jp": "…覚悟を",
+    "en": "Prepare yourself.",
+    "img": "seth_silver_knight_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "请恕我无礼",
+    "jp": "どうかご容赦を",
+    "en": "I must ask your forgiveness.",
+    "img": "seth_silver_knight_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "这就是我的使命",
+    "jp": "これが我が使命",
+    "en": "I answer destiny's call!",
+    "img": "seth_silver_knight_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "非常抱歉……",
+    "jp": "申し訳ありません…",
+    "en": "My apologies...",
+    "img": "seth_silver_knight_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "这道伤……只是尽了骑士的职责而已。",
+    "jp": "この傷は…ただ、騎士の務めを果たしただけのこと。",
+    "en": "The proof of a knight's duty is the scars his body bears.",
+    "img": "seth_seaside_retainer_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "艾瑞珂公主……请您至少现在，能够安心……",
+    "jp": "エイリーク様…どうか、今だけはお心安らかに…",
+    "en": "I hope that Princess Eirika can enjoy a moment of respite, however fleeting it may be...",
+    "img": "seth_seaside_retainer_slide01"
+   }
+  ]
+ },
+ "franz": {
+  "jp": "宫濑尚也",
+  "en": "John Patneaude",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是弗朗茨。鲁内斯骑士团的一员。",
+    "jp": "僕はフランツ。ルネス騎士団の一員です。",
+    "en": "I'm Franz, every bit a knight of Renais.",
+    "img": "franz_the_faithful_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "哇！？啊啊，是您啊。我还以为是哥哥。",
+    "jp": "わっ！？ ああ、あなたですか。兄さんかと思いましたよ。",
+    "en": "Oh! I-I thought you were Forde for a moment.",
+    "img": "franz_the_faithful_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我的爱好是钓鱼，哪里有可以钓鱼的地方吗？",
+    "jp": "僕、釣りが趣味なんですけど、どこかできるところはありますか？",
+    "en": "Is there some place around here I could go fishing? Not while I'm on duty, of course.",
+    "img": "franz_the_faithful_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "“真银之骑士”塞思将军，是我憧憬的人。",
+    "jp": "【真銀の騎士】ゼト将軍は、僕にとって憧れの存在なんです。",
+    "en": "General Seth, the Silver Knight, is my hero.",
+    "img": "franz_the_faithful_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "父亲是位勇敢的骑士。可惜我几乎不记得他了……",
+    "jp": "父は勇敢な騎士でした。残念ながらほとんど記憶がありませんが…",
+    "en": "The only memory I have of my father was a deep scar he got from battle. But I know...he was a brave knight.",
+    "img": "franz_the_faithful_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我要超越父亲，超越哥哥，成为鲁内斯骑士团第一的骑士！",
+    "jp": "父を越え、兄を越え、ルネス騎士団一の騎士になるんだ！",
+    "en": "Someday, I will become a knight even greater than my brother or my father.",
+    "img": "franz_the_faithful_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "您要是累了，我来教您鲁内斯流传的肌肉放松术吧。",
+    "jp": "疲れているなら、ルネスに伝わる筋肉緩和術をご指導しますよ。",
+    "en": "If you're tired, I can teach you some traditional relaxation exercises from Renais.",
+    "img": "franz_the_faithful_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "为了鲁内斯……！",
+    "jp": "ルネスのために…！",
+    "en": "For Renais!",
+    "img": "franz_the_faithful_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "尽我的职责！",
+    "jp": "務めを果たす！",
+    "en": "This is my duty.",
+    "img": "franz_the_faithful_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "必将胜利！",
+    "jp": "必ず勝利を！",
+    "en": "I must win!",
+    "img": "franz_the_faithful_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "对不起……",
+    "jp": "すみません…",
+    "en": "I'm sorry, Sir...",
+    "img": "franz_the_faithful_slide01"
+   }
+  ]
+ },
+ "gilliam": {
+  "jp": "かぬか光明",
+  "en": "Reagan Murdock",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是弗雷利亚东部国境守备队的吉利安姆。请多关照。",
+    "jp": "フレリア東部国境守備隊のギリアムだ。よろしく頼む。",
+    "en": "I am Gilliam. Been stationed on the eastern front of Frelia. Good to meet you.",
+    "img": "gilliam_wall_of_silence_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "嗯……？怎么，想比力气的话我奉陪。",
+    "jp": "ん…？ なんだ、力比べなら受けて立つぞ。",
+    "en": "Looking to arm wrestle, are you? I'll gladly accept.",
+    "img": "gilliam_wall_of_silence_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "在弗雷利亚王国骑士团里，没人的腕力能胜过我。",
+    "jp": "フレリア王国騎士団の中でも、腕力で俺の右に出る者はおらん。",
+    "en": "No other knight in Frelia can match my strength.",
+    "img": "gilliam_wall_of_silence_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我看起来显老，其实还挺年轻的。",
+    "jp": "俺は老けて見えるが、こう見えても案外若いんだぞ。",
+    "en": "I know I've seen many battles, but I'm still pretty young.",
+    "img": "gilliam_wall_of_silence_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "在鲁内斯也有许多值得学习的东西。阿斯克王国想必也是一样。",
+    "jp": "ルネスにも学ぶべきことが色々あった。アスク王国もそうなのだろう。",
+    "en": "I learned a lot in Renais. I expect Askr to be much the same.",
+    "img": "gilliam_wall_of_silence_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "从第一次任务的时候起……西蕾尼就是位优秀的天马骑士。",
+    "jp": "初めての任務の時から…シレーネは優れた天馬騎士だった。",
+    "en": "Syrene has been with me since her very first mission. She's one of Frelia's finest knights.",
+    "img": "gilliam_wall_of_silence_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我也来教教你弗雷利亚式的肌肉锻炼法吧。别客气。",
+    "jp": "おまえにもフレリア式筋肉鍛錬術を教えてやろう。なに、遠慮するな。",
+    "en": "I should show you Frelian resistance training. Think it would do you good. Oh, I can teach you—it's no trouble.",
+    "img": "gilliam_wall_of_silence_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "大意不得",
+    "jp": "油断はできんな",
+    "en": "Can't let our guard down.",
+    "img": "gilliam_wall_of_silence_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "哪怕舍弃这条命！",
+    "jp": "この命に代えても！",
+    "en": "For King Hayden!",
+    "img": "gilliam_wall_of_silence_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "比力气我不会输！",
+    "jp": "力なら負けん！",
+    "en": "My strength is unmatched!",
+    "img": "gilliam_wall_of_silence_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "一切……早有觉悟……",
+    "jp": "すべて…覚悟の上…",
+    "en": "I was prepared for this...",
+    "img": "gilliam_wall_of_silence_slide01"
+   }
+  ]
+ },
+ "vanessa": {
+  "jp": "三泽纱千香",
+  "en": "Apphia Yu",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是瓦内萨。在弗雷利亚担任天马骑士。",
+    "jp": "ヴァネッサよ。フレリアで天馬騎士を務めているわ。",
+    "en": "I'm Vanessa. I'm captain of Frelia's pegasus knights.",
+    "img": "vanessa_dutiful_rider_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "呀……！咦，沾上叶子了？真是的，谢谢你。",
+    "jp": "きゃっ…！ えっ、葉っぱがついてる？ やだわ、ありがとう。",
+    "en": "Eeyah! Huh? I just had a leaf on me? Oh, thank you.",
+    "img": "vanessa_dutiful_rider_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "常有人说我太过认真。你也这么觉得吗？",
+    "jp": "よく生真面目って言われるの。あなたもそう思う？",
+    "en": "You know, I'm often told that I need to loosen up and not be so serious. What do you think?",
+    "img": "vanessa_dutiful_rider_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "姐姐完美又非常坚强，我拼了命地想追上她。",
+    "jp": "姉は完璧でとても強い人だったから、追いつくのに必死だった。",
+    "en": "I'd always tried to be like my sister. She's very strong, as both a knight and a person.",
+    "img": "vanessa_dutiful_rider_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我和天马的话，可以迅速确认敌人的踪影。",
+    "jp": "私と天馬なら速やかに敵影の有無を確認することが可能です。",
+    "en": "My pegasus and I can scout the enemy in no time.",
+    "img": "vanessa_dutiful_rider_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "王子殿下……我一直都对王子殿下……",
+    "jp": "王子…私はいつも王子を…",
+    "en": "My prince, I have...always...",
+    "img": "vanessa_dutiful_rider_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "在你面前，我好像就能放松下来。",
+    "jp": "私、あなたの前では肩の力が抜けてる気がするの。",
+    "en": "When I'm with you, I can relax and just be myself.",
+    "img": "vanessa_dutiful_rider_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我会完成给您看！",
+    "jp": "遂行してみせます！",
+    "en": "I will perform my duty!",
+    "img": "vanessa_dutiful_rider_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "无论有怎样的困难……",
+    "jp": "どんな困難があろうとも…",
+    "en": "No matter the obstacles...",
+    "img": "vanessa_dutiful_rider_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "请交给我！",
+    "jp": "お任せください！",
+    "en": "Leave it to me!",
+    "img": "vanessa_dutiful_rider_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "非常……抱歉……",
+    "jp": "申し訳…ありません…",
+    "en": "Please... Forgive me...",
+    "img": "vanessa_dutiful_rider_slide01"
+   }
+  ]
+ },
+ "ross": {
+  "jp": "村川梨衣",
+  "en": "Zeno Robinson",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是罗斯！战士加西亚的儿子，依姆村第一的战士！",
+    "jp": "俺はロス！ 戦士ガルシアの息子で、イム村一の戦士なんだぜ！",
+    "en": "My name is Ross. I'm the son of warrior Garcia, and the best in Ide!",
+    "img": "ross_his_fathers_son_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "唔哦！？可恶，被摆了一道！等着瞧，我会报仇的！",
+    "jp": "うおっ！？ くっそーやられた！ 見てろよ、仕返ししてやるからな！",
+    "en": "What? Agh, you got me! I'll get you back -- just wait!",
+    "img": "ross_his_fathers_son_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "为了重要的东西而战的才是战士！……老爸是这么说的。",
+    "jp": "大切なものの為に戦うのが戦士だ！ …って、父ちゃんが言ってた。",
+    "en": "You've got to fight for what matters to you! That's what it means to be a warrior. My father taught me that!",
+    "img": "ross_his_fathers_son_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "召唤师……异界之门……？抱、抱歉。我不太懂……",
+    "jp": "召喚士…異界の扉……？ わ、悪い。よく分からねえ……",
+    "en": "A summoner? Gates to other worlds...? Sounds...complicated.",
+    "img": "ross_his_fathers_son_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "像老爸那样，成为连剑都能劈碎的斧手，就是我的梦想。",
+    "jp": "父ちゃんみたいに、剣をも砕く斧使いになるのが俺の夢なんだ。",
+    "en": "I will destroy swords with my axe, just like my father did.",
+    "img": "ross_his_fathers_son_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "总有一天我一定要回到故乡，重建村子。老妈长眠的村子……",
+    "jp": "いつか必ず故郷に帰って、村を復興させる。母ちゃんの眠る村を……",
+    "en": "Someday... I'll go home and rebuild my village. It's where my mother's grave is...",
+    "img": "ross_his_fathers_son_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我虽然还是个小卒，但会努力保护你的。",
+    "jp": "俺、まだ下っ端だけど、お前を守れるように頑張るからな。",
+    "en": "I may have a lot to learn, but I'll still do my best to protect you.",
+    "img": "ross_his_fathers_son_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我才不会输！",
+    "jp": "やられるもんか！",
+    "en": "Can't beat me!",
+    "img": "ross_his_fathers_son_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我是战士！",
+    "jp": "俺は戦士だ！",
+    "en": "I'm a warrior!",
+    "img": "ross_his_fathers_son_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "像老爸那样……",
+    "jp": "父ちゃんみたいに…",
+    "en": "Just like my father.",
+    "img": "ross_his_fathers_son_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "直到最后……都要像个……男人……",
+    "jp": "最後まで…男…らしく……",
+    "en": "To the very end!",
+    "img": "ross_his_fathers_son_slide01"
+   }
+  ]
+ },
+ "garcia": {
+  "jp": "子安武人",
+  "en": "Mick Lauer",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "这把老骨头不嫌弃的话，也请让我参战。",
+    "jp": "この老骨で良ければ、わしも戦わせてもらいたい。",
+    "en": "These old bones still have some fight left in them, if you'll have me.",
+    "img": "garcia_warrior_reborn_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "唔！？……好险好险，别在我拿着斧头的时候吓我。",
+    "jp": "ぬっ！？ …危ない危ない、斧を持ってる時に驚かすな。",
+    "en": "*react* Don't surprise a man with an axe, if you value your fingers.",
+    "img": "garcia_warrior_reborn_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我儿子怎么样？没有勉强自己就好。",
+    "jp": "息子はどうだ？ 無理をしてなければいいが。",
+    "en": "How is my son? Behaving sensibly, I hope.",
+    "img": "garcia_warrior_reborn_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "没有比孩子先死更不孝的事了……",
+    "jp": "子が先に死ぬ事ほど、親不孝なことはない…。",
+    "en": "There's no greater tragedy than when a parent must bury his child.",
+    "img": "garcia_warrior_reborn_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "老伴啊……罗斯变得很强壮了……",
+    "jp": "シルリア… ロスは逞しくなったぞ…。",
+    "en": "Risa, you'd be so happy. Ross has grown into a strong young man.",
+    "img": "garcia_warrior_reborn_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我的孩子成了出色的战士。我已经没有遗憾了。",
+    "jp": "我が子は立派な戦士となった。わしにはもう心残りはない。",
+    "en": "If I accomplished anything in this life, I raised a strong warrior.",
+    "img": "garcia_warrior_reborn_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我还没生锈！",
+    "jp": "まだ鈍らんぞ！",
+    "en": "Haven't lost my touch!",
+    "img": "garcia_warrior_reborn_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "放马过来！",
+    "jp": "かかって来い！",
+    "en": "Show me what you've got!",
+    "img": "garcia_warrior_reborn_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "可不止这点程度！",
+    "jp": "こんなものではない！",
+    "en": "This is not the end!",
+    "img": "garcia_warrior_reborn_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "杀出去！",
+    "jp": "切り抜ける！",
+    "en": "I'll cut clean through!",
+    "img": "garcia_warrior_reborn_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我无悔……",
+    "jp": "悔いはない…",
+    "en": "I have no regrets...",
+    "img": "garcia_warrior_reborn_slide01"
+   }
+  ]
+ },
+ "neimi": {
+  "jp": "幸村惠理",
+  "en": "Giselle Fernandez",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我……叫梅米……虽然只会一点点，但是我会用弓……",
+    "jp": "私…ネイミー…っていいます。少しだけですけど、弓が使えます…",
+    "en": "I'm Neimi. I've learned a little of archery. I hope it will be helpful to you.",
+    "img": "namy_tearful_archer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "呀啊啊！？吓、吓死我了……呜……",
+    "jp": "きゃあぁっ！？ び、びっくりした…ぐすっ……",
+    "en": "*yelp* Don't scare me like that! *quails*",
+    "img": "namy_tearful_archer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "呜呜……呜……啊……不是的。只是眼睛里进了灰尘……",
+    "jp": "うう…ぐすっ…。あ…違うの。目にゴミが入っただけ……",
+    "en": "I wasn't crying... I just...have something in my eye...",
+    "img": "namy_tearful_archer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "挂在腰上的镜子，是妈妈的遗物……妈妈她，以前是修女……",
+    "jp": "腰から下げている手鏡は、お母さんの形見…お母さん、シスターだったの…",
+    "en": "This hand mirror hanging from my waist is a keepsake from my mother. She was a cleric.",
+    "img": "namy_tearful_archer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我在重新装弓弦。小时候，爷爷教过我……",
+    "jp": "弓の弦を張り直してたの。小さい頃、おじいちゃんに教わってたから…",
+    "en": "I was just restringing my bow. Grandpa taught me how to shoot when I was little.",
+    "img": "namy_tearful_archer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "谢谢你，科曼……从前也好，以后也好，我一直都最喜欢科曼了……",
+    "jp": "ありがとう、コーマ…これまでも、これからも、ずっとコーマが大好きだよ…",
+    "en": "Thank you, Colm. For then and now... I like you a lot...",
+    "img": "namy_tearful_archer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "不要一个人去做危险的事哦……我会担心的……呜……",
+    "jp": "ひとりで危ないことしないでね…心配だから…ぐすっ……",
+    "en": "Don't go running off into danger alone. I'm worried about you... *sniff*",
+    "img": "namy_tearful_archer_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我也可以……",
+    "jp": "私だって…",
+    "en": "I can do this!",
+    "img": "namy_tearful_archer_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "没、没关系的……",
+    "jp": "だ、だいじょうぶだよ…",
+    "en": "It's going to be OK!",
+    "img": "namy_tearful_archer_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "嘿咻……",
+    "jp": "よいしょっ…と",
+    "en": "Aim carefully, and...",
+    "img": "namy_tearful_archer_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我笨手笨脚的……对不起……",
+    "jp": "私…ドジでごめんね……",
+    "en": "I'm a klutz. Sorry...",
+    "img": "namy_tearful_archer_slide01"
+   }
+  ]
+ },
+ "colm": {
+  "jp": "山下大辉",
+  "en": "Henry Mason",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是科曼。我本事可不小，一定能派上用场。",
+    "jp": "コーマだ。俺は腕利きだし、きっと役に立つぜ。",
+    "en": "Name's Colm. I'm a handy guy to have around. I know I can help you out.",
+    "img": "coma_capable_thief_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "哇！？干、干什么。我什么都没偷啊！",
+    "jp": "うわっ！？ な、何だよ。何も盗んだりしてねえって！",
+    "en": "What? I didn't steal anything! Seriously!",
+    "img": "coma_capable_thief_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "听说伊弗列姆殿下跟我一样讨厌读书。",
+    "jp": "エフラム様って、俺と同じくらい勉強嫌いらしいぜ。",
+    "en": "Prince Ephraim hates studying. He's just like me!",
+    "img": "coma_capable_thief_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我和梅米，已经没有可以回去的村子了。",
+    "jp": "俺とネイミーには、帰る村はもうないんだ。",
+    "en": "Neimi and I... We've got no home to return to.",
+    "img": "coma_capable_thief_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "像我这样的盗贼眼神好得很。远处的敌人都看得一清二楚。",
+    "jp": "俺みたいな盗賊は目が利くからな。遠くの敵だって見通せるぜ。",
+    "en": "People in my... profession... have sharp eyes. Far-off enemies? I'll spot 'em.",
+    "img": "coma_capable_thief_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "梅米……能把你弄哭的人只有我。",
+    "jp": "ネイミー…お前を泣かせていいのは俺だけなんだぜ。",
+    "en": "Neimi... I'm the only one who can make you cry.",
+    "img": "coma_capable_thief_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我会让你觉得，有我在真是太好了！",
+    "jp": "あんたに、俺がいてよかったって、思わせてやるからな！",
+    "en": "Stick with me—I promise you won't regret your decision.",
+    "img": "coma_capable_thief_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "哎呀，对不住啦～",
+    "jp": "おっとごめんよぉ～",
+    "en": "Sorry about this!",
+    "img": "coma_capable_thief_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "小意思",
+    "jp": "軽いもんだぜ",
+    "en": "Light work.",
+    "img": "coma_capable_thief_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "大概就是这样",
+    "jp": "ざっとこんなもんさ",
+    "en": "Guaranteed results!",
+    "img": "coma_capable_thief_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "竟然在这种地方……梅米……",
+    "jp": "こんなとこで…ネイミー…",
+    "en": "Neimi...",
+    "img": "coma_capable_thief_slide01"
+   }
+  ]
+ },
+ "artur": {
+  "jp": "河本启佑",
+  "en": "Adin Rudd",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "今天我作为冬祭的使者前来。合适吗？",
+    "jp": "今日は冬祭りの使者として参りました。似合いますか？",
+    "en": "I'm here as a representative of the winter festival. I hope I'm doing a good job.",
+    "img": "asley_silver_saint_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "哇啊啊，蜘蛛……！？什、什么啊。是礼物玩具吗……",
+    "jp": "わあぁっ、クモ…！？ な、何だ。贈り物のおもちゃですか…",
+    "en": "*surprised noise* A spider! ...Oh, it's just an ornament. Good.",
+    "img": "asley_silver_saint_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "这个袋子里，装着各种各样的礼物。",
+    "jp": "この袋の中には、色々な贈り物が入っています。",
+    "en": "I have all kinds of gifts in this bag—something for everyone!",
+    "img": "asley_silver_saint_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "一觉醒来枕边放着礼物，真叫人雀跃呢。",
+    "jp": "目覚めたら枕元に贈り物があるなんて、胸が躍りますね。",
+    "en": "The best part of the holidays is waking up to find something nice waiting for you!",
+    "img": "asley_silver_saint_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "阿嚏！啊，果然还是很冷啊。",
+    "jp": "はっくしゅん！ はあ、さすがに寒いですね。",
+    "en": "*sneeze* It really is cold out, huh?",
+    "img": "asley_silver_saint_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "送什么给露忒小姐好呢……？总不能送虫子或者魔物吧……",
+    "jp": "ルーテさんには何を贈れば…？ 虫や魔物という訳にはいきませんし…",
+    "en": "What should I get Lute? She'd love a bug or a monster, but, uh…",
+    "img": "asley_silver_saint_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "礼物能合您心意就好了……来，请收下。",
+    "jp": "贈り物、お気に召すといいんですが…はい、どうぞ。",
+    "en": "I got you a little something. I hope you like it!",
+    "img": "asley_silver_saint_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "庆祝圣夜吧",
+    "jp": "聖夜を祝いましょう",
+    "en": "Blessed night!",
+    "img": "asley_silver_saint_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "满怀心意……",
+    "jp": "心をこめて…",
+    "en": "I've put my heart into this.",
+    "img": "asley_silver_saint_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "下雪了",
+    "jp": "雪が降ってきました",
+    "en": "It's snowing.",
+    "img": "asley_silver_saint_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "还有……礼物没……",
+    "jp": "まだ…贈り物が…",
+    "en": "I still have gifts to give...",
+    "img": "asley_silver_saint_slide01"
+   }
+  ]
+ },
+ "lute": {
+  "jp": "永野爱",
+  "en": "Brina Palencia",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是露忒。是拥有卓越才能的稀世魔道士。",
+    "jp": "私はルーテ。卓越した才能を持つ稀代の魔道士です。",
+    "en": "I'm Lute, genius mage extraordinaire. You've probably heard of me.",
+    "img": "lute_prodigy_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "状态大概是四十八级里的第十四级。",
+    "jp": "四十八段階の十四番目くらいに調子は良いです。",
+    "en": "My mood? On a scale of 1 to 48, I'd say I'm at a 14.",
+    "img": "lute_prodigy_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "据我观察，您很新鲜。看来是人类。",
+    "jp": "私が見たところ、あなたは新鮮です。どうやら人間のようですね。",
+    "en": "Your flesh shows no signs of putrefaction. It seems you're still alive.",
+    "img": "lute_prodigy_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "和我聊天，吗？我不觉得这有生产价值，也不觉得在战略上重要。",
+    "jp": "私と話、ですか？ 生産的価値があるようにも、戦略上重要なようにも思いませんが。",
+    "en": "You wish simply to chat? That sounds neither productive nor strategically valuable, but...",
+    "img": "lute_prodigy_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "危险。您或许是威胁到我优秀程度的存在。",
+    "jp": "危険です。あなたは私の優秀さを脅かす存在かもしれません。",
+    "en": "You may pose a threat to my natural superiority. This is troubling...",
+    "img": "lute_prodigy_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "关于恋爱的文献……我还学习得不够。",
+    "jp": "恋愛に関する文献は…勉強不足です。",
+    "en": "There is still much I need to study. My books so far have taught me nothing of love...",
+    "img": "lute_prodigy_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "您和我应该待在一起。因为我们非常优秀。",
+    "jp": "あなたと私は、一緒にいるべきです。私たち、とても優秀ですから。",
+    "en": "You and I should stick together for a while longer. After all, there's no one better than me...and you.",
+    "img": "lute_prodigy_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "因为我很优秀",
+    "jp": "私、優秀ですから",
+    "en": "I am superior, after all.",
+    "img": "lute_prodigy_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "怀着爱将你屠戮",
+    "jp": "愛をもってほふります",
+    "en": "I'll rip you to shreds with love!",
+    "img": "lute_prodigy_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "您很危险",
+    "jp": "あなたは危険です",
+    "en": "You—you're dangerous.",
+    "img": "lute_prodigy_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我还……不想死……",
+    "jp": "まだ…死にたくありません…",
+    "en": "I don't want to die...",
+    "img": "lute_prodigy_slide01"
+   }
+  ]
+ },
+ "natasha": {
+  "jp": "小仓唯",
+  "en": "Maureen Price",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我会拯救您",
+    "jp": "救ってみせます",
+    "en": "You are saved.",
+    "img": "natasha_sacred_healer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "请相信",
+    "jp": "信じてください",
+    "en": "Believe in me.",
+    "img": "natasha_sacred_healer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我叫娜塔莎。曾在古拉德帝国的神殿里帮忙。",
+    "jp": "ナターシャと申します。グラド帝国の神殿でお手伝いをしておりました。",
+    "en": "My name is Natasha. I was a servant of the people at Grado's Imperial Temple.",
+    "img": "natasha_sacred_healer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "现在的皇帝陛下不正常。大家明明应该都知道的……",
+    "jp": "今の皇帝陛下は普通ではありません。みんなわかっているはずなのに…",
+    "en": "The emperor is not himself. You all MUST be able to see that!",
+    "img": "natasha_sacred_healer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "如果能拯救大陆，我变成怎样都没有关系。",
+    "jp": "大陸を救うことができるのならば、私はどうなってもかまいません。",
+    "en": "If we are able to save and rebuild Grado, I don't care what happens to me.",
+    "img": "natasha_sacred_healer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "神啊，请赐予我勇气。传达真相的勇气……",
+    "jp": "神よ、私に勇気をお与えください。真実を伝えるための勇気を…",
+    "en": "Please! Grant me strength. The strength to tell the truth...",
+    "img": "natasha_sacred_healer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "您就是这个世界的光呢……",
+    "jp": "あなたは、この世界の光なのですね…",
+    "en": "So, you are the light that guides Heroes to this world...",
+    "img": "natasha_sacred_healer_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "请悔改吧",
+    "jp": "悔い改めてください",
+    "en": "Repent.",
+    "img": "natasha_sacred_healer_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我来保护您",
+    "jp": "お守りします",
+    "en": "I will protect you.",
+    "img": "natasha_sacred_healer_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "神啊，请保佑……",
+    "jp": "神よ、ご加護を…",
+    "en": "Sacred light, protect us!",
+    "img": "natasha_sacred_healer_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "愿这个世界……有光明……",
+    "jp": "この世界に…光を…",
+    "en": "The world must have light.",
+    "img": "natasha_sacred_healer_slide01"
+   }
+  ]
+ },
+ "joshua": {
+  "jp": "野岛裕史",
+  "en": "Todd Haberkorn",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "让我看看你的运气有多好吧。",
+    "jp": "あんたのツキがどれほどか、見せてもらうぜ。",
+    "en": "Care to test your luck? Heads, I win—tails, you lose.",
+    "img": "jhosua_tempest_king_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "！？哦，出千被你看穿了吗。",
+    "jp": "！？ おっと、イカサマがばれちまったか。",
+    "en": "Hm? Guess you caught me cheating, huh?",
+    "img": "jhosua_tempest_king_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "正面，还是反面……要赌吗？我押反面。",
+    "jp": "表か、裏か…賭けるかい？ 俺は裏だ。",
+    "en": "How about a small wager on the toss of a coin? I choose tails.",
+    "img": "jhosua_tempest_king_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "哦，是正面。你今天运气不错嘛。",
+    "jp": "お、表だ。あんた、今日はついてるな。",
+    "en": "Hm, it's heads. Today must be your lucky day.",
+    "img": "jhosua_tempest_king_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "哎呀，是反面。不好意思，我赢了。",
+    "jp": "おっと、裏だ。悪いな、おれの勝ちだ。",
+    "en": "Oops, that's tails. Looks like I win this one.",
+    "img": "jhosua_tempest_king_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "母后……请原谅我。我一定会把国家……",
+    "jp": "母上…お許しください。俺が、必ず国を…",
+    "en": "Mother, forgive me. One day, I will return to our country, just as I promised. I swear it...",
+    "img": "jhosua_tempest_king_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我想要你。如果我赌赢了，就把力量借给我。",
+    "jp": "あんたが欲しい。俺が賭けに勝ったら、力を貸してくれ。",
+    "en": "I could use your help. If I win our next bet, lend me your aid.",
+    "img": "jhosua_tempest_king_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "别怨我",
+    "jp": "俺を恨むなよ？",
+    "en": "Don't hold this against me.",
+    "img": "jhosua_tempest_king_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "下注吧",
+    "jp": "賭けなよ",
+    "en": "Care for a wager?",
+    "img": "jhosua_tempest_king_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "撑得过去吗？",
+    "jp": "しのぎ切れるか？",
+    "en": "I'll test your worth!",
+    "img": "jhosua_tempest_king_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "运气……不好啊……",
+    "jp": "ツキが…なかったな…",
+    "en": "All outta luck...",
+    "img": "jhosua_tempest_king_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "要是能让母后和国家的大家，也看看这片海就好了……",
+    "jp": "母上や国のみんなにも、この海を見せてやれたらな…",
+    "en": "If only my people could witness this summer sea... My mother would have loved it.",
+    "img": "jhosua_tropical_gambler_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "过去的我很愚蠢……但这十年还是教会了我许多。",
+    "jp": "昔の俺は愚かだったが…それでもこの十年は俺にたくさんのことを教えてくれた。",
+    "en": "I was a fool in my youth, yes, but I learned much over these ten years.",
+    "img": "jhosua_resolute_tempest_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "唯一的遗憾，是没能救下母后……",
+    "jp": "唯一の心残りは、母上を救えなかったことだ…",
+    "en": "I have learned much, but I've lost much more. Mother...",
+    "img": "jhosua_resolute_tempest_slide01"
+   }
+  ]
+ },
+ "ephraim": {
+  "jp": "八代拓",
+  "en": "Greg Chun",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "有什么事就随时叫我。",
+    "jp": "何かあればいつでも俺を呼ぶといい。",
+    "en": "You can rely on me for anything you require.",
+    "img": "ephraim_restoration_lord_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "哇！？……别吓我，差点就攻击你了。",
+    "jp": "うわっ！？ …驚かせるな、危うく攻撃しかけたぞ。",
+    "en": "Oh! Don't startle me. You almost met with the tip of my lance.",
+    "img": "ephraim_restoration_lord_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "相信我。我从不打没有胜算的仗。",
+    "jp": "俺を信じろ。俺は勝ち目のない戦いはしない。",
+    "en": "Trust me. I don't pick fights I can't win.",
+    "img": "ephraim_restoration_lord_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我喜欢你。你是让我打心底信赖的人。",
+    "jp": "お前のことは好きだぞ。心から信頼できる相手だ。",
+    "en": "You know, I like you. And I feel I can trust you completely.",
+    "img": "ephraim_restoration_lord_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "好像有人在传奇怪的流言……我可没有奇怪的癖好。",
+    "jp": "妙な噂を立てられてるらしいが…俺に変な趣味はないぞ。",
+    "en": "Here's some advice. Let the fools spread gossip. The rest of us have work to do.",
+    "img": "ephraim_restoration_lord_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "身为哥哥，我必须保护好艾瑞珂……",
+    "jp": "エイリークの身は、兄として俺が守ってやらねば…",
+    "en": "I must protect Eirika, as a brother ought to do for his sister.",
+    "img": "ephraim_restoration_lord_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我会保护你。相信我，跟我来。",
+    "jp": "俺がお前を守る。俺を信じてついてこい。",
+    "en": "I will protect you. Just believe in me and follow my lead.",
+    "img": "ephraim_restoration_lord_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "突破过去！",
+    "jp": "突破するぞ！",
+    "en": "Coming through!",
+    "img": "ephraim_restoration_lord_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "真高兴！",
+    "jp": "嬉しいぞ！",
+    "en": "Wonderful!",
+    "img": "ephraim_restoration_lord_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "一决胜负吧！",
+    "jp": "勝負しろ！",
+    "en": "All right. Let's fight!",
+    "img": "ephraim_restoration_lord_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "艾瑞珂……",
+    "jp": "エイリーク…",
+    "en": "Eirika...",
+    "img": "ephraim_restoration_lord_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "我将成为国王。为了人民的安宁，献出此身。",
+    "jp": "俺は王になる。民たちの平穏のために、この身を捧げよう。",
+    "en": "I will be king, and I will dedicate myself to the happiness of my people.",
+    "img": "ephraim_legendary_lord_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "这是炎枪吉克穆特……是用来拯救世界的力量。",
+    "jp": "これは炎槍（えんそう）ジークムント…世界を救うための力だ。",
+    "en": "This is Siegmund, the Flame Lance. It carries with it the power to save the world.",
+    "img": "ephraim_legendary_lord_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "这把斧是贾尔姆。是利昂祖国的武器……",
+    "jp": "この斧はガルム。リオンの祖国の武器だ…",
+    "en": "This axe is known as Garm. It's a weapon from Lyon's homeland...",
+    "img": "ephram_sacred_twin_lord_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "杀了父亲的是……利昂……是我的好友……",
+    "jp": "父上を殺したのは…リオン…俺の親友だ…",
+    "en": "My father was killed by my best friend Lyon.",
+    "img": "ephram_sacred_twin_lord_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "要是那家伙在这里的话……会说什么呢……",
+    "jp": "あいつがここにいたら…なんて言うだろうな… （親友リオンを思って）",
+    "en": "If he were here with us now... I wonder what he'd have to say.",
+    "img": "ephram_sparkling_gallantly_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "艾瑞珂，利昂……一直以来都很感谢你们。",
+    "jp": "エイリーク、リオン…。いつも感謝している。",
+    "en": "Eirika, Lyon... I will always be grateful for you.",
+    "img": "ephram_ardent_prince_slide01"
+   }
+  ]
+ },
+ "forde": {
+  "jp": "川原庆久",
+  "en": "Alex Bankier",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是弗鲁迪。我会按自己的步调来的。",
+    "jp": "俺はフォルデ。マイペースでやらせてもらうぜ。",
+    "en": "Yeah, I'm Forde. I'm working hard at not overextending myself today.",
+    "img": "forde_unfettered_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "呼哇！？……啊，早上好。现在几点了？",
+    "jp": "ほわっ！？ …あ、おはようございます。今何時だ？",
+    "en": "Whoa! Ah, good morning. I-i-it is still morning, isn't it?",
+    "img": "forde_unfettered_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "这个？叫素描。像这样用木炭来画。",
+    "jp": "これか？ デッサンってやつだ。木炭でこうやって描いていくんだ。",
+    "en": "This? Oh, i-it's a sketch. I use this piece of charcoal to draw and shade, like this.",
+    "img": "forde_unfettered_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我可是伊弗列姆殿下的随从。虽然碰上危险的次数多得要命。",
+    "jp": "俺はエフラム様のお付きだぜ。いやってほどヤバい目にはあうけどな。",
+    "en": "Death will have a tough time catching anyone who rides with our prince, heh! But it's not like we've avoided trouble altogether.",
+    "img": "forde_unfettered_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "小时候的凯尔真是帅气啊～。我到现在还记得呢。",
+    "jp": "子供の頃のカイルはかっこよかったね～。俺、まだ覚えてるぜ。",
+    "en": "Kyle was so cool when we were children. I still remember how impressed I was.",
+    "img": "forde_unfettered_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "父母去世以后……要是没有弗朗茨，我不知道会变成什么样……",
+    "jp": "両親を亡くして…フランツがいなかったら、俺、どうなってたか…",
+    "en": "When we lost our parents... Well, I don't know where I'd be now if I hadn't had Franz's help back then.",
+    "img": "forde_unfettered_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "从你身上能感受到舒服的风。让人心情明朗起来的……",
+    "jp": "君からは気持ちのいい風を感じる。心が明るくなるような…",
+    "en": "I felt this warmth engulfing me, blowing across my face like a summer wind. It must have been your energy.",
+    "img": "forde_unfettered_knight_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "呼啊啊～啊……",
+    "jp": "ふあぁあ～あ…",
+    "en": "*yawn*",
+    "img": "forde_unfettered_knight_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "船到桥头自然直",
+    "jp": "なるようになるさ",
+    "en": "Whatever happens, happens.",
+    "img": "forde_unfettered_knight_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "不来感受一下风吗？",
+    "jp": "風を感じてみないか？",
+    "en": "Feel my energy.",
+    "img": "forde_unfettered_knight_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "还挺……开心的……",
+    "jp": "結構…楽しかったぜ…",
+    "en": "It was fun while it lasted...",
+    "img": "forde_unfettered_knight_slide01"
+   }
+  ]
+ },
+ "kyle": {
+  "jp": "泰勇气",
+  "en": "Grant Paulsen",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是鲁内斯王国骑士凯尔。今后请多关照。",
+    "jp": "私はルネス王国騎士、カイルです。以後お見知りおきを。",
+    "en": "Kyle, of the Knights of Renais.",
+    "img": "kyle_zealous_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "！？……失礼了。竟为这点事动摇，真是不像话……",
+    "jp": "！？ …失礼しました。この程度で動揺するとは情けない…",
+    "en": "*startled* How shameful to be shaken by such a simple movement...",
+    "img": "kyle_zealous_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "自从获封骑士的那一刻起，我就做好了将此命献给祖国的觉悟。",
+    "jp": "騎士叙勲を賜った時より、この命は祖国に捧げる覚悟です。",
+    "en": "My life has been in service of Renais since the moment I took my chivalric vows.",
+    "img": "kyle_zealous_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我和弗鲁迪从小就在互相竞争。……至少我是这么认为的。",
+    "jp": "私とフォルデは幼い頃から競い合っているんです。…少なくとも私は。",
+    "en": "When I was young, I hated losing to Forde.",
+    "img": "kyle_zealous_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "伊弗列姆殿下和艾瑞珂公主，两位是国家的支柱，也是瑰宝。",
+    "jp": "エフラム様とエイリーク様、お二人は国の要であり宝です。",
+    "en": "Prince Ephraim and Princess Eirika are the heart and soul of our country.",
+    "img": "kyle_zealous_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "弗鲁迪那家伙，又在画什么画……",
+    "jp": "フォルデのやつ、また絵なんか描いて…",
+    "en": "That Forde... I see he's painting again...",
+    "img": "kyle_zealous_knight_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "能遇见您这位新的主君，我深感荣幸。",
+    "jp": "あなたという新たな主君に巡り合えて、光栄に思います。",
+    "en": "It's an honor and a privilege to serve a leader such as you.",
+    "img": "kyle_zealous_knight_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我来保护您！",
+    "jp": "お守りします！",
+    "en": "I will protect you!",
+    "img": "kyle_zealous_knight_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "休想从这里过去！",
+    "jp": "ここは通さん！",
+    "en": "You will not get past me!",
+    "img": "kyle_zealous_knight_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "为了鲁内斯！",
+    "jp": "ルネスのために！",
+    "en": "We ride for Renais!",
+    "img": "kyle_zealous_knight_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "伊弗列姆殿下……祝您武运昌隆……！",
+    "jp": "エフラム様…ご武運を…！",
+    "en": "Lead us to glory...",
+    "img": "kyle_zealous_knight_slide01"
+   }
+  ]
+ },
+ "orson": {
+  "jp": "小杉十郎太",
+  "en": "Brandon Hearnsberger",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是奥尔森。……谁都别想妨碍我……",
+    "jp": "オルソンだ。…誰にも私の邪魔はさせない…",
+    "en": "I am Orson. Monica and I...will live happily.",
+    "img": "olson_passions_folly_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我很忙……我必须回到莫妮卡身边……",
+    "jp": "私は忙しいのだ…モニカの元へ帰らなければ…",
+    "en": "I am busy... I must return to my wife's side.",
+    "img": "olson_passions_folly_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "怎么了，莫妮卡……？今天好像特别高兴啊？",
+    "jp": "どうしたんだい、モニカ…？今日はずいぶんと嬉しそうじゃないか？",
+    "en": "What is it, Monica? You seem so happy today.",
+    "img": "olson_passions_folly_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "今天是你的生日。当然准备好礼物了。好好期待吧……",
+    "jp": "今日は誕生日だったね。もちろん贈り物は用意してあるよ。楽しみにして…",
+    "en": "I'd never forget your birthday! I have a present for you, dear. I think you'll like it.",
+    "img": "olson_passions_folly_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "……给我出去。这个地方只属于我和莫妮卡。谁都别来打扰我们。",
+    "jp": "…出て行ってくれ。ここは私とモニカの場所だ。誰にも邪魔されたくはない。",
+    "en": "...Get out. This is Monica and my place. I will not have our home disturbed by anyone.",
+    "img": "olson_passions_folly_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "那位大人会实现一切……和妻子的幸福日子就要回来了……",
+    "jp": "あの方は全てを叶えてくれる…妻との幸せな日々が戻ってくるのだ…",
+    "en": "My fondest wish will be granted... To spend the rest of my days in the embrace of my loving wife once more...",
+    "img": "olson_passions_folly_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "……我可以借你力量。但是答应我，不要妨碍我。",
+    "jp": "…力を貸そう。だが私の邪魔だけはしないと約束してくれ。",
+    "en": "...I will help you. But first, assure me that you will not get in my way.",
+    "img": "olson_passions_folly_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "你不会懂的",
+    "jp": "お前にはわからぬ",
+    "en": "You know nothing.",
+    "img": "olson_passions_folly_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我很幸福……",
+    "jp": "私は幸せだ…",
+    "en": "I am happy now.",
+    "img": "olson_passions_folly_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "别妨碍我！",
+    "jp": "邪魔をするな！",
+    "en": "You won't come between us!",
+    "img": "olson_passions_folly_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "不行……莫妮卡……",
+    "jp": "だめだ…モニカ……",
+    "en": "Monica...If only...",
+    "img": "olson_passions_folly_slide01"
+   }
+  ]
+ },
+ "tana": {
+  "jp": "たなか久美",
+  "en": "Melissa Fahn",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我们一起聊聊天吧？可以吗？好开心！",
+    "jp": "いっしょにお話しましょう？ 良いの？ 嬉しい！",
+    "en": "Shall we chat? Yes? Lovely!",
+    "img": "tana_winged_princess_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "呀啊！？真、真是的。不要捉弄我。",
+    "jp": "きゃあっ！？ も、もう。からかわないで。",
+    "en": "Aah! Please don't tease me like that.",
+    "img": "tana_winged_princess_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "哥哥好过分。他居然说我是小孩子。",
+    "jp": "お兄様ったらひどいの。わたしのこと、子供だって言うのよ。",
+    "en": "My brother is so cruel. You should hear what he said to me.",
+    "img": "tana_winged_princess_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "其实啊，我还想更多地帮助你。",
+    "jp": "ほんとはね、もっと、あなたのこと助けたいの。",
+    "en": "I'm afraid I haven't been very much help to you.",
+    "img": "tana_winged_princess_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我还不成熟……做不好，对不起。",
+    "jp": "わたし、まだ未熟で…うまくできなくて、ごめんなさい。",
+    "en": "I feel I should apologize. I'm still in training and not quite battle-ready.",
+    "img": "tana_winged_princess_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我有没有，变强一点点呢……？",
+    "jp": "わたし、ちょっとだけ強くなれたかな…？",
+    "en": "Am I a little bit stronger now? I hope so...",
+    "img": "tana_winged_princess_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "你能理解我的心情……我好高兴。",
+    "jp": "あなたはわたしの気持ちをわかってくれてる…うれしいわ。",
+    "en": "Thank you—truly, thank you—for making an effort to understand how I feel.",
+    "img": "tana_winged_princess_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我也可以！",
+    "jp": "わたしだって！",
+    "en": "I will help!",
+    "img": "tana_winged_princess_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "太过分了",
+    "jp": "ひどいわ",
+    "en": "This is awful.",
+    "img": "tana_winged_princess_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "因为我是弗雷利亚的骑士！",
+    "jp": "フレリア騎士だもの！",
+    "en": "I am a knight of Frelia!",
+    "img": "tana_winged_princess_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我早就……做好觉悟了……",
+    "jp": "覚悟は…できてたもの…",
+    "en": "I've long been prepared...",
+    "img": "tana_winged_princess_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "鲁内斯王国的伊弗列姆和艾瑞珂是我的朋友。",
+    "jp": "ルネス王国のエフラムとエイリークはお友達なの。",
+    "en": "Ephraim and Eirika are my very best friends. They're from Renais, did you know?",
+    "img": "turner_frelian_starlight_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "我想快点长大，好帮父王和哥哥的忙……",
+    "jp": "早く大きくなって、お父様やお兄様をお手伝いしたいな…",
+    "en": "Is there a way to grow up more quickly? My father and brother need my help!",
+    "img": "turner_frelian_starlight_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "我想像伊弗列姆和艾瑞珂那样，和哥哥并肩作战。",
+    "jp": "エフラムとエイリークみたいに、お兄さまと肩を並べて戦いたいな。",
+    "en": "I want to stand shoulder to shoulder with Innes on the battlefield, as Eirika does with Ephraim.",
+    "img": "turner_soaring_princess_slide01"
+   }
+  ]
+ },
+ "amelia": {
+  "jp": "永野爱",
+  "en": "Liv Strander",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我想变强，保护重要的人。",
+    "jp": "強くなって、大切な人を守りたいの。",
+    "en": "I have to get stronger, to protect the people I care about.",
+    "img": "amelia_rose_of_the_war_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "呀！？真是的……心脏都快停了～。",
+    "jp": "ひゃんっ！？ もう…心臓止まりそうになったよ～。",
+    "en": "AAAGH! ...Don't do that! My heart skipped a beat!",
+    "img": "amelia_rose_of_the_war_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "铠、铠甲好重……要倒下了……",
+    "jp": "よ、鎧、重くて…倒れちゃいそう…",
+    "en": "This armor is SO heavy. I feel like I'm going to tip over.",
+    "img": "amelia_rose_of_the_war_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "嘿！呀！喝！？……你、你在看哪里啊？",
+    "jp": "えいっ！ それっ！ たぁっ！ ？ …ど、どこ見てるの？",
+    "en": "Take that! And that! Hyaah!  Ah! Were you watching me the whole time?",
+    "img": "amelia_rose_of_the_war_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "啊哈，总觉得有点……难为情……",
+    "jp": "あはっ、なんだかちょっと…照れる…",
+    "en": "This is making me a little self-conscious.",
+    "img": "amelia_rose_of_the_war_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "妈妈……要是我……再强一点的话……呜呜……",
+    "jp": "お母さん…あたしが…もっと強かったら……うぅっ……",
+    "en": "Oh, Mother. If only... If only I had been stronger.",
+    "img": "amelia_rose_of_the_war_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我想成为保护你的盾……",
+    "jp": "あたしは、あなたを守る盾になりたい…",
+    "en": "I want to become the shield that protects you.",
+    "img": "amelia_rose_of_the_war_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "加、加油！",
+    "jp": "が、がんばるぞ！",
+    "en": "I'll do my best!",
+    "img": "amelia_rose_of_the_war_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我想守护！",
+    "jp": "守りたい！",
+    "en": "I'll protect everyone!",
+    "img": "amelia_rose_of_the_war_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我、我才不怕……",
+    "jp": "こ、怖くなんか…",
+    "en": "I am NOT scared!",
+    "img": "amelia_rose_of_the_war_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我有……努力过吗……？",
+    "jp": "がんばれた…かな…？",
+    "en": "Did I...give it my all?",
+    "img": "amelia_rose_of_the_war_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "我已经不是见习兵了，得振作一点才行。",
+    "jp": "もう見習いじゃないんだから、しっかりしなきゃね。",
+    "en": "I can do this. I'm no longer in training, of course.",
+    "img": "amelia_blossoming_talent_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "妈妈……，不行不行，我已经不是爱哭鬼了。",
+    "jp": "お母さん…、だめだめ、泣き虫は卒業するんだもん。",
+    "en": "Mother... No, I won't cry. I'm not a child anymore.",
+    "img": "amelia_blossoming_talent_slide01"
+   }
+  ]
+ },
+ "innes": {
+  "jp": "福山润",
+  "en": "Xander Mobus",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是弗雷利亚王子希尼亚斯。别把我当成普通的弓箭手。",
+    "jp": "私はフレリア王子ヒーニアス。ただの弓使いと侮るな。",
+    "en": "I am no ordinary archer. I am Prince Innes of Frelia.",
+    "img": "innes_regal_strategician_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "！？你表达亲近的方式真让人费解……",
+    "jp": "！？ 君の親愛の挨拶は理解に苦しむな…",
+    "en": "Eh? That was...that was your attempt at greeting me? I see.",
+    "img": "innes_regal_strategician_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "只要有我在，就没有万一。",
+    "jp": "私がいる以上、万が一のことなどない。",
+    "en": "As long as I am here, you will not be in danger. I shall see to that.",
+    "img": "innes_regal_strategician_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我是弗雷利亚王子。和你们平民不一样。",
+    "jp": "私はフレリア王子だ。君たち庶民とは違う。",
+    "en": "You and I are not the same. You are a commoner. I am the heir to Frelia.",
+    "img": "innes_regal_strategician_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "身份高贵之人，必须承担与之相称的职责。",
+    "jp": "高貴なる身分の者は、それにふさわしい責務を負わねばならん。",
+    "en": "We of noble birth do not shirk the duties to which we are born.",
+    "img": "innes_regal_strategician_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "伊弗列姆……唯独那个男人，我不能输……",
+    "jp": "エフラム…あの男にだけは負けるわけには…",
+    "en": "There is one man I could never stand to lose to. Ephraim.",
+    "img": "innes_regal_strategician_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我迟早会成为国王。到时候，我保证迎接你到我的国家。",
+    "jp": "私はいずれ王になる。そして、君を我が国に迎えると約束しよう。",
+    "en": "One day, I will be crowned king. When that day comes, I will welcome you to my kingdom.",
+    "img": "innes_regal_strategician_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "看好我的弓",
+    "jp": "我が弓を見よ",
+    "en": "Behold my skill!",
+    "img": "innes_regal_strategician_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我应该警告过你",
+    "jp": "警告したはずだ",
+    "en": "I warned you.",
+    "img": "innes_regal_strategician_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "露出破绽了",
+    "jp": "隙を見せたな",
+    "en": "Thanks for the opening.",
+    "img": "innes_regal_strategician_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "就算……爬着……也要……",
+    "jp": "はいずって…でも…",
+    "en": "I'll...keep going...",
+    "img": "innes_regal_strategician_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "伊弗列姆……就算是游泳，我也不能输给那个男人……",
+    "jp": "エフラム…泳ぎでも、あの男には負けられん…",
+    "en": "There is one man I could never stand to lose a swimming contest to. Ephraim.",
+    "img": "heanius_flawless_form_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "塔娜在哪里？我得给她压岁钱。",
+    "jp": "ターナはどこだ？ お年玉というのをやらねばならん。",
+    "en": "Where is Tana? I have a New Year's gift I must give her. It is called an \"otoshidama.\"",
+    "img": "heanius_new_years_aim_slide01"
+   }
+  ]
+ },
+ "gerik": {
+  "jp": "津田健次郎",
+  "en": "Nathaniel Lane",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是杰斯特。佣兵团的团长。嘛，好好相处吧。",
+    "jp": "俺はジスト。傭兵団のリーダーだ。ま、仲良くやっていこうぜ。",
+    "en": "I'm Gerik, leader of a band of mercenaries. Hope we get along.",
+    "img": "gerik_desert_tiger_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "哦？怎么了怎么了？要打的话我奉陪。",
+    "jp": "おっ？ なんだなんだ？ やるなら相手になるぜ。",
+    "en": "Hm? What's that? If you want a fight, let's go.",
+    "img": "gerik_desert_tiger_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "气势上输了的话，什么对手都赢不了。这是我从加西亚那里学到的。",
+    "jp": "気持ちで負けたら、どんな相手にも勝てねえ。ガルシアから学んだことだ。",
+    "en": "If you let yourself get intimidated, you've already lost. Garcia taught me that.",
+    "img": "gerik_desert_tiger_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "脸上的这道伤，是对年轻又愚蠢的我的告诫。",
+    "jp": "この顔の傷は、若くてバカだった俺への戒めなのさ。",
+    "en": "I was young and stupid, once. This scar is my punishment.",
+    "img": "gerik_desert_tiger_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "当佣兵之前，我喜欢赌博胜过一日三餐。",
+    "jp": "傭兵になる前は、三度の飯より賭けが好きだったんだ。",
+    "en": "Before I became a mercenary... Ah! Gambling was my one true love in life.",
+    "img": "gerik_desert_tiger_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "人生真是难以预料。跟好友的仇人并肩作战，被叫到异世界来……",
+    "jp": "人生分からねえもんだ。親友の仇と共闘したり、異世界に呼ばれたり…",
+    "en": "Life's a funny thing. You might find yourself fighting alongside your friend's killer, or end up in another world altogether...",
+    "img": "gerik_desert_tiger_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "要是比雇主还先倒下，会被同伴骂的。我会陪你到最后。",
+    "jp": "雇い主より先にへばったら仲間に怒鳴られちまう。最後まで付き合うぜ。",
+    "en": "I'll stick with you to the end. You see... You've got to show some backbone if you want to be a leader.",
+    "img": "gerik_desert_tiger_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "毕竟是工作",
+    "jp": "仕事だからな",
+    "en": "This is my job.",
+    "img": "gerik_desert_tiger_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我接受挑战",
+    "jp": "受けて立とう",
+    "en": "You're on!",
+    "img": "gerik_desert_tiger_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "可没那么容易",
+    "jp": "簡単にはいかねえぜ",
+    "en": "Ain't gonna be easy.",
+    "img": "gerik_desert_tiger_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "也会有……这样的日子……",
+    "jp": "こんな日も…あるさ……",
+    "en": "This day had to come...",
+    "img": "gerik_desert_tiger_slide01"
+   }
+  ]
+ },
+ "tethys": {
+  "jp": "桑谷夏子",
+  "en": "Jennifer Losi",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "看着我？",
+    "jp": "私を見て？",
+    "en": "You watching?",
+    "img": "tethys_beloved_dancer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "给你打打气",
+    "jp": "元気をあげる",
+    "en": "Here—this'll help!",
+    "img": "tethys_beloved_dancer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "只要努力，就一定会有好事，还有更好的事。",
+    "jp": "がんばってれば、いいことと、もっといいことがきっとあるわ。",
+    "en": "If we do our best, good things will come of it—and then...even better things after that!",
+    "img": "tethys_beloved_dancer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我希望尤恩永远都能笑着。因为我是姐姐嘛。",
+    "jp": "ユアンにはいつも笑っててほしいわ。お姉ちゃんですもの。",
+    "en": "When Ewan is smiling, I'm happy—so I want him to smile all the time! I'm his big sister, after all.",
+    "img": "tethys_beloved_dancer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "正因为有过去的辛苦，才有现在性感的我。开玩笑的？",
+    "jp": "過去の苦労があってこそ、今の色っぽい私があるのでした。なんてね？",
+    "en": "You wanna know what made me the woman I am today? Hard work, of course!",
+    "img": "tethys_beloved_dancer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "佣兵团里啊，有喜欢队长的女人哦。呵呵，会是谁呢？",
+    "jp": "傭兵団の中にね、隊長のこと好きな女がいるのよ。ふふっ、誰かしら？",
+    "en": "There's a rumor that, in our little band of mercenaries, there are two women enamored with the commander... I wonder who...",
+    "img": "tethys_beloved_dancer_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "没精神的时候，随时叫我哦。我跳舞给你看。",
+    "jp": "元気がなくなっちゃったら、いつでも私を呼んでね。踊ってあげる。",
+    "en": "I've been working on a new dance, so let me know if you need a morale boost!",
+    "img": "tethys_beloved_dancer_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "住手吧",
+    "jp": "よしなさい",
+    "en": "Now's not the time.",
+    "img": "tethys_beloved_dancer_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "乖乖的哦",
+    "jp": "いい子にしてて",
+    "en": "Behave yourself.",
+    "img": "tethys_beloved_dancer_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "禁止恶作剧！",
+    "jp": "いたずらは禁止！",
+    "en": "Enough trouble from you!",
+    "img": "tethys_beloved_dancer_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "不祥的预感……应验了……",
+    "jp": "悪い予感…当たっちゃった……",
+    "en": "The dark rider...is coming...",
+    "img": "tethys_beloved_dancer_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "虽然绝不是个容易生存的国家，不过我并不讨厌。",
+    "jp": "決して生きやすい国じゃないけど、嫌いじゃないのよ。",
+    "en": "It is no easy country to live in, that's for certain. But, it is my country.",
+    "img": "tethys_dancing_sands_slide01"
+   }
+  ]
+ },
+ "marisa": {
+  "jp": "中原麻衣",
+  "en": "Connor Kelley",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "玛莉卡。……名字。我的。",
+    "jp": "マリカ。…名前。私の。",
+    "en": "Marisa. It's a name. My name.",
+    "img": "marica_crimson_flash_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "……！？……偷袭我没用。",
+    "jp": "…！？ …私に不意打ちは無駄。",
+    "en": "Save your strength. Stealth attacks don't work on me.",
+    "img": "marica_crimson_flash_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我没有，在生气……一直都这样。",
+    "jp": "別に、怒ってない…いつもこう。",
+    "en": "I'm not upset. This is just...how I am.",
+    "img": "marica_crimson_flash_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "希望你说点什么……和你说话，我不讨厌。",
+    "jp": "何か話して欲しい…あなたと話すの、嫌いじゃない。",
+    "en": "I don't dislike talking with you... So let's chat.",
+    "img": "marica_crimson_flash_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "你……我做什么你会高兴？",
+    "jp": "あなたは…私が何したら嬉しい？",
+    "en": "What can I do...to help?",
+    "img": "marica_crimson_flash_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "……人死了就结束了。所以，要全力战斗。",
+    "jp": "…人は死んだら終わり。だから、精一杯戦う。",
+    "en": "When you die, life is over. So all I can do is keep fighting.",
+    "img": "marica_crimson_flash_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "要是你能……的话，我会更加努力。",
+    "jp": "あなたが……してくれたら、もっとがんばる。",
+    "en": "If you will help me... I can pay you back by working harder.",
+    "img": "marica_crimson_flash_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "一瞬就够",
+    "jp": "一瞬でいい",
+    "en": "This'll just take a moment.",
+    "img": "marica_crimson_flash_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我要认真了",
+    "jp": "本気で行く",
+    "en": "You need to get serious.",
+    "img": "marica_crimson_flash_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "马上就斩",
+    "jp": "すぐ斬る",
+    "en": "Meet my blade.",
+    "img": "marica_crimson_flash_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我……输了……",
+    "jp": "負け…た…",
+    "en": "I...lost...",
+    "img": "marica_crimson_flash_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "……在沙漠里，没见过兔子。蛇倒是见过。",
+    "jp": "…砂漠では、兎は見ない。蛇は見た。",
+    "en": "I've never seen a rabbit in the desert...just snakes.",
+    "img": "marisa_crimson_rabbit_slide01"
+   }
+  ]
+ },
+ "larachel": {
+  "jp": "生天目仁美",
+  "en": "Carrie Keranen",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "没错！我正是罗斯顿圣教国的……啊，这是秘密来着。",
+    "jp": "そう！ わたくしこそがロストン聖教国の…あ、秘密なのでしたわ。",
+    "en": "That's right! I am Rausten's own pr— Oopsie. Almost revealed my secret identity!",
+    "img": "larchel_princess_of_light_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "呀啊！？你突然做什么呀！",
+    "jp": "きゃあっ！？ いきなり何をなさいますの！",
+    "en": "Wh-what is the meaning of this? Explain yourself!",
+    "img": "larchel_princess_of_light_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "【艳丽绝世美公主】拉切尔……你最好记住这个名字。",
+    "jp": "【麗しの絶世美王女】ラーチェル…この名を覚えておくと良いですわ。",
+    "en": "I am L'Arachel, the \"beautiful princess of peerless beauty.\" You would do well to remember that.",
+    "img": "larchel_princess_of_light_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "比起哀叹没有的东西，感谢拥有的东西才更重要哦。",
+    "jp": "無いものを嘆くより、あるものに感謝する心が大切でしてよ。",
+    "en": "Rather than lament what you do not possess, you should treasure what you do.",
+    "img": "larchel_princess_of_light_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我竟然被称为英雄……啊啊，真叫人陶醉……",
+    "jp": "わたくしが英雄と呼ばれるだなんて…ああ、うっとりですわ…",
+    "en": "That I would be called a Hero... Ahh, how enchanting!",
+    "img": "larchel_princess_of_light_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "父亲，母亲……不行呢，我真是的……",
+    "jp": "お父様、お母様…だめですわね、わたくしったら…",
+    "en": "Father... Mother... Am I doing the right thing?",
+    "img": "larchel_princess_of_light_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我就陪在你身边吧。和我一起同吃同住。",
+    "jp": "あなたの傍にいてさしあげますわ。わたくしと寝食を共になさい。",
+    "en": "I'll allow you the pleasure of my company. You'll be spending all your time with me.",
+    "img": "larchel_princess_of_light_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我来讨伐你！",
+    "jp": "成敗しますわ！",
+    "en": "I've passed my judgment!",
+    "img": "larchel_princess_of_light_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "看好了！",
+    "jp": "ご覧なさい！",
+    "en": "Watch this!",
+    "img": "larchel_princess_of_light_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我来了！",
+    "jp": "参上ですわ！",
+    "en": "I have arrived!",
+    "img": "larchel_princess_of_light_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "这可……不行……",
+    "jp": "いけません…わ…",
+    "en": "This will...never do...",
+    "img": "larchel_princess_of_light_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "多兹拉，雷纳克！来，我们去给人民分发点心吧。",
+    "jp": "ドズラ、レナック！ さあ、民にお菓子を施しに参りましょう。",
+    "en": "Come, Dozla! Come, Rennac! We must bestow treats upon the people!",
+    "img": "larachel_harvest_princess_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "等我长大了，就要去旅行，打倒魔物！",
+    "jp": "大きくなったら、魔物をやっつける旅にでますの！",
+    "en": "When I grow up, I'm going to beat so many monsters all on my own!",
+    "img": "larchel_seeker_of_justice_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "父亲，母亲……拉切尔变强了。请不要担心。",
+    "jp": "お父様、お母様…ラーチェルは強くなりました。心配なさらないで。",
+    "en": "Father, Mother... Worry not, for I have grown stronger.",
+    "img": "larchel_justice-armed_slide01"
+   }
+  ]
+ },
+ "dozla": {
+  "jp": "伊丸冈笃",
+  "en": "Josh Petersdorf",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我多兹拉，要为了拉切尔小姐收集好多好多点心！",
+    "jp": "このドズラ、ラーチェル様のためにお菓子を集めまくりますぞ！",
+    "en": "For Lady L'Arachel, I'll gather all the sweets I can get my hands on!",
+    "img": "dozla_harvest_attendant_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "嗯？怎么，你也想要点心吗。",
+    "jp": "ん？ なんじゃ、おぬしもお菓子が欲しいのか。",
+    "en": "Hm? You're not trying to trick me, are you?",
+    "img": "dozla_harvest_attendant_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "这身奇特的衣服是拉切尔小姐准备的。很合适吧？",
+    "jp": "この珍妙な衣装はラーチェル様がご用意くださったのじゃ。似合うであろう？",
+    "en": "Lady L'Arachel helped me put this costume together. Looks great, right?",
+    "img": "dozla_harvest_attendant_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "收集到堆成山的点心以后，也想分给孩子们啊。",
+    "jp": "お菓子を山ほど集めたら、子供たちにも配ってやりたいのう。",
+    "en": "The more candy I collect, the more I'll have to give out to the little ones!",
+    "img": "dozla_harvest_attendant_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "能庆祝秋天的丰收，正是因为有之前的劳动。",
+    "jp": "秋の収穫を祝えるのは、それまでの労働があってこそじゃ。",
+    "en": "Putting in hard work all year is what earns us this bounty!",
+    "img": "dozla_harvest_attendant_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "大家都打扮得很华丽，不过还是拉切尔小姐最美。",
+    "jp": "みなそれぞれ華やかじゃが、ラーチェル様が一番お美しいのう。",
+    "en": "Everyone looks brilliant—but Lady L'Arachel shines brighter than them all.",
+    "img": "dozla_harvest_attendant_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "祭典真是好东西。感觉和你更加亲近了。",
+    "jp": "祭りとはよいものじゃの。おぬしと一層親しくなれた気がするぞ。",
+    "en": "Festivals are great! There's no better place for growing closer with friends.",
+    "img": "dozla_harvest_attendant_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "祭典啊！",
+    "jp": "祭りじゃ！",
+    "en": "Trick or treat!",
+    "img": "dozla_harvest_attendant_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "交出点心来！",
+    "jp": "お菓子をよこせい！",
+    "en": "Gimme yer candy!",
+    "img": "dozla_harvest_attendant_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我要捣蛋咯",
+    "jp": "いたずらするぞえ",
+    "en": "Now, just a trick!",
+    "img": "dozla_harvest_attendant_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "玩得太忘形了吗……",
+    "jp": "浮かれすぎたかのう…",
+    "en": "My belly's...a-rumbling...",
+    "img": "dozla_harvest_attendant_slide01"
+   }
+  ]
+ },
+ "saleh": {
+  "jp": "村上聪",
+  "en": "Kamran R. Khan",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "春之祭吗。必须感谢赐予我们恩惠的森罗万象。",
+    "jp": "春の祭か。恵みを与えてくれる森羅万象に感謝せねば。",
+    "en": "The spring festival... A time to give thanks for all of creation's blessings.",
+    "img": "salef_vernal_sage_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "……！？哎呀，大意了。看来我也有些得意忘形了。",
+    "jp": "…！？ おや、油断した。私も少しは浮かれているのかな。",
+    "en": "Oh, sorry. I was distracted. This really is quite a festival.",
+    "img": "salef_vernal_sage_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我还是第一次拿这样的武器……不过我会努力。",
+    "jp": "このような武器を手にするのは初めてだが…努力はしよう。",
+    "en": "I have never used a weapon like this... But I will do my best.",
+    "img": "salef_vernal_sage_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "知晓天空、大地与气的调和，凝视自己，凝视世界……",
+    "jp": "空と大地と気の調和を知り、己を見つめ、世界を見つめる…",
+    "en": "Align your desires with the world around you. By knowing the vastness of creation, you will come to know yourself.",
+    "img": "salef_vernal_sage_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我不习惯穿华丽的衣服。",
+    "jp": "華美な衣装を身にまとうのは慣れていない。",
+    "en": "I am...unused to such extravagant clothes.",
+    "img": "salef_vernal_sage_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "人也好龙也好，为春天喜悦的心情都是一样的。我们应该可以一起生活……",
+    "jp": "人も竜も、春を喜ぶ気持ちは同じ。我らは共に生きていけるはずだ…",
+    "en": "Dragons and humans both share a love of spring. Such similarities help us live together peacefully.",
+    "img": "salef_vernal_sage_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "梅尔大人也非常享受祭典。这都多亏了你。",
+    "jp": "ミルラ様も大層祭りを楽しんでおられる。お前のおかげだな。",
+    "en": "The Great Dragon is having a wonderful time at the festival. And we have you to thank!",
+    "img": "salef_vernal_sage_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "春天来了",
+    "jp": "春です",
+    "en": "Spring has arrived.",
+    "img": "salef_vernal_sage_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "大地的恩惠啊……",
+    "jp": "大地の恵みよ…",
+    "en": "Blessings of the land.",
+    "img": "salef_vernal_sage_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "醒来吧",
+    "jp": "目を覚ますといい",
+    "en": "Open your eyes.",
+    "img": "salef_vernal_sage_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "还……没睡醒吗……",
+    "jp": "まだ…寝ぼけているのか…",
+    "en": "Am I...dreaming?",
+    "img": "salef_vernal_sage_slide01"
+   }
+  ]
+ },
+ "ewan": {
+  "jp": "世戸さおり",
+  "en": "Andrew Buck",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是尤恩！让你看看我修行的成果！",
+    "jp": "僕、ユアン！ 修行の成果、見せてあげるよ！",
+    "en": "I'm Ewan. I've been training hard. Let me demonstrate!",
+    "img": "ewan_eager_student_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "哇！真是的，好不容易记住的咒语，都要忘掉了啦。",
+    "jp": "わあっ！ もー、せっかく覚えた呪文、忘れちゃうじゃないか。",
+    "en": "Ack! Aww... I worked so hard to memorize that spell. Please don't break my concentration!",
+    "img": "ewan_eager_student_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "坏人出现的话就叫我。我会保护你的。",
+    "jp": "悪い奴が出たら僕のこと呼んでよ。守ってあげる。",
+    "en": "Come on, take me with you. I can protect you now!",
+    "img": "ewan_eager_student_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我们是弃儿。姐姐一边当舞娘一边把我养大。",
+    "jp": "僕たちは捨て子でさ。お姉ちゃんが踊り子をしながら僕を育ててくれたんだ。",
+    "en": "My sister and I...we're orphans. She raised me, working as a dancer.",
+    "img": "ewan_eager_student_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "贤者塞勒夫是我的师父。真想早点变得像师父那样。",
+    "jp": "賢者サレフは僕のお師匠さまなんだ。早くお師匠さまみたいになりたいな。",
+    "en": "I'm the great sage Saleh's number-one student! I want to be just like him someday.",
+    "img": "ewan_eager_student_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我想保护姐姐……我想报答她。",
+    "jp": "僕はお姉ちゃんを守りたい…恩返しがしたいんだ。",
+    "en": "I just want to protect Tethys. She's done so much for me, and I need to repay her.",
+    "img": "ewan_eager_student_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我觉得我们可以成为更好更好的朋友。以后也请多关照！",
+    "jp": "僕たち、もっともっといい友達になれると思うよ。これからもよろしくね！",
+    "en": "I think we're going to be friends for a long time. In fact, I know it.",
+    "img": "ewan_eager_student_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我已经独当一面了！",
+    "jp": "もう一人前だ！",
+    "en": "I can look after myself!",
+    "img": "ewan_eager_student_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我来保护你！",
+    "jp": "僕が守るよ！",
+    "en": "I'll protect you!",
+    "img": "ewan_eager_student_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "厉害吧？",
+    "jp": "すごいでしょ？",
+    "en": "With my magic!",
+    "img": "ewan_eager_student_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "对不起……师父……",
+    "jp": "ごめん…お師匠さま……",
+    "en": "I'm sorry, Teacher...",
+    "img": "ewan_eager_student_slide01"
+   }
+  ]
+ },
+ "cormag": {
+  "jp": "关幸司",
+  "en": "Brad Venable",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是库格。这家伙是我的飞龙。请多关照。",
+    "jp": "クーガーだ。こいつは飛竜のゲネルーガ。よろしく頼む。",
+    "en": "I'm Cormag. And this wyvern is Genarog. Nice to meet you.",
+    "img": "cormag_aloof_lanceman_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "唔哦……干、干什么！我不擅长应付这种事……",
+    "jp": "うおっ…な、何をする！ こういうのは苦手なんだ……",
+    "en": "What's that? Er... Not sure what you want, nor what I should say.",
+    "img": "cormag_aloof_lanceman_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "复仇，赎罪，伪善……战斗的理由，连我自己都不明白。",
+    "jp": "復讐、罪滅ぼし、偽善……戦う理由なんて、俺自身にも分からない。",
+    "en": "For atonement, revenge, entertainment...for power, or for fun... I-I don't know why I fight.",
+    "img": "cormag_aloof_lanceman_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "古拉德曾是个很棒的国家。我为自己是那个国家的人而骄傲。",
+    "jp": "グラドは素晴らしい国だった。俺はあの国の人間であることを誇りに思う。",
+    "en": "Grado was once a magnificent country. I am not ashamed of the fact that I'm from Grado.",
+    "img": "cormag_aloof_lanceman_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "喂，这里有修女吗？我想请人治好这只小猫……",
+    "jp": "おい、ここにシスターはいるか？ この子猫を治してほしいんだが…",
+    "en": "Is there a cleric in the castle? This kitten needs healing!",
+    "img": "cormag_aloof_lanceman_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "无论我在哪里、做什么，大哥他……一定会明白的。",
+    "jp": "俺がどこにいて何をしようとも、兄貴なら…きっと分かってくれる。",
+    "en": "No matter where I go or what I do, I'm sure my brother would understand.",
+    "img": "cormag_aloof_lanceman_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "大哥相信艾瑞珂公主。我也打算相信你。",
+    "jp": "兄貴はエイリーク王女を信じていた。俺も、お前を信じようと思う。",
+    "en": "My brother believed in Princess Eirika. And I will believe in you.",
+    "img": "cormag_aloof_lanceman_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "敌人就打倒，仅此而已",
+    "jp": "敵は倒す、それだけだ",
+    "en": "Foes must fall. It's simple.",
+    "img": "cormag_aloof_lanceman_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "你不会死得痛快",
+    "jp": "楽には死ねんぞ",
+    "en": "Your death will be agonizing.",
+    "img": "cormag_aloof_lanceman_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "开什么玩笑！",
+    "jp": "ふざけるな！",
+    "en": "Such foolishness!",
+    "img": "cormag_aloof_lanceman_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "可恶……要是大哥的话……",
+    "jp": "くそっ…兄貴なら……",
+    "en": "Blast! Not like this...",
+    "img": "cormag_aloof_lanceman_slide01"
+   }
+  ]
+ },
+ "rennac": {
+  "jp": "伊东健人",
+  "en": "Landon McDonald",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是雷纳克。超一流的盗贼。",
+    "jp": "俺はレナック。超一流の盗賊さ。",
+    "en": "The name's Rennac. I'm a world-class thief, and proud of it.",
+    "img": "renac_rich_merchant_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "说到底这世上就是钱、钱、钱。钱就是一切。",
+    "jp": "しょせんこの世は金、金、金。金がすべてなんだぜ？",
+    "en": "The name of the game is making money. Money is all that matters.",
+    "img": "renac_rich_merchant_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "听说是公主，还以为报酬会很丰厚，结果倒了大霉……",
+    "jp": "王女様だっつうから金払いもいいかと思ったのに、さんざんだったぜ…",
+    "en": "I thought working for a princess would pay well.",
+    "img": "renac_rich_merchant_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "……喂，拉切尔小姐不在附近吧？",
+    "jp": "…おい、ラーチェル様は近くにいないよな？",
+    "en": "Hey, you haven't clapped eyes on Princess L'Arachel, have you?",
+    "img": "renac_rich_merchant_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "轻松的工作",
+    "jp": "楽な仕事だ",
+    "en": "Too easy.",
+    "img": "renac_rich_merchant_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我可不干白工",
+    "jp": "タダ働きはごめんだ",
+    "en": "I hate working for free.",
+    "img": "renac_rich_merchant_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "干不下去了～……",
+    "jp": "やってらんね～…",
+    "en": "Got any gold?",
+    "img": "renac_rich_merchant_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "还是赶紧开溜吧",
+    "jp": "とっととずらかるとするか",
+    "en": "I think I'll just scamper off.",
+    "img": "renac_rich_merchant_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "唉……搞砸了啊……",
+    "jp": "あーあ…やっちまったなぁ…",
+    "en": "Just what I needed...",
+    "img": "renac_rich_merchant_slide01"
+   }
+  ]
+ },
+ "duessel": {
+  "jp": "楠见尚己",
+  "en": "Christopher Sabat",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是杜塞尔。曾是古拉德帝国的将军，因故成了不忠之徒。",
+    "jp": "デュッセルだ。グラド帝国の将であったが故あって不忠の徒となった。",
+    "en": "I am Duessel. I was once the obsidian general of the Grado Empire, but cirumstances demand I turn my back on my home.",
+    "img": "dussel_obsidian_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我是武人。只会磨练武艺，并将其传授下去。",
+    "jp": "わしは武人だ。武を磨き伝えることしかできぬ。",
+    "en": "As a warrior, I take pride in improving my skills and passing them on to willing students.",
+    "img": "dussel_obsidian_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "伊弗列姆成长得非常出色。我已经没有什么可以教他的了。",
+    "jp": "エフラムは見事に成長した。もはやわしから教えられることは何もない。",
+    "en": "Ephraim has grown strong. There's nothing left for me to teach him, it seems.",
+    "img": "dussel_obsidian_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "这是我珍藏的名枪。怎么样，想看看吗？",
+    "jp": "これはわしの秘蔵のガヴレウスの槍でな。どうだ、見たいか？",
+    "en": "This lance is one of the last weapons forged by Gavaleus. It is my pride and joy. Care for a closer look?",
+    "img": "dussel_obsidian_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "换作库格的话……应该能正确地使用那把枪吧……",
+    "jp": "クーガーなら…あの槍を正しく扱うことができるだろう…",
+    "en": "Surely, Cormag will be able to tame that cursed lance once and for all...",
+    "img": "dussel_obsidian_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "此身早已托付给你。尽管使用，不必顾虑。",
+    "jp": "すでにこの身はそなたに預けておる。心置きなく使うがいい。",
+    "en": "I'll keep a good eye out for you. Command me without worry.",
+    "img": "dussel_obsidian_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "被小看了啊",
+    "jp": "甘く見られたものだ",
+    "en": "I've still got it!",
+    "img": "dussel_obsidian_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我不打算落于人后",
+    "jp": "遅れをとるつもりはない",
+    "en": "I won't stagger!",
+    "img": "dussel_obsidian_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "为了所信之物！",
+    "jp": "信じるものの為に！",
+    "en": "I must follow my convictions!",
+    "img": "dussel_obsidian_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我来取你性命！",
+    "jp": "討ち取ってくれる！",
+    "en": "I'm not finished yet!",
+    "img": "dussel_obsidian_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "这样就好……",
+    "jp": "これでいいのだ…",
+    "en": "I have fulfilled my service.",
+    "img": "dussel_obsidian_slide01"
+   }
+  ]
+ },
+ "knoll": {
+  "jp": "木岛隆一",
+  "en": "David Matranga",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我叫诺鲁。曾在古拉德帝国研究魔术。",
+    "jp": "ノールと申します。グラド帝国で魔術研究をしておりました。",
+    "en": "My name is Knoll. I was one of Grado's top researchers in arcane matters.",
+    "img": "nord_darkness_watcher_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "……！……那个，有事的话，希望您能正常地叫我……",
+    "jp": "……！ …あの、御用でしたら普通に声をかけてほしいのですが……",
+    "en": "If you need something, I would rather you simply call to me.",
+    "img": "nord_darkness_watcher_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我因反叛罪被囚禁，本来第二天就要被处死。",
+    "jp": "私は反逆の罪で幽閉され、明日にも処刑される身でした。",
+    "en": "I was branded a traitor and arrested. I was just one day from execution.",
+    "img": "nord_darkness_watcher_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "时间就像河流。既然如此，也可以读懂它的流向。",
+    "jp": "時とは川の流れのようなもの。ならば流れを読むことも可能です。",
+    "en": "It is said that time flows like a river... Does it follow that you can read that flow? Each ripple, every wave?",
+    "img": "nord_darkness_watcher_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "有多少人，就有多少真实。选出属于您的真实就好。",
+    "jp": "真実など人の数だけあるものです。あなたの真実を選びとればいい。",
+    "en": "There are as many truths in the world as there are people to tell them. Find the truth that speaks to you.",
+    "img": "nord_darkness_watcher_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "利昂殿下和我们……只是想拯救人们。",
+    "jp": "リオン様と我々は…ただ人を救いたかったのです。",
+    "en": "All Prince Lyon wanted was to help people. And we were his servants.",
+    "img": "nord_darkness_watcher_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我迷失了道路。但是，和您在一起，或许能再次找到它。",
+    "jp": "私は道を失った。でも、あなたとなら再び見つけることができるかもしれない。",
+    "en": "I had lost my way... But as long as I'm with you, I may be able to find it again.",
+    "img": "nord_darkness_watcher_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "黑暗的力量啊",
+    "jp": "闇の力よ",
+    "en": "The power of darkness.",
+    "img": "nord_darkness_watcher_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "这就是真实",
+    "jp": "これが真実です",
+    "en": "This is truth.",
+    "img": "nord_darkness_watcher_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "您会被吞没的",
+    "jp": "飲み込まれますよ",
+    "en": "You will be consumed.",
+    "img": "nord_darkness_watcher_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "这也是……安宁……",
+    "jp": "これも…安らぎです……",
+    "en": "A kind of peace…",
+    "img": "nord_darkness_watcher_slide01"
+   }
+  ]
+ },
+ "myrrh": {
+  "jp": "门胁舞以",
+  "en": "Erica Lindbeck",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是梅尔。我追着不祥的气息，来到了外面……",
+    "jp": "ミルラです。まがまがしい気配を追いかけて、外に出ました…",
+    "en": "My name's Myrrh. I sensed something ominous, so I left home to pursue it.",
+    "img": "myrrh_great_dragon_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "呀！？……我觉得吓唬女性是很失礼的。",
+    "jp": "ひゃっ！？ …女性をびっくりさせるのは、失礼だと思います。",
+    "en": "Hmph. I think it's very rude to try and sneak up on a lady like that.",
+    "img": "myrrh_great_dragon_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "这块石头，是很重要的东西。我会小心不弄丢的。",
+    "jp": "この石は、大事なものです。なくさないようにします。",
+    "en": "This stone is very important. I take great care not to lose it.",
+    "img": "myrrh_great_dragon_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "在战斗中……好人也，不得不打倒呢……",
+    "jp": "戦いでは…いい人も、倒さないといけないのですね…",
+    "en": "Sometimes, in war... We must take up arms against nice people... I grieve for them.",
+    "img": "myrrh_great_dragon_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "看到你和别人在一起……不知为什么，胸口就会难受。",
+    "jp": "あなたが他の人といると…なんだか胸が苦しいです。",
+    "en": "For some reason, when I see you speaking with other people, it makes my chest feel...funny...",
+    "img": "myrrh_great_dragon_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "难道说……这种心情，就是恋爱……？",
+    "jp": "もしかして…この気持ちが、恋…？",
+    "en": "What is this feeling?",
+    "img": "myrrh_great_dragon_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "请告诉我。我是不是，爱上你了呢……？",
+    "jp": "教えてください。私は、あなたに恋しているのでしょうか…？",
+    "en": "Can you tell me how I'll know...if I'm in love?",
+    "img": "myrrh_great_dragon_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我是龙",
+    "jp": "私は竜です",
+    "en": "I am a dragon!",
+    "img": "myrrh_great_dragon_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "为了人类",
+    "jp": "人のために",
+    "en": "For all humanity.",
+    "img": "myrrh_great_dragon_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我来守护",
+    "jp": "守ります",
+    "en": "I will protect them.",
+    "img": "myrrh_great_dragon_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "对不起……已经……",
+    "jp": "ごめんなさい…もう…",
+    "en": "I'm so sorry...",
+    "img": "myrrh_great_dragon_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "我讨厌幽灵……会没法一个人睡觉……",
+    "jp": "お化けはきらいです…一人で眠れなくなります…",
+    "en": "I don't like ghosts. And now that I'm thinking about them, I won't be able to fall asleep tonight.",
+    "img": "myrrh_spooky_monster_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "哥哥也在这里吗？",
+    "jp": "おにいちゃんはここにもいるんですか？",
+    "en": "Is Brother here? I would love to see him.",
+    "img": "myrrh_guardian_dragon_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "父亲……一定在守护着我……",
+    "jp": "おとうさん…きっと見守ってくれています……",
+    "en": "I'm sure Father is watching over me.",
+    "img": "myrrh_guardian_dragon_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "给哥哥的礼物，我想了很多才选好的。",
+    "jp": "おにいちゃんへの贈り物、たくさん考えて選びました。",
+    "en": "I thought hard about my present for Ephraim.",
+    "img": "myrrh_adored_dragon_slide01"
+   }
+  ]
+ },
+ "syrene": {
+  "jp": "金元寿子",
+  "en": "Risa Mei",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是西蕾尼。在弗雷利亚王国天马骑士团担任队长。",
+    "jp": "私はシレーネ。フレリア王国天馬騎士団で隊長を務めております。",
+    "en": "I am Syrene, commander of Frelia's pegasus knights.",
+    "img": "sirene_graceful_rider_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "呀啊……！？哎呀，我还以为是谁呢。真是个坏孩子。",
+    "jp": "きゃあっ…！？ まあ、誰かと思ったら。いけない人ね。",
+    "en": "What the—is this how you entertain yourself?",
+    "img": "sirene_graceful_rider_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "瓦内萨是我引以为傲的妹妹。真希望她能更有自信一些……",
+    "jp": "ヴァネッサは私の自慢の妹なの。もっと自信をもってほしいんだけど…",
+    "en": "I am very proud of my sister Vanessa. I only wish she were more confident.",
+    "img": "sirene_graceful_rider_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "塔娜公主也变得很出色了。是托你的福吗？",
+    "jp": "ターナ様もずいぶんご立派になられたわ。あなたのおかげかしら？",
+    "en": "Princess Tana has grown a great deal. I suppose I have you to thank for that as well.",
+    "img": "sirene_graceful_rider_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "人遭遇意料之外的困境时，真正的价值才会受到考验呢。",
+    "jp": "予想外の苦境に遭った時、人はその真価を問われるものなのね。",
+    "en": "When you face a difficult circumstance, your true self emerges.",
+    "img": "sirene_graceful_rider_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "竟然能被希尼亚斯王子所救……简直像在做梦一样……",
+    "jp": "ヒーニアス様に助けていただけるなんて…夢を見ているよう……",
+    "en": "To be rescued by Prince Innes was like something out of a dream.",
+    "img": "sirene_graceful_rider_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "你的生命，由我来守护。",
+    "jp": "あなたの命は、私が必ず守ります。",
+    "en": "I promise to protect you.",
+    "img": "sirene_graceful_rider_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "要上了！",
+    "jp": "いくわよ！",
+    "en": "Now!",
+    "img": "sirene_graceful_rider_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "做好觉悟了吗？",
+    "jp": "覚悟はいい？",
+    "en": "Steel yourself!",
+    "img": "sirene_graceful_rider_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "弗雷利亚的荣耀……！",
+    "jp": "フレリアの誇りを…！",
+    "en": "For the honor of Frelia!",
+    "img": "sirene_graceful_rider_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "到此为止吗……瓦内萨……",
+    "jp": "ここまでか…ヴァネッサ…",
+    "en": "Vanessa...",
+    "img": "sirene_graceful_rider_slide01"
+   }
+  ]
+ },
+ "caellach": {
+  "jp": "大泊贵挥",
+  "en": "Mike McFarland",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是凯瑟达。沙漠佣兵出身。据说我的名号是【虎目石】。",
+    "jp": "ケセルダ。砂漠の傭兵あがりだ。【虎目石】ってのが俺の名らしい。",
+    "en": "The name's Caellach, but some call me the Tiger Eye. I fought in the desert as a mercenary.",
+    "img": "kethelda_tiger_eye_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "哦哦！？你干什么。想找碴吗？",
+    "jp": "おおっ！？ 何しやがる。喧嘩売ってんのか？",
+    "en": "What's the big idea? Looking for a fight?",
+    "img": "kethelda_tiger_eye_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "哈！那块破石头就是【圣石】啊……还真是脆弱。",
+    "jp": "はっ！ あの石ころが【聖石】ねえ…ずいぶんと脆いもんだぜ。",
+    "en": "Hah! So that hunk of rock is a Sacred Stone, eh? Seems kind of fragile...",
+    "img": "kethelda_tiger_eye_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "沾满沙子的佣兵人生，我已经受够了。我要当国王。",
+    "jp": "砂にまみれた傭兵人生なんて、もううんざりだぜ。俺は王になる。",
+    "en": "I'm sick to death of living like a desert rat. I'm going to be a king one day.",
+    "img": "kethelda_tiger_eye_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我跟沃尔塔那个下流混蛋不一样，我对女人可是很温柔的。",
+    "jp": "俺はヴァルターの下衆野郎と違って女には優しいんだぜ？",
+    "en": "I'm not like that freak Valter. I'm kind to women.",
+    "img": "kethelda_tiger_eye_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我的王宫……吗。真不错，太棒了。",
+    "jp": "俺の王宮…か。いいねえ、たまんねえぜ。",
+    "en": "My palace... Oh, how I do like the sound of that.",
+    "img": "kethelda_tiger_eye_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我中意你。你小子真有胆量。",
+    "jp": "気に入ったよ。あんた、大したタマだぜ。",
+    "en": "I like you. You've got guts.",
+    "img": "kethelda_tiger_eye_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "那就，永别了",
+    "jp": "じゃ、あばよ",
+    "en": "Well, so long.",
+    "img": "kethelda_tiger_eye_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "真没劲",
+    "jp": "冴えねえな",
+    "en": "So feeble.",
+    "img": "kethelda_tiger_eye_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我要往上爬",
+    "jp": "俺は上へ行く",
+    "en": "I'm moving up.",
+    "img": "kethelda_tiger_eye_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "还差一点……就能到王座了……",
+    "jp": "あとちょっとで…王座に…",
+    "en": "One step from the throne...",
+    "img": "kethelda_tiger_eye_slide01"
+   }
+  ]
+ },
+ "selena": {
+  "jp": "渡边优里奈",
+  "en": "Tiana Camacho",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是帝国的将军。是陛下的臣子。帝国将军【萤石】的塞莱娜……",
+    "jp": "私は帝国の将。私は陛下の臣。私は帝国将軍【蛍石】のセライナ…",
+    "en": "I am the Grado empire's servant and His Majesty's vassal. Call me General Selena, the Fluorspar.",
+    "img": "celina_sandbar_fluorspar_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "你……喜欢用奇怪的方式交流呢。",
+    "jp": "君は…変わった交流の仕方を好むのだな。",
+    "en": "You have a peculiar way of fraternizing, you know that?",
+    "img": "celina_sandbar_fluorspar_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "就算是同伴，只要陛下下令，我就会毫不犹豫地讨伐。",
+    "jp": "たとえ仲間であろうと、陛下の御命令なら私はためらうことなく討つ。",
+    "en": "On my emperor's command, I will fight without hesitation—even against my allies.",
+    "img": "celina_sandbar_fluorspar_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我们帝国的将军不是侵略他国的刀刃，而是保护人民的盾。",
+    "jp": "我ら帝国の将は国を侵すための刃ではなく、民を守るための盾なのだ。",
+    "en": "The role of an imperial general is that of the shield, not the blade.",
+    "img": "celina_sandbar_fluorspar_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我曾在寒冷的村子里过着贫穷的日子，是陛下拯救了我。",
+    "jp": "寒村で貧しい日々を送っていた私を、陛下はお救いくださった。",
+    "en": "I was but a commoner raised in poverty. Our village stopped paying taxes one winter, but the emperor sent provisions anyway. He saved my village—saved me.",
+    "img": "celina_sandbar_fluorspar_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我知道自己很愚蠢。但我是骑士。只能选择这条路。",
+    "jp": "愚かであることは百も承知。だが私は騎士。この道しか選べぬ。",
+    "en": "My path may be considered foolish, I know. Yet it is my duty as a knight...",
+    "img": "celina_sandbar_fluorspar_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "你和陛下很像。和那位充满慈爱的大人……",
+    "jp": "君は陛下によく似ている。慈愛に満ちたあのお方に…",
+    "en": "Ah. You resemble His Majesty in many ways. He was...so benevolent.",
+    "img": "celina_sandbar_fluorspar_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "请做好觉悟",
+    "jp": "御覚悟を",
+    "en": "Settle this with steel!",
+    "img": "celina_sandbar_fluorspar_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "别小看我",
+    "jp": "侮るな",
+    "en": "I am Fluorspar!",
+    "img": "celina_sandbar_fluorspar_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "为了陛下！",
+    "jp": "陛下の御為に！",
+    "en": "In His Majesty's name!",
+    "img": "celina_sandbar_fluorspar_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "这样一来……我也……",
+    "jp": "これで…私も…",
+    "en": "So very tired...",
+    "img": "celina_sandbar_fluorspar_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "好美的花。我长大的村子里没有这样的花。",
+    "jp": "きれいな花だ。私の育った村にはこんな花はなかった。",
+    "en": "These flowers are lovely—and completely unlike the ones where I grew up.",
+    "img": "celina_admiring_general_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "只要陛下身体健康……我就……",
+    "jp": "陛下がお健やかでいてくださる…私はそれだけで…",
+    "en": "If His Majesty could just be healthy...",
+    "img": "celina_admiring_general_slide01"
+   }
+  ]
+ },
+ "riev": {
+  "jp": "松本忍",
+  "en": "Bill Butts",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是阿维。【血碧石】的阿维。呼呼呼……",
+    "jp": "わしはアーヴ。【血碧石】のアーヴじゃ。ふぇふぇふぇ…",
+    "en": "I am Riev. Riev the Blood Beryl. Huhuhu-hahaha...",
+    "img": "abh_heretical_priest_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "嗯？别做无聊的游戏。我忙得很……",
+    "jp": "ん？ くだらぬ戯れをするでない。わしは忙しいのでな…",
+    "en": "Hm? Do not bother me with foolishness. I am too busy...",
+    "img": "abh_heretical_priest_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "人是敌不过黑暗的。在深沉的黑暗面前注定要消失。",
+    "jp": "人は闇にはかなわぬもの。深い闇の前には消えゆく定めよ。",
+    "en": "Humans will never conquer darkness. Drown in a never-ending night.",
+    "img": "abh_heretical_priest_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "奥尔森那家伙，说那东西是他的妻子……人可真是有趣啊？",
+    "jp": "オルソンめ、あれが妻とは…まったく人とは面白いものじゃな？",
+    "en": "He believes that thing is his wife... Heh, aren't people amusing?",
+    "img": "abh_heretical_priest_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "曼塞尔……你曾将我逐出教门，就在魔王大人面前诅咒这件事吧……！",
+    "jp": "マンセルめ…かつてわしを破門したこと、魔王様の前で呪うがよいぞ…！",
+    "en": "Mansel... You should never have excommunicated me. The Demon King will be your new master!",
+    "img": "abh_heretical_priest_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "一切都交给我阿维吧。呼呼呼……",
+    "jp": "このアーヴめにすべてお任せあれ。ふぇふぇふぇ…",
+    "en": "Leave everything to your humble servant, Riev. Huhuhu-hahaha...",
+    "img": "abh_heretical_priest_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "呼呼呼呼……",
+    "jp": "ふぇふぇふぇふぇ…",
+    "en": "Huhuhu-hahaha!",
+    "img": "abh_heretical_priest_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我在这边哦",
+    "jp": "わしはこっちじゃぞ",
+    "en": "I'm over here.",
+    "img": "abh_heretical_priest_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "沉进腐泥里吧！",
+    "jp": "腐泥に沈め！",
+    "en": "Drown in the mud!",
+    "img": "abh_heretical_priest_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "已经……无法阻止了……",
+    "jp": "もはや…止められぬぞ…",
+    "en": "You're too late to stop it...",
+    "img": "abh_heretical_priest_slide01"
+   }
+  ]
+ },
+ "glen": {
+  "jp": "山中真寻",
+  "en": "Anthony Bowling",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是古拉德帝国将军，【日长石】的格伦。",
+    "jp": "私はグラド帝国将軍、【日長石】のグレンだ。",
+    "en": "Glen, general of the Grado Imperial Army. I am the Sunstone.",
+    "img": "glen_sunstone_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "！？怎么了，找我有什么事吗？",
+    "jp": "！？ どうした、私に何か用か？",
+    "en": "You need something? What is it?",
+    "img": "glen_sunstone_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我们是帝国的将军。只是执行主君的命令……仅此而已。",
+    "jp": "我らは帝国の将。ただ主命を果たすのみ…だ。",
+    "en": "As a servant of the empire, I am duty bound to obey His Majesty's orders.",
+    "img": "glen_sunstone_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我怎么都不觉得艾瑞珂公主是坏人。",
+    "jp": "私には王女エイリークが悪い人間だとはどうしても思えない。",
+    "en": "I cannot bring myself to believe Princess Eirika is evil. I cannot...",
+    "img": "glen_sunstone_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "库格虽然是我弟弟，但是有点血气方刚。",
+    "jp": "クーガーは、我が弟ながら少し血の気が多くてな。",
+    "en": "My younger brother Cormag has been known to get... a little hot-blooded.",
+    "img": "glen_sunstone_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "沃尔塔……，我绝不会饶恕你的罪行。",
+    "jp": "ヴァルター…、貴様の罪を許しはしない。",
+    "en": "Valter, your crimes are neither forgotten nor forgiven.",
+    "img": "glen_sunstone_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "你拥有一颗善良的心。我相信你。",
+    "jp": "君は優しい心の持ち主だ。君を信じよう。",
+    "en": "You are a kind-hearted soul. I place my trust in you.",
+    "img": "glen_sunstone_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "为了陛下……",
+    "jp": "陛下のために…",
+    "en": "For His Majesty...",
+    "img": "glen_sunstone_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "休想逃走！",
+    "jp": "逃がしはしない！",
+    "en": "You shall not escape!",
+    "img": "glen_sunstone_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "执行主君的命令！",
+    "jp": "主命を果たす！",
+    "en": "I am duty bound to obey.",
+    "img": "glen_sunstone_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "非常抱歉……陛下……",
+    "jp": "申し訳ありません…陛下…",
+    "en": "Your Majesty...",
+    "img": "glen_sunstone_slide01"
+   }
+  ]
+ },
+ "valter": {
+  "jp": "大川透",
+  "en": "Imari",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是【月长石】的沃尔塔。古拉德帝国六将之一。",
+    "jp": "我が名は【月長石】のヴァルター。グラド帝国六将の一人だ。",
+    "en": "I am Valter, the Moonstone, one of Grado's six generals.",
+    "img": "walter_dark_moonstone_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "嗯？你想要我的身体吗？",
+    "jp": "うん？ 私の体が望みか？",
+    "en": "Hm? You desire to touch me?",
+    "img": "walter_dark_moonstone_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我可没有成为你的东西。别惹我不高兴，明白吗？",
+    "jp": "私はお前のものになったわけではない。私の機嫌を損ねるなよ？",
+    "en": "Never think that I am yours. If you displease me, you'll regret it.",
+    "img": "walter_dark_moonstone_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "迟早我会让你屈服，支配你。",
+    "jp": "いずれお前を屈服させ、支配してやろう。",
+    "en": "I will master you. Someday.",
+    "img": "walter_dark_moonstone_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "像羊一样，用可怜的声音叫来听听？",
+    "jp": "羊のようにあわれっぽい声で鳴いてみせろ？",
+    "en": "Show me. Show me. Grovel like a dog.",
+    "img": "walter_dark_moonstone_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "艾瑞珂……伊弗列姆……真是美味的猎物。",
+    "jp": "エイリーク…エフラム…実に美味そうな獲物だ。",
+    "en": "Ephraim. Eirika. Delicious prey.",
+    "img": "walter_dark_moonstone_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "你是我的东西。让我更快乐一点吧？",
+    "jp": "お前は私のものだ。もっともっと私を楽しませろ？",
+    "en": "You are mine now. Entertain me! More!",
+    "img": "walter_dark_moonstone_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "真是愉快的游戏",
+    "jp": "楽しい遊びだ",
+    "en": "What fine sport!",
+    "img": "walter_dark_moonstone_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "被我吃掉吧",
+    "jp": "私に食われろ",
+    "en": "You're just a corpse.",
+    "img": "walter_dark_moonstone_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "极品的猎物",
+    "jp": "極上の獲物だ",
+    "en": "Sate my bloodlust!",
+    "img": "walter_dark_moonstone_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "咕……嘎啊啊啊啊",
+    "jp": "ぐっ…がぁぁぁぁっ",
+    "en": "Ughk... Graaaaaah!",
+    "img": "walter_dark_moonstone_slide01"
+   }
+  ]
+ },
+ "lyon": {
+  "jp": "中村悠一（「格拉多的凝視」为田村睦心）",
+  "en": "Mark P. Whitten",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "将死的人们……所有的人……我都想拯救……",
+    "jp": "死に行く人々を…みんなを…救いたかったんだ…",
+    "en": "Death was coming for us all. I just wanted to save everyone.",
+    "img": "lyon_shadow_prince_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "伊弗列姆非常强。他是我憧憬的人……",
+    "jp": "エフラムはすごく強いよ。僕のあこがれなんだ…",
+    "en": "Ephraim is strong. I have always admired him...",
+    "img": "lyon_shadow_prince_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "艾瑞珂非常温柔。就连对我这样的人也是……",
+    "jp": "エイリークはとても優しいんだ。僕なんかにもね…",
+    "en": "Eirika is so kind. Even to someone like me...",
+    "img": "lyon_shadow_prince_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "成为国王，是非常沉重的事……",
+    "jp": "王になるということは、とても重いことだよ…",
+    "en": "The weight of the crown...is immense.",
+    "img": "lyon_shadow_prince_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我是，在哪里做错了呢……",
+    "jp": "僕は、どこで間違えたのかな…",
+    "en": "Where... Where did I go wrong?",
+    "img": "lyon_shadow_prince_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "我没有活着的资格……但是，只要你还希望，我就会在这里……",
+    "jp": "僕に生きる資格はない…でも、君が望む間は、ここにいるよ…",
+    "en": "I have no right to be alive... But I shall remain here for as long as you wish.",
+    "img": "lyon_shadow_prince_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我是魔王……",
+    "jp": "僕は魔王…",
+    "en": "I am the Demon King.",
+    "img": "lyon_shadow_prince_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "休想妨碍我",
+    "jp": "邪魔はさせない",
+    "en": "No one will stand in my way.",
+    "img": "lyon_shadow_prince_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我已经舍弃了心",
+    "jp": "心は捨てたよ",
+    "en": "My caring heart has died.",
+    "img": "lyon_shadow_prince_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "伊弗列姆……艾瑞珂……",
+    "jp": "エフラム…エイリーク…",
+    "en": "Ephraim... Eirika...",
+    "img": "lyon_shadow_prince_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "我是魔王……是不知人之软弱，强大而完美的王……",
+    "jp": "僕は魔王…人の弱さを知らぬ強く完全なる王…",
+    "en": "I am the Demon King... I know nothing of human frailty. I am supreme.",
+    "img": "lyon_demon_king_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "要是能成为像父皇那样，出色的皇帝就好了……",
+    "jp": "父上みたいな、立派な皇帝になれたらいいな…",
+    "en": "As emperor, I hope I can match up to my father.",
+    "img": "lyon_grados_gaze_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "你愿意，做我的朋友吗……？好、好高兴……",
+    "jp": "君、僕の友達になってくれるの…？ う、嬉しいな…",
+    "en": "You want to be friends? That's great.",
+    "img": "lyon_grados_gaze_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "能像这样和大家在海边玩，简直像在做梦……",
+    "jp": "みんなとこうして海で遊べるなんて、夢みたいだ…",
+    "en": "Watching everyone enjoying themselves by the seaside, I feel as though I've strayed into a dream...",
+    "img": "lyon_sunlit_prince_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "我到现在，也还喜欢着伊弗列姆和艾瑞珂。",
+    "jp": "僕はエフラムとエイリークのこと、今でも好きだよ。",
+    "en": "Even now, after all this, I still consider Ephraim and Eirika my friends.",
+    "img": "lyon_twilight_amends_slide01"
+   }
+  ]
+ },
+ "vigarde": {
+  "jp": "三宅健太",
+  "en": "Chris Okawa",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是彼加尔德……统治古拉德帝国……不，统治这片玛基・维尔大陆之人……",
+    "jp": "余はヴィガルド…。グラド帝国を…いや、このマギ・ヴァル大陸を統べるもの…",
+    "en": "I am Vigarde, emperor of Grado—nay, all of Magvel.",
+    "img": "vigard_silent_emperor_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "……竟敢碰我……真是不知恐惧……",
+    "jp": "…余に触れるとは…恐れを知らぬか……",
+    "en": "You dare lay a hand on me? You must not know fear.",
+    "img": "vigard_silent_emperor_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "弗雷利亚的圣石已毁。但鲁内斯的圣石藏在某个地方……",
+    "jp": "フレリアの聖石は潰えた。だがルネスの聖石は何処かに隠されている…",
+    "en": "Frelia's Sacred Stone has been destroyed. Now, you must locate the Stone of Renais.",
+    "img": "vigard_silent_emperor_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "去追鲁内斯的兄妹。夺走他们所持的腕轮……",
+    "jp": "ルネスの兄妹を追え。あの者たちの持つ腕輪を奪うのだ…",
+    "en": "Find the children of Renais. Find them and take from them the bracelets that they wear...",
+    "img": "vigard_silent_emperor_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "利昂啊……古拉德的人民……",
+    "jp": "リオンよ…、グラドの民たちを……",
+    "en": "Lyon... Our people must be saved.",
+    "img": "vigard_silent_emperor_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "一切由我决定……你只管服从……",
+    "jp": "すべては余が決めること…。お前はただ従えばよい……",
+    "en": "All decisions are mine to make. You need not concern yourself with a single detail but obeying.",
+    "img": "vigard_silent_emperor_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "你要违抗我吗……",
+    "jp": "余に逆らうか…",
+    "en": "You would defy me?",
+    "img": "vigard_silent_emperor_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "灭亡吧……",
+    "jp": "滅するがいい…",
+    "en": "Perish.",
+    "img": "vigard_silent_emperor_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "降下裁决……",
+    "jp": "裁きを下す…",
+    "en": "Death to all traitors.",
+    "img": "vigard_silent_emperor_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "利……昂……",
+    "jp": "リオ…ン……",
+    "en": "Lyon...",
+    "img": "vigard_silent_emperor_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "皇帝有守护国家的义务。我也是这样教导利昂的。",
+    "jp": "皇帝には国を守る義務がある。リオンにもそれを伝えてきた。",
+    "en": "As I have told Lyon many a time, the emperor's foremost duty is to protect his subjects.",
+    "img": "vigard_warmhearted_sire_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "利昂……替我守护古拉德，守护人民……",
+    "jp": "リオン…わしのかわりにグラドを、民たちを頼む…",
+    "en": "When I am gone, it will fall to Lyon to protect the people of Grado. I pray that you do, my son.",
+    "img": "vigard_warmhearted_sire_slide01"
+   }
+  ]
+ },
+ "morva": {
+  "jp": "川端快彰",
+  "en": "Jonathan Lipow",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是穆尔瓦。守护暗之树海的，龙族之长。",
+    "jp": "私はムルヴァ。闇の樹海を守護する、竜族の長だ。",
+    "en": "I am Morva, leader of the dragons, guardian of the Darkling Woods.",
+    "img": "murva_darkling_warden_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "哦哦……，吓了一跳。我还以为是梅尔。",
+    "jp": "おお…、驚いた。ミルラかと思ったぞ。",
+    "en": "*react* Oh, I thought you were Myrrh.",
+    "img": "murva_darkling_warden_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "守护人类正是我的使命。不能放任魔物不管。",
+    "jp": "人を守ることこそ我が使命。魔を捨て置くことはできぬ。",
+    "en": "I live and breathe to protect mankind. I cannot abandon them to evil.",
+    "img": "murva_darkling_warden_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "梅尔追着魔的气息离开了树海。难道说……",
+    "jp": "ミルラは魔の気配を追って樹海を出た。まさか…",
+    "en": "Myrrh left the woods long ago to test the limits of evil's influence. Could she have... No...",
+    "img": "murva_darkling_warden_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "梅尔……平安无事就好……",
+    "jp": "ミルラ…無事でいるとよいが…",
+    "en": "Myrrh, I hope you are unharmed...",
+    "img": "murva_darkling_warden_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "你似乎是个善良的人。我相信你。",
+    "jp": "お前は善い人間のようだ。信用しよう。",
+    "en": "You have proven yourself honorable. I will place my trust in you.",
+    "img": "murva_darkling_warden_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我的使命……",
+    "jp": "我が使命を…",
+    "en": "It is my duty.",
+    "img": "murva_darkling_warden_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "灭亡吧",
+    "jp": "滅ぶがいい",
+    "en": "Witness your defeat.",
+    "img": "murva_darkling_warden_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "如同那时一样……",
+    "jp": "あの時のように…",
+    "en": "As it once did...",
+    "img": "murva_darkling_warden_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "再一次……！",
+    "jp": "今一度…！",
+    "en": "The time is now!",
+    "img": "murva_darkling_warden_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "抱歉……梅尔……",
+    "jp": "すまぬ…ミルラ…",
+    "en": "I'm sorry, Myrrh...",
+    "img": "murva_darkling_warden_slide01"
+   }
+  ]
+ },
+ "fomortiis": {
+  "jp": "中村悠一",
+  "en": "Mark P. Whitten",
+  "lines": [
+   {
+    "group": "日常",
+    "zh": "我是弗德斯。我于此再临。",
+    "jp": "我はフォデス。我はここに再臨した。",
+    "en": "I am Fomortiis. I am returned.",
+    "img": "fodes_demon_king_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "愚蠢……是谁允许你碰我的？",
+    "jp": "愚かな…何の許しを得て我に触れる？",
+    "en": "You dare lay a hand upon me?",
+    "img": "fodes_demon_king_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "利昂不过是作为我的仆从行动而已……",
+    "jp": "リオンは我のしもべとして動いていたにすぎぬ…",
+    "en": "It was I who planted the seed from which Lyon's ambitions grew.",
+    "img": "fodes_demon_king_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "一切尽在我的算计之中……尽在我的掌心之上。",
+    "jp": "すべては我が術中…我が掌の上よ。",
+    "en": "My deceit made Lyon my puppet, and oh, how he danced at the end of my strings.",
+    "img": "fodes_demon_king_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "古拉德的灾难无法阻止。",
+    "jp": "グラドの災いは止められぬ。",
+    "en": "Grado's disaster cannot be averted.",
+    "img": "fodes_demon_king_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "利昂……你还要反抗吗……",
+    "jp": "リオンめ…まだ抗うというのか…",
+    "en": "Do you still intend to oppose me, fragile prince?",
+    "img": "fodes_demon_king_slide01"
+   },
+   {
+    "group": "日常",
+    "zh": "别以为能封印我……",
+    "jp": "我を封じられると思うな…",
+    "en": "Do not think yourself capable of containing me.",
+    "img": "fodes_demon_king_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "悲叹吧",
+    "jp": "悲嘆せよ",
+    "en": "Lament your fate.",
+    "img": "fodes_demon_king_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "狂乱吧",
+    "jp": "狂乱せよ",
+    "en": "Weep for the dead.",
+    "img": "fodes_demon_king_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "绝望吧",
+    "jp": "絶望せよ",
+    "en": "Despair for the living.",
+    "img": "fodes_demon_king_slide01"
+   },
+   {
+    "group": "战斗",
+    "zh": "我……不灭……",
+    "jp": "我は…滅ばぬ…",
+    "en": "I will persist.",
+    "img": "fodes_demon_king_slide01"
+   },
+   {
+    "group": "其他版本",
+    "zh": "利昂……你在高兴什么……",
+    "jp": "リオンめ…何を喜んでいる…",
+    "en": "Lyon, you wretch... What are you so happy about?",
+    "img": "fodes_dark_of_night_slide01"
+   }
+  ]
+ }
+}

@@ -329,6 +329,36 @@ LIGHTBOX_JS = ('(function(){var d=document.getElementById("lb"),im=d.querySelect
                'd.onclick=function(e){if(e.target==d||e.target.tagName=="BUTTON")d.close()}})()')  # FEH 画廊：点图在页内看大图
 
 
+VOICE_SRC = 'https://feheroes.fandom.com/wiki/Fire_Emblem_Heroes_Wiki'
+VOICE_JS = """(function(){var au=new Audio(),cur;
+function off(){if(cur)cur.removeAttribute("aria-pressed");cur=null}
+au.onended=au.onerror=off;
+var box=document.getElementById("vbox");box.ontoggle=function(){if(!box.open){au.pause();off()}};
+function show(){box.open=true}if(location.hash=="#voice")show();
+document.querySelectorAll('a[href="#voice"]').forEach(function(a){a.addEventListener("click",show)});
+document.querySelectorAll(".voice button").forEach(function(b){b.onclick=function(){
+  if(cur==b){au.pause();off();return}
+  off();cur=b;b.setAttribute("aria-pressed","true");au.src=b.dataset.src;au.play().catch(function(){})}});
+})()"""
+
+
+def voice_list(c):
+    """FEH 语音试听：按场合分组，每句一条译文，下面日文、英文各一个播放按钮。其他版本的台词标出版本称号。"""
+    v, nick, out, last = c['voice'], {f['img']: f['nick'] for f in c['feh']}, '', None
+    first = next(f for f in c['feh'] if f['img'] == v['lines'][0]['img'])  # 没有普通版本的角色，日常和战斗台词来自限定版本，写明是哪个
+    only = '' if first['cat'] == '英雄' else f'未标版本的台词来自「{esc(first["nick"])}」。'
+    for j, l in enumerate(v['lines'], 1):
+        if l['group'] != last:
+            out += ('</ul>' if last else '') + f'<h3>{esc(l["group"])}</h3><ul class="voice">'
+            last = l['group']
+        out += ('<li><p>' + esc(l['zh']) + (f'<small>{esc(nick[l["img"]])}</small>' if l['group'] == '其他版本' else '') + '</p>'
+                + ''.join(f'<button type="button" data-src="{LINK}voice/{c["slug"]}/{j:02d}_{k}.m4a"><b>{name}</b><span lang="{lang}">{esc(l[k])}</span></button>'
+                          for k, lang, name in (('jp', 'ja', '日'), ('en', 'en', '英'))) + '</li>')
+    return (f'<h2 id="voice">语音试听</h2><p class="note">《火焰纹章 英雄》里的官方配音。日文：{esc(v["jp"])}，英文：{esc(v["en"])}。'
+            f'{only}中文由日文译出。<a href="{LINK}voice/{c["slug"]}.zip" download="{esc(c["name"])} FEH语音.zip">下载全部（zip）</a></p>'
+            f'<details class="more" id="vbox"><summary>{len(v["lines"])} 句台词，点台词播放，再点一次停止</summary>{out}</ul></details><script>{VOICE_JS}</script>')
+
+
 def write_chara(doc, chara, pages, units, recruit, glossary, art, who, article, ending_card, pagers, chapters):
     """角色主页：chara/index.html 一览 + 每人一页。官方立绘与简介、FEH 形象来自 chara.json（图片在 docs/img/chara/），
     其余（能力、入手方式、支援、出场章节、结局、阵亡台词）取自网站其他页面用的同一份数据。"""
@@ -435,18 +465,21 @@ def write_chara(doc, chara, pages, units, recruit, glossary, art, who, article, 
                            f'alt="" loading="lazy"><span><small>{esc(f["cat"])}</small>{esc(f["nick"])}</span></a></li>' for f in c['feh'])
                        + '</ul><dialog id="lb"><button type="button" aria-label="关闭">×</button><img alt=""><p></p>'
                        '<a target="_blank" rel="noopener">在官方攻略站查看介绍</a></dialog>' + f'<script>{LIGHTBOX_JS}</script>')
-        toc = [(f'#k{j}', h) for j, (h, _) in enumerate(parts)] + ([('#feh', 'FEH 形象')] if c['feh'] else [])
+        if c.get('voice'):
+            gallery += voice_list(c)
+        toc = [(f'#k{j}', h) for j, (h, _) in enumerate(parts)] + ([('#feh', 'FEH 形象')] if c['feh'] else []) + ([('#voice', '语音试听')] if c.get('voice') else [])
         credit = ([f'立绘出自 <a href="{WIKI_SRC}" target="_blank" rel="noopener">Fire Emblem Wiki 收集的《圣魔之光石》官方插画</a>。']
                   if c['slug'] in WIKI_ART else
                   [f'立绘出自 <a href="{ART_SRC}" target="_blank" rel="noopener">Serenes Forest 的《圣魔之光石》图库</a>'
                    '（官方插画；取自画集扫描页的，去掉了底纹、文字和相邻的人物）。'] if c.get('sf') else []) + \
                  ([f'官方介绍出自<a href="{ILL_SRC}" target="_blank" rel="noopener">任天堂官网的《圣魔之光石》角色介绍</a>，由日文译出。'] if 'profile' in c else []) + \
-                 ([f'FEH 形象出自<a href="{FEH_SRC}" target="_blank" rel="noopener">《火焰纹章 英雄》官方攻略站</a>。'] if c['feh'] else [])
+                 ([f'FEH 形象出自<a href="{FEH_SRC}" target="_blank" rel="noopener">《火焰纹章 英雄》官方攻略站</a>。'] if c['feh'] else []) + \
+                 ([f'语音和日英台词取自 <a href="{VOICE_SRC}" target="_blank" rel="noopener">Fire Emblem Heroes Wiki</a>。'] if c.get('voice') else [])
         top, bottom = pagers(seq, i, '上一位', '下一位')
         doc(path, n, top + hero + '<div class="cb"><nav class="toc">'
             + ''.join(f'<a href="{h}">{t}</a>' for h, t in toc) + '</nav><div class="sec">'
             + ''.join(f'<h2 id="k{j}">{h}</h2>{body}' for j, (h, body) in enumerate(parts)) + gallery
-            + (f'<p class="note credit">{"".join(credit)}图片版权归 Nintendo / INTELLIGENT SYSTEMS 所有。</p>' if credit else '') + '</div></div>',
+            + (f'<p class="note credit">{"".join(credit)}图片{"和语音" if c.get("voice") else ""}版权归 Nintendo / INTELLIGENT SYSTEMS 所有。</p>' if credit else '') + '</div></div>',
             wide=True, pager=bottom)
 
     def card(c):

@@ -8,6 +8,7 @@ import json
 import os
 import shutil
 import sys
+import zipfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # 用 python3 -I 运行时也能导入同目录模块
 from fe8text import (CHAPTERS, CHAR_TABLE, CLASS_TABLE, EXTRA_MAPS, ITEM_TABLE, TEXT_COUNT, Rom, build_pages, chapter_enemies,
@@ -60,6 +61,19 @@ def main():
     chara = json.load(open(os.path.join(here, 'chara.json'), encoding='utf-8'))['chars']  # 角色主页：立绘、官网介绍、FEH 形象
     for c in chara:
         c['sf'] = os.path.exists(os.path.join(here, 'chara', 'art', c['slug'] + '.jpg'))
+    voice = json.load(open(os.path.join(here, 'voice.json'), encoding='utf-8'))  # FEH 语音：{网址名: 声优和挑选的台词}，音频在 voice/
+    for c in chara:
+        c['voice'] = voice.get(c['slug'])
+    shutil.copytree(os.path.join(here, 'voice'), os.path.join(site, 'voice'))
+    for slug, v in voice.items():  # 每人一个打包下载：文件名带译文，另附台词表；时间戳固定，内容不变时 zip 也不变
+        with zipfile.ZipFile(os.path.join(site, 'voice', slug + '.zip'), 'w') as z:
+            put = lambda name, data: z.writestr(zipfile.ZipInfo(name), data)
+            for j, l in enumerate(v['lines'], 1):
+                for k, name in (('jp', '日'), ('en', '英')):
+                    with open(os.path.join(here, 'voice', slug, f'{j:02d}_{k}.m4a'), 'rb') as f:
+                        put(f'{j:02d}{name} {l["zh"]}.m4a', f.read())
+            put('台词.txt', f'日文：{v["jp"]}\r\n英文：{v["en"]}\r\n\r\n' + '\r\n'.join(
+                f'{j:02d} {l["zh"]}\r\n　日 {l["jp"]}\r\n　英 {l["en"]}\r\n' for j, l in enumerate(v['lines'], 1)))
     shutil.copytree(os.path.join(here, 'chara'), os.path.join(site, 'img', 'chara'))
     art = export_art(rom, tbl, faces, pages, units[0], items, site, people=[c['name'] for c in chara])
     write_site(pages, glossary, units, items, music, recruit, enemies, extra, site, art, chara=chara)  # GitHub Pages：main 分支 /docs
@@ -118,6 +132,13 @@ def main():
     assert 'img/map/24.png' in epage and 'img/map/39.png' in epage  # 塔 1 层、梅雷卡那海岸
     mpage = open(os.path.join(site, 'other', 'music.html'), encoding='utf-8').read()  # 播放器浮在顶部时 ⋮ 菜单往上展开，「下载」会出屏幕：原生菜单去掉下载，播放器栏另放链接
     assert 'controlslist="nodownload"' in mpage and 'id="dl"' in mpage and mpage.index('class="player"') < mpage.index('class="tracks"')
+    assert all(len(zipfile.ZipFile(os.path.join(site, 'voice', s + '.zip')).namelist()) == 2 * len(v['lines']) + 1 for s, v in voice.items())
+    for slug, v in voice.items():  # 每句的日文、英文音频都在，页面上都有按钮
+        vpage = open(os.path.join(site, 'chara', slug + '.html'), encoding='utf-8').read()
+        for j in range(1, len(v['lines']) + 1):
+            for lang in ('jp', 'en'):
+                f = f'voice/{slug}/{j:02d}_{lang}.m4a'
+                assert os.path.exists(os.path.join(site, f)) and f in vpage, f
     print('完成：', out, site)
 
 

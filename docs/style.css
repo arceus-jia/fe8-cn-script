@@ -251,5 +251,17 @@ mark{background:var(--mark);color:inherit;border-radius:2px}
 .tracks span{grid-row:span 2;color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums;padding-top:.2em}
 .tracks b{font-family:var(--serif);font-weight:700}
 .tracks small{color:var(--muted);font-size:13px}
+.voice{list-style:none;padding:0;margin:.4em 0 1.6em}
+.voice li{padding:.7em 0;border-bottom:1px dashed var(--line)}
+.voice p{margin:0 0 .25em;font-family:var(--serif);font-weight:700}
+.voice p small{display:inline-block;margin-left:.8em;font-family:system-ui,sans-serif;font-weight:400;color:var(--muted)}
+.voice button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:3.2em minmax(0,1fr);align-items:baseline;width:100%;padding:.3em .5em;border-radius:4px;font-size:15px;line-height:1.5}
+.voice button b{font-size:13px;font-weight:400;color:var(--brass)}
+.voice button b::before{content:"▶";display:inline-block;width:1.4em;font-size:11px}
+.voice button:hover{background:var(--card)}
+.voice button:focus-visible{outline:2px solid var(--gold)}
+.voice button[aria-pressed]{background:var(--card);box-shadow:inset 3px 0 0 var(--gold)}
+.voice button[aria-pressed] b::before{content:"■"}
+@media (min-width:861px){.voice li{display:grid;grid-template-columns:2fr 3fr;padding:.5em 0}.voice p{grid-column:1/-1}}
 
 /* 右下角版本切换 */
